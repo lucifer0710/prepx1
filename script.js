@@ -13,8 +13,15 @@ function toggleCard(header) {
 
     if (card.classList.contains('active')) {
         content.style.maxHeight = content.scrollHeight + "px";
-        // Play video when section opens
+        // Play video when section opens and recalculate height once metadata loads
         if (video) {
+            if (video.readyState < 1) {
+                video.addEventListener('loadedmetadata', () => {
+                    if (card.classList.contains('active')) {
+                        content.style.maxHeight = content.scrollHeight + "px";
+                    }
+                }, { once: true });
+            }
             video.play();
         }
         

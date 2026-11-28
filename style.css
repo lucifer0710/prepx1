@@ -347,6 +347,7 @@ h1 {
 .year-video {
     width: 100%;
     height: auto;
+    aspect-ratio: 16 / 9;
     display: block;
     border-radius: 12px;
 }

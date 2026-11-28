@@ -1,5 +1,8 @@
-import { parseGIF, decompressFrames } from 'gifuct-js';
-import faviconGifUrl from './favicon4.gif';
+// Animated favicon temporarily disabled to reduce bandwidth
+// import { parseGIF, decompressFrames } from 'gifuct-js';
+// import faviconGifUrl from './favicon4.gif';
+import marioGifUrl from './mario.gif';
+import pmarioMovUrl from './pmario.mov';
 
 function toggleCard(header) {
     const card = header.parentElement;
@@ -149,6 +152,7 @@ window.openLink = openLink;
 window.openGPACalculator = openGPACalculator;
 window.openTimetable = openTimetable;
 
+/* Animated favicon temporarily disabled to reduce bandwidth
 async function initAnimatedFavicon() {
     try {
         const response = await fetch(faviconGifUrl);
@@ -225,6 +229,7 @@ if (document.readyState === 'loading') {
 } else {
     initAnimatedFavicon();
 }
+*/
 
 // --- WIFI CREDENTIALS FEATURE ---
 const wifiData = [
@@ -480,6 +485,10 @@ window.openMapModal = openMapModal;
 window.closeMapModal = closeMapModal;
 
 function openMapModal() {
+    const mapImg = document.getElementById('campus-map-img');
+    if (mapImg && !mapImg.getAttribute('src') && mapImg.dataset.src) {
+        mapImg.src = mapImg.dataset.src;
+    }
     const modal = document.getElementById('map-modal');
     if (modal) {
         modal.style.display = 'flex';
@@ -556,8 +565,32 @@ function wrapDownloadWithAnimation(btnId, downloadFn) {
     });
 }
 
+// Load only the background asset matching the current viewport
+function initResponsiveBackground() {
+    const mobileQuery = window.matchMedia('(max-width: 768px)');
+    const applyBackground = (isMobile) => {
+        if (isMobile) {
+            const mobileVideo = document.getElementById('bg-mobile');
+            if (mobileVideo && !mobileVideo.getAttribute('src')) {
+                mobileVideo.src = pmarioMovUrl;
+                mobileVideo.load();
+                mobileVideo.play().catch(() => {});
+            }
+        } else {
+            const desktopImg = document.getElementById('bg-desktop');
+            if (desktopImg && !desktopImg.getAttribute('src')) {
+                desktopImg.src = marioGifUrl;
+            }
+        }
+    };
+
+    applyBackground(mobileQuery.matches);
+    mobileQuery.addEventListener('change', (e) => applyBackground(e.matches));
+}
+
 // Initialize button event listeners once DOM is ready
 function initFeatures() {
+    initResponsiveBackground();
     const wifiBtn = document.getElementById('wifi-btn');
     if (wifiBtn) {
         wifiBtn.addEventListener('click', openWifiModal);

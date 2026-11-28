@@ -14,7 +14,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PrepX</title>
-    <link rel="icon" type="image/gif" href="favicon4.gif" id="favicon">
+    <!-- <link rel="icon" type="image/gif" href="favicon4.gif" id="favicon"> -->
+    <link rel="icon" type="image/png" href="/favicon4.png" id="favicon">
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <script type="module" src="/analytics.js"></script>
@@ -39,12 +40,9 @@
     </button>
     <div class="css-fallback-bg"></div>
 
-    <img src="mario.gif" id="bg-desktop" alt="Desktop Background">
+    <img id="bg-desktop" alt="Desktop Background">
 
-    <video autoplay muted loop playsinline id="bg-mobile">
-        <source src="pmario.mov" type="video/mp4">
-        <source src="pmario.mov" type="video/quicktime">
-    </video>
+    <video autoplay muted loop playsinline preload="none" id="bg-mobile"></video>
 
 
     <div class="overlay"></div>
@@ -364,7 +362,7 @@
             <div class="year-content">
                 <div class="semester-block">
                     <div class="video-container">
-                        <video class="year-video" loop muted playsinline>
+                        <video class="year-video" loop muted playsinline preload="none">
                             <source src="asprepx1.mp4" type="video/mp4">
                             Your browser does not support the video tag.
                         </video>
@@ -442,7 +440,7 @@
             </div>
             <div class="wifi-modal-body" style="text-align: center; padding: 15px;">
                 <div class="map-container" style="overflow: auto; max-height: 60vh; border-radius: 12px;">
-                    <img src="map.png" alt="Campus Map"
+                    <img id="campus-map-img" data-src="/map.png" alt="Campus Map" loading="lazy"
                         style="max-width: 100%; height: auto; display: block; margin: 0 auto; border-radius: 8px; border: 1px solid var(--border);">
                 </div>
             </div>

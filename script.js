@@ -125,17 +125,9 @@ function toggleCard(header) {
             if (action === 'view') {
                 window.open(driveLink, '_blank');
             } else if (action === 'download') {
-                // Folder links (e.g. Semester 3 subjects) cannot be directly downloaded as single files
-                if (driveLink.includes('/drive/folders/')) {
-                    openNoticeModal(driveLink);
-                    return;
-                }
-                const fileId = extractFileId(driveLink);
-                if (fileId) {
-                    window.open(`https://drive.google.com/uc?export=download&id=${fileId}`, '_blank');
-                } else {
-                    window.open(driveLink, '_blank');
-                }
+                // Direct downloads are temporarily unavailable; show notice modal for all years
+                openNoticeModal();
+                return;
             }
         }
 

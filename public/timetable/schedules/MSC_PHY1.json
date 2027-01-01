@@ -1,0 +1,208 @@
+{
+  "batch": "MSC_PHY1",
+  "semester": {
+    "label": "EVEN 26-27"
+  },
+  "classes": [
+    {
+      "day": "Monday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PHY204L",
+      "code": "PHY204L",
+      "type": "Lecture",
+      "room": "E314",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "PHY201L",
+      "code": "PHY201L",
+      "type": "Lecture",
+      "room": "E314",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PHY202L",
+      "code": "PHY202L",
+      "type": "Lecture",
+      "room": "E314",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PHY202T",
+      "code": "PHY202T",
+      "type": "Tutorial",
+      "room": "E314",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "PHY203L",
+      "code": "PHY203L",
+      "type": "Lecture",
+      "room": "E314",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "PHY204L",
+      "code": "PHY204L",
+      "type": "Lecture",
+      "room": "E314",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "08:50",
+      "end_time": "09:40",
+      "subject": "PHY201L",
+      "code": "PHY201L",
+      "type": "Lecture",
+      "room": "E314",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "PHY201T",
+      "code": "PHY201T",
+      "type": "Tutorial",
+      "room": "E314",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PHY203L",
+      "code": "PHY203L",
+      "type": "Lecture",
+      "room": "E314",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PHY204L",
+      "code": "PHY204L",
+      "type": "Lecture",
+      "room": "E314",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PHY204T",
+      "code": "PHY204T",
+      "type": "Tutorial",
+      "room": "E314",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "PHY201L",
+      "code": "PHY201L",
+      "type": "Lecture",
+      "room": "E314",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "PHY203L",
+      "code": "PHY203L",
+      "type": "Lecture",
+      "room": "E314",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "PHY202L",
+      "code": "PHY202L",
+      "type": "Lecture",
+      "room": "E314",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "PHY203T",
+      "code": "PHY203T",
+      "type": "Tutorial",
+      "room": "E314",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "PHY201L",
+      "code": "PHY201L",
+      "type": "Lecture",
+      "room": "E314",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PHY202L",
+      "code": "PHY202L",
+      "type": "Lecture",
+      "room": "E314",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PHY202L",
+      "code": "PHY202L",
+      "type": "Lecture",
+      "room": "E314",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "PHY204L",
+      "code": "PHY204L",
+      "type": "Lecture",
+      "room": "E314",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "PHY203L",
+      "code": "PHY203L",
+      "type": "Lecture",
+      "room": "E314",
+      "options": []
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "batch": "2MCA",
+  "semester": {
+    "label": "EVEN 26-27"
+  },
+  "classes": [
+    {
+      "day": "Monday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "MCA405L",
+      "code": "MCA405L",
+      "type": "Lecture",
+      "room": "F107",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "MCA405L",
+      "code": "MCA405L",
+      "type": "Lecture",
+      "room": "F107",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "MCA406P",
+      "code": "MCA406P",
+      "type": "Practical",
+      "room": "L106",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "MCA406P",
+      "code": "MCA406P",
+      "type": "Practical",
+      "room": "L106",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "MCA405L",
+      "code": "MCA405L",
+      "type": "Lecture",
+      "room": "F107",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "MCA405L",
+      "code": "MCA405L",
+      "type": "Lecture",
+      "room": "L107",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "MCA405L",
+      "code": "MCA405L",
+      "type": "Lecture",
+      "room": "L107",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "MCA406L",
+      "code": "MCA406L",
+      "type": "Lecture",
+      "room": "F107",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "MCA406L",
+      "code": "MCA406L",
+      "type": "Lecture",
+      "room": "F107",
+      "options": []
+    }
+  ]
+}

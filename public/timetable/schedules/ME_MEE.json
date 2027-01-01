@@ -1,0 +1,298 @@
+{
+  "batch": "ME_MEE",
+  "semester": {
+    "label": "EVEN 26-27"
+  },
+  "classes": [
+    {
+      "day": "Monday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "PCD111L",
+      "code": "PCD111L",
+      "type": "Lecture",
+      "room": "F110",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PCD208L",
+      "code": "PCD208L",
+      "type": "Lecture",
+      "room": "F110",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PCD101L",
+      "code": "PCD101L",
+      "type": "Lecture",
+      "room": "F110",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "PCD213L",
+      "code": "PCD213L",
+      "type": "Lecture",
+      "room": "F110",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "PCD101P",
+      "code": "PCD101P",
+      "type": "Practical",
+      "room": "CAM Lab (H107)",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "PCD101P",
+      "code": "PCD101P",
+      "type": "Practical",
+      "room": "CAM Lab (H107)",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "PCD208L",
+      "code": "PCD208L",
+      "type": "Lecture",
+      "room": "F110",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PCD101L",
+      "code": "PCD101L",
+      "type": "Lecture",
+      "room": "F110",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PCD202L",
+      "code": "PCD202L",
+      "type": "Lecture",
+      "room": "F110",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "PCD202T",
+      "code": "PCD202T",
+      "type": "Tutorial",
+      "room": "F110",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "PCD206L",
+      "code": "PCD206L",
+      "type": "Lecture",
+      "room": "F110",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "PCD213P",
+      "code": "PCD213P",
+      "type": "Practical",
+      "room": "AM Lab (W103)",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "PCD213P",
+      "code": "PCD213P",
+      "type": "Practical",
+      "room": "AM Lab (W103)",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "PCD213L",
+      "code": "PCD213L",
+      "type": "Lecture",
+      "room": "F110",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PCD206L",
+      "code": "PCD206L",
+      "type": "Lecture",
+      "room": "F110",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PCD202L",
+      "code": "PCD202L",
+      "type": "Lecture",
+      "room": "F110",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "PCD111L",
+      "code": "PCD111L",
+      "type": "Lecture",
+      "room": "F110",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "PCD202P",
+      "code": "PCD202P",
+      "type": "Practical",
+      "room": "CAM Lab (H107)",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "PCD202P",
+      "code": "PCD202P",
+      "type": "Practical",
+      "room": "CAM Lab (H107)",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "PCD213L",
+      "code": "PCD213L",
+      "type": "Lecture",
+      "room": "F110",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PCD101L",
+      "code": "PCD101L",
+      "type": "Lecture",
+      "room": "F110",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PCD111L",
+      "code": "PCD111L",
+      "type": "Lecture",
+      "room": "F110",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "PCD202L",
+      "code": "PCD202L",
+      "type": "Lecture",
+      "room": "F110",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "PCD111T",
+      "code": "PCD111T",
+      "type": "Tutorial",
+      "room": "F110",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "PCD111T",
+      "code": "PCD111T",
+      "type": "Tutorial",
+      "room": "F110",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "PCD206L",
+      "code": "PCD206L",
+      "type": "Lecture",
+      "room": "F110",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PCD206T",
+      "code": "PCD206T",
+      "type": "Tutorial",
+      "room": "F110",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PCD208L",
+      "code": "PCD208L",
+      "type": "Lecture",
+      "room": "F110",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "PCD208T",
+      "code": "PCD208T",
+      "type": "Tutorial",
+      "room": "F110",
+      "options": []
+    }
+  ]
+}

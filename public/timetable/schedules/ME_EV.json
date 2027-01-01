@@ -1,0 +1,228 @@
+{
+  "batch": "ME_EV",
+  "semester": {
+    "label": "EVEN 26-27"
+  },
+  "classes": [
+    {
+      "day": "Monday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "PEV201L",
+      "code": "PEV201L",
+      "type": "Lecture",
+      "room": "E105",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PEV204L",
+      "code": "PEV204L",
+      "type": "Lecture",
+      "room": "E105",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PEV212L",
+      "code": "PEV212L",
+      "type": "Lecture",
+      "room": "E105",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "PEV202L",
+      "code": "PEV202L",
+      "type": "Lecture",
+      "room": "E105",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "PEV203L",
+      "code": "PEV203L",
+      "type": "Lecture",
+      "room": "E105",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "08:50",
+      "end_time": "09:40",
+      "subject": "PEV203L",
+      "code": "PEV203L",
+      "type": "Lecture",
+      "room": "E105",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "PEV201L",
+      "code": "PEV201L",
+      "type": "Lecture",
+      "room": "E105",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PEV202L",
+      "code": "PEV202L",
+      "type": "Lecture",
+      "room": "E105",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PEV204L",
+      "code": "PEV204L",
+      "type": "Lecture",
+      "room": "E105",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "PEV212L",
+      "code": "PEV212L",
+      "type": "Lecture",
+      "room": "E105",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "PEV203P",
+      "code": "PEV203P",
+      "type": "Practical",
+      "room": "PED(C113)",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "PEV203P",
+      "code": "PEV203P",
+      "type": "Practical",
+      "room": "PED(C113)",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "PEV202P",
+      "code": "PEV202P",
+      "type": "Practical",
+      "room": "PSS(H220)",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "PEV202P",
+      "code": "PEV202P",
+      "type": "Practical",
+      "room": "PSS(H220)",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "PEV204P",
+      "code": "PEV204P",
+      "type": "Practical",
+      "room": "PSS(H220)",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PEV204P",
+      "code": "PEV204P",
+      "type": "Practical",
+      "room": "PSS(H220)",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PEV212P",
+      "code": "PEV212P",
+      "type": "Practical",
+      "room": "TFS(C225)",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "PEV212P",
+      "code": "PEV212P",
+      "type": "Practical",
+      "room": "TFS(C225)",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "PEV201L",
+      "code": "PEV201L",
+      "type": "Lecture",
+      "room": "E105",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "PEV204L",
+      "code": "PEV204L",
+      "type": "Lecture",
+      "room": "E105",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "PEV202L",
+      "code": "PEV202L",
+      "type": "Lecture",
+      "room": "E105",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "PEV203L",
+      "code": "PEV203L",
+      "type": "Lecture",
+      "room": "E105",
+      "options": []
+    }
+  ]
+}

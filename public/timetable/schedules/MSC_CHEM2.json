@@ -1,0 +1,118 @@
+{
+  "batch": "MSC_CHEM2",
+  "semester": {
+    "label": "EVEN 26-27"
+  },
+  "classes": [
+    {
+      "day": "Monday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "PCY404L",
+      "code": "PCY404L",
+      "type": "Lecture",
+      "room": "T203",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PCY325L",
+      "code": "PCY325L",
+      "type": "Lecture",
+      "room": "T203",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "PCY403L",
+      "code": "PCY403L",
+      "type": "Lecture",
+      "room": "T203 PV",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PCY404L",
+      "code": "PCY404L",
+      "type": "Lecture",
+      "room": "T203",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "PCY325L",
+      "code": "PCY325L",
+      "type": "Lecture",
+      "room": "T203",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PCY404L",
+      "code": "PCY404L",
+      "type": "Lecture",
+      "room": "T203",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PCY325L",
+      "code": "PCY325L",
+      "type": "Lecture",
+      "room": "T203",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "PCY325L",
+      "code": "PCY325L",
+      "type": "Lecture",
+      "room": "T203",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "PCY325T",
+      "code": "PCY325T",
+      "type": "Tutorial",
+      "room": "T203",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "PCY325T",
+      "code": "PCY325T",
+      "type": "Tutorial",
+      "room": "T203",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PCY403L",
+      "code": "PCY403L",
+      "type": "Lecture",
+      "room": "T203",
+      "options": []
+    }
+  ]
+}

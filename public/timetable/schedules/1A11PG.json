@@ -1,0 +1,298 @@
+{
+  "batch": "1A11PG",
+  "semester": {
+    "label": "EVEN 26-27"
+  },
+  "classes": [
+    {
+      "day": "Monday",
+      "start_time": "13:00",
+      "end_time": "13:50",
+      "subject": "PAI210L",
+      "code": "PAI210L",
+      "type": "Lecture",
+      "room": "LP108",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "PAI207L",
+      "code": "PAI207L",
+      "type": "Lecture",
+      "room": "LP108",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "PAI206L",
+      "code": "PAI206L",
+      "type": "Lecture",
+      "room": "LP108",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "PAI208L",
+      "code": "PAI208L",
+      "type": "Lecture",
+      "room": "LP108",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "PAI208L",
+      "code": "PAI208L",
+      "type": "Lecture",
+      "room": "LP108",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "08:00",
+      "end_time": "08:50",
+      "subject": "PAI207L",
+      "code": "PAI207L",
+      "type": "Lecture",
+      "room": "LP108",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "08:50",
+      "end_time": "09:40",
+      "subject": "PAI218L",
+      "code": "PAI218L",
+      "type": "Lecture",
+      "room": "LP108",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "PAI209P",
+      "code": "PAI209P",
+      "type": "Practical",
+      "room": "CG1(L429)",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PAI209P",
+      "code": "PAI209P",
+      "type": "Practical",
+      "room": "CG1(L429)",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PAI206P",
+      "code": "PAI206P",
+      "type": "Practical",
+      "room": "PL4(L011)",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "PAI206P",
+      "code": "PAI206P",
+      "type": "Practical",
+      "room": "PL4(L011)",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "08:00",
+      "end_time": "08:50",
+      "subject": "PAI218L",
+      "code": "PAI218L",
+      "type": "Lecture",
+      "room": "LP108",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "08:50",
+      "end_time": "09:40",
+      "subject": "PAI209L",
+      "code": "PAI209L",
+      "type": "Lecture",
+      "room": "LP108",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "PAI208P",
+      "code": "PAI208P",
+      "type": "Practical",
+      "room": "CG1(L429)",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PAI208P",
+      "code": "PAI208P",
+      "type": "Practical",
+      "room": "CG1(L429)",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "13:00",
+      "end_time": "13:50",
+      "subject": "PAI208L",
+      "code": "PAI208L",
+      "type": "Lecture",
+      "room": "LP108",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "PAI207P",
+      "code": "PAI207P",
+      "type": "Practical",
+      "room": "PG(L313)",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "PAI207P",
+      "code": "PAI207P",
+      "type": "Practical",
+      "room": "PG(L313)",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "PAI206L",
+      "code": "PAI206L",
+      "type": "Lecture",
+      "room": "LP108",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "PAI206L",
+      "code": "PAI206L",
+      "type": "Lecture",
+      "room": "LP108",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "13:00",
+      "end_time": "13:50",
+      "subject": "PAI210L",
+      "code": "PAI210L",
+      "type": "Lecture",
+      "room": "LP108",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "PAI210L",
+      "code": "PAI210L",
+      "type": "Lecture",
+      "room": "LP108",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "PAI207L",
+      "code": "PAI207L",
+      "type": "Lecture",
+      "room": "LP108",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "08:00",
+      "end_time": "08:50",
+      "subject": "PAI209L",
+      "code": "PAI209L",
+      "type": "Lecture",
+      "room": "LP108",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "08:50",
+      "end_time": "09:40",
+      "subject": "PAI209L",
+      "code": "PAI209L",
+      "type": "Lecture",
+      "room": "LP108",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "PAI210P",
+      "code": "PAI210P",
+      "type": "Practical",
+      "room": "ML(L009)",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PAI210P",
+      "code": "PAI210P",
+      "type": "Practical",
+      "room": "ML(L009)",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PAI218P",
+      "code": "PAI218P",
+      "type": "Practical",
+      "room": "CG1(L429)",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "PAI218P",
+      "code": "PAI218P",
+      "type": "Practical",
+      "room": "CG1(L429)",
+      "options": []
+    }
+  ]
+}

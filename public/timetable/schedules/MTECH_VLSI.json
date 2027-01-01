@@ -1,0 +1,218 @@
+{
+  "batch": "MTECH_VLSI",
+  "semester": {
+    "label": "EVEN 26-27"
+  },
+  "classes": [
+    {
+      "day": "Monday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "PVL206L",
+      "code": "PVL206L",
+      "type": "Lecture",
+      "room": "E110",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PVL207L",
+      "code": "PVL207L",
+      "type": "Lecture",
+      "room": "E110",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PVL219L",
+      "code": "PVL219L",
+      "type": "Lecture",
+      "room": "E110",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "PVL208L",
+      "code": "PVL208L",
+      "type": "Lecture",
+      "room": "E110",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "PVL206T",
+      "code": "PVL206T",
+      "type": "Tutorial",
+      "room": "E110",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PVL207L",
+      "code": "PVL207L",
+      "type": "Lecture",
+      "room": "E110",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PVL238L",
+      "code": "PVL238L",
+      "type": "Lecture",
+      "room": "E110",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PVL208L",
+      "code": "PVL208L",
+      "type": "Lecture",
+      "room": "E110",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PVL206P",
+      "code": "PVL206P",
+      "type": "Practical",
+      "room": "C334",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "PVL206P",
+      "code": "PVL206P",
+      "type": "Practical",
+      "room": "C334",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "PVL238L",
+      "code": "PVL238L",
+      "type": "Lecture",
+      "room": "E110",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "PVL219L",
+      "code": "PVL219L",
+      "type": "Lecture",
+      "room": "E110",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "PVL206T",
+      "code": "PVL206T",
+      "type": "Tutorial",
+      "room": "E110",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "PVL206L",
+      "code": "PVL206L",
+      "type": "Lecture",
+      "room": "E110",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PVL208L",
+      "code": "PVL208L",
+      "type": "Lecture",
+      "room": "E110",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PVL238L",
+      "code": "PVL238L",
+      "type": "Lecture",
+      "room": "E110",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "PVL219L",
+      "code": "PVL219L",
+      "type": "Lecture",
+      "room": "E110",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "PVL208P",
+      "code": "PVL208P",
+      "type": "Practical",
+      "room": "C221",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PVL208P",
+      "code": "PVL208P",
+      "type": "Practical",
+      "room": "C221",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PVL207L",
+      "code": "PVL207L",
+      "type": "Lecture",
+      "room": "E110",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "PVL206L",
+      "code": "PVL206L",
+      "type": "Lecture",
+      "room": "E110",
+      "options": []
+    }
+  ]
+}

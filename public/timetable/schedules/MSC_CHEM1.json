@@ -1,0 +1,228 @@
+{
+  "batch": "MSC_CHEM1",
+  "semester": {
+    "label": "EVEN 26-27"
+  },
+  "classes": [
+    {
+      "day": "Monday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "PCYXXXL",
+      "code": "PCYXXXL",
+      "type": "Lecture",
+      "room": "T202",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PCYXXXL",
+      "code": "PCYXXXL",
+      "type": "Lecture",
+      "room": "T202 RKD",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PHUXXXL",
+      "code": "PHUXXXL",
+      "type": "Lecture",
+      "room": "T202 EF",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "Organic Chemistry Lab-II",
+      "code": "PCYXXXP",
+      "type": "Practical",
+      "room": "T202",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "Organic Chemistry Lab-II",
+      "code": "PCYXXXP",
+      "type": "Practical",
+      "room": "T202",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "Organic Chemistry Lab-II",
+      "code": "PCYXXXP",
+      "type": "Practical",
+      "room": "T202",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PCYXXXL",
+      "code": "PCYXXXL",
+      "type": "Lecture",
+      "room": "T202",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PCYXXXL",
+      "code": "PCYXXXL",
+      "type": "Lecture",
+      "room": "T202",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "PCYXXXL",
+      "code": "PCYXXXL",
+      "type": "Lecture",
+      "room": "T202",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "PCYXXXL",
+      "code": "PCYXXXL",
+      "type": "Lecture",
+      "room": "T202",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PCYXXXL",
+      "code": "PCYXXXL",
+      "type": "Lecture",
+      "room": "T202",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PCYXXXL",
+      "code": "PCYXXXL",
+      "type": "Lecture",
+      "room": "T202",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "PHUXXXT",
+      "code": "PHUXXXT",
+      "type": "Tutorial",
+      "room": "T202",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "PCYXXXL",
+      "code": "PCYXXXL",
+      "type": "Lecture",
+      "room": "T202",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PCYXXXL",
+      "code": "PCYXXXL",
+      "type": "Lecture",
+      "room": "T202",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PCYXXXL",
+      "code": "PCYXXXL",
+      "type": "Lecture",
+      "room": "T202",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "PCYXXXL",
+      "code": "PCYXXXL",
+      "type": "Lecture",
+      "room": "T202",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "PCYXXXL",
+      "code": "PCYXXXL",
+      "type": "Lecture",
+      "room": "T202",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "PCYXXXL",
+      "code": "PCYXXXL",
+      "type": "Lecture",
+      "room": "T202",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PCYXXXL",
+      "code": "PCYXXXL",
+      "type": "Lecture",
+      "room": "T202",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PCYXXXL",
+      "code": "PCYXXXL",
+      "type": "Lecture",
+      "room": "T202",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "PHUXXXL",
+      "code": "PHUXXXL",
+      "type": "Lecture",
+      "room": "T202",
+      "options": []
+    }
+  ]
+}

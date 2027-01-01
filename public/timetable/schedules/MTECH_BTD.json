@@ -1,0 +1,368 @@
+{
+  "batch": "MTECH_BTD",
+  "semester": {
+    "label": "EVEN 26-27"
+  },
+  "classes": [
+    {
+      "day": "Monday",
+      "start_time": "08:50",
+      "end_time": "09:40",
+      "subject": "PBY212L",
+      "code": "PBY212L",
+      "type": "Lecture",
+      "room": "E109",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "PBY222L",
+      "code": "PBY222L",
+      "type": "Lecture",
+      "room": "E109",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PBY213L",
+      "code": "PBY213L",
+      "type": "Lecture",
+      "room": "E109",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PBY212T",
+      "code": "PBY212T",
+      "type": "Tutorial",
+      "room": "E109",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "PBY211L",
+      "code": "PBY211L",
+      "type": "Lecture",
+      "room": "E109",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "PBY233L",
+      "code": "PBY233L",
+      "type": "Lecture",
+      "room": "E103",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "PBY211P",
+      "code": "PBY211P",
+      "type": "Practical",
+      "room": "PBY211P",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "PBY211P",
+      "code": "PBY211P",
+      "type": "Practical",
+      "room": "PBY211P",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "08:50",
+      "end_time": "09:40",
+      "subject": "PBY212L",
+      "code": "PBY212L",
+      "type": "Lecture",
+      "room": "E109",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "PBY213L",
+      "code": "PBY213L",
+      "type": "Lecture",
+      "room": "E109",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PBY214L",
+      "code": "PBY214L",
+      "type": "Lecture",
+      "room": "E109",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "PBY211L",
+      "code": "PBY211L",
+      "type": "Lecture",
+      "room": "E109",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "PBY231L",
+      "code": "PBY231L",
+      "type": "Lecture",
+      "room": "E109",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "PBY231P / PBY233P",
+      "code": "PBY231P/PBY233P",
+      "type": "Practical",
+      "room": "PBY231P/PBY233P",
+      "options": [
+        {
+          "subject_code": "PBY231P",
+          "subject_name": null,
+          "type": "Practical",
+          "place": "PBY231P",
+          "teacher": "STEP"
+        },
+        {
+          "subject_code": "PBY233P",
+          "subject_name": null,
+          "type": "Practical",
+          "place": "PBY233P",
+          "teacher": "BIOINFO"
+        }
+      ]
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "PBY231P / PBY233P",
+      "code": "PBY231P/PBY233P",
+      "type": "Practical",
+      "room": "PBY231P/PBY233P",
+      "options": [
+        {
+          "subject_code": "PBY231P",
+          "subject_name": null,
+          "type": "Practical",
+          "place": "PBY231P",
+          "teacher": "STEP"
+        },
+        {
+          "subject_code": "PBY233P",
+          "subject_name": null,
+          "type": "Practical",
+          "place": "PBY233P",
+          "teacher": "BIOINFO"
+        }
+      ]
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "PBY211L",
+      "code": "PBY211L",
+      "type": "Lecture",
+      "room": "E109",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PBY213L",
+      "code": "PBY213L",
+      "type": "Lecture",
+      "room": "E109",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PBY222L",
+      "code": "PBY222L",
+      "type": "Lecture",
+      "room": "E109",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "PBY214L",
+      "code": "PBY214L",
+      "type": "Lecture",
+      "room": "E109",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "PBY233L",
+      "code": "PBY233L",
+      "type": "Lecture",
+      "room": "E108",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "PBY233L",
+      "code": "PBY233L",
+      "type": "Lecture",
+      "room": "E108",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "08:50",
+      "end_time": "09:40",
+      "subject": "PBY214L",
+      "code": "PBY214L",
+      "type": "Lecture",
+      "room": "E107",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "PBY222L",
+      "code": "PBY222L",
+      "type": "Lecture",
+      "room": "E107",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PBY214P",
+      "code": "PBY214P",
+      "type": "Practical",
+      "room": "PBY214P",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PBY214P",
+      "code": "PBY214P",
+      "type": "Practical",
+      "room": "PBY214P",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "PBY221L",
+      "code": "PBY221L",
+      "type": "Lecture",
+      "room": "E106",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "PBY221L",
+      "code": "PBY221L",
+      "type": "Lecture",
+      "room": "E109",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "PBY212L",
+      "code": "PBY212L",
+      "type": "Lecture",
+      "room": "E109",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "PBY231L",
+      "code": "PBY231L",
+      "type": "Lecture",
+      "room": "E109",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "08:50",
+      "end_time": "09:40",
+      "subject": "PBY231L",
+      "code": "PBY231L",
+      "type": "Lecture",
+      "room": "E109",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "PBY221L",
+      "code": "PBY221L",
+      "type": "Lecture",
+      "room": "E109",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "PBY212P",
+      "code": "PBY212P",
+      "type": "Practical",
+      "room": "PBY212P",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "PBY212P",
+      "code": "PBY212P",
+      "type": "Practical",
+      "room": "PBY212P",
+      "options": []
+    }
+  ]
+}

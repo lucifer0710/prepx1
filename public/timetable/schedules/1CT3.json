@@ -1,0 +1,493 @@
+{
+  "batch": "1CT3",
+  "semester": {
+    "label": "EVEN 26-27"
+  },
+  "classes": [
+    {
+      "day": "Monday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "PCS222L",
+      "code": "PCS222L",
+      "type": "Lecture",
+      "room": "LP106",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PCS217L / PCS221L / PCS224L",
+      "code": "PCS217L/PCS221L/PCS224L",
+      "type": "Lecture",
+      "room": "LP106/LP108/LP109",
+      "options": [
+        {
+          "subject_code": "PCS217L",
+          "subject_name": null,
+          "type": "Lecture",
+          "place": "LP106",
+          "teacher": "HAR"
+        },
+        {
+          "subject_code": "PCS221L",
+          "subject_name": null,
+          "type": "Lecture",
+          "place": "LP108",
+          "teacher": "AMO"
+        },
+        {
+          "subject_code": "PCS224L",
+          "subject_name": null,
+          "type": "Lecture",
+          "place": "LP109",
+          "teacher": "MAK"
+        }
+      ]
+    },
+    {
+      "day": "Monday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PCS227L / PCS226L",
+      "code": "PCS227L/PCS226L",
+      "type": "Lecture",
+      "room": "LP106/LP108",
+      "options": [
+        {
+          "subject_code": "PCS227L",
+          "subject_name": null,
+          "type": "Lecture",
+          "place": "LP106",
+          "teacher": "SRR"
+        },
+        {
+          "subject_code": "PCS226L",
+          "subject_name": null,
+          "type": "Lecture",
+          "place": "LP108",
+          "teacher": "STT"
+        }
+      ]
+    },
+    {
+      "day": "Monday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "PCS109L",
+      "code": "PCS109L",
+      "type": "Lecture",
+      "room": "LP105",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "PCS223L",
+      "code": "PCS223L",
+      "type": "Lecture",
+      "room": "LP105",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "PCS220L",
+      "code": "PCS220L",
+      "type": "Lecture",
+      "room": "LP105",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "08:00",
+      "end_time": "08:50",
+      "subject": "PCS220L",
+      "code": "PCS220L",
+      "type": "Lecture",
+      "room": "LP107",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "08:50",
+      "end_time": "09:40",
+      "subject": "PCS223L",
+      "code": "PCS223L",
+      "type": "Lecture",
+      "room": "LP107",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "PCS109L",
+      "code": "PCS109L",
+      "type": "Lecture",
+      "room": "LP107",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PCS22L",
+      "code": "PCS22L",
+      "type": "Lecture",
+      "room": "LP107",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PCS109P",
+      "code": "PCS109P",
+      "type": "Practical",
+      "room": "HPC(L312)",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "PCS109P",
+      "code": "PCS109P",
+      "type": "Practical",
+      "room": "HPC(L312)",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PCS217L / PCS221L / PCS224L",
+      "code": "PCS217L/PCS221L/PCS224L",
+      "type": "Lecture",
+      "room": "LP106/LP108/LP109",
+      "options": [
+        {
+          "subject_code": "PCS217L",
+          "subject_name": null,
+          "type": "Lecture",
+          "place": "LP106",
+          "teacher": "HAR"
+        },
+        {
+          "subject_code": "PCS221L",
+          "subject_name": null,
+          "type": "Lecture",
+          "place": "LP108",
+          "teacher": "AMO"
+        },
+        {
+          "subject_code": "PCS224L",
+          "subject_name": null,
+          "type": "Lecture",
+          "place": "LP109",
+          "teacher": "MAK"
+        }
+      ]
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "PCS227L / PCS226L",
+      "code": "PCS227L/PCS226L",
+      "type": "Lecture",
+      "room": "LP106/LP108",
+      "options": [
+        {
+          "subject_code": "PCS227L",
+          "subject_name": null,
+          "type": "Lecture",
+          "place": "LP106",
+          "teacher": "SRR"
+        },
+        {
+          "subject_code": "PCS226L",
+          "subject_name": null,
+          "type": "Lecture",
+          "place": "LP108",
+          "teacher": "STT"
+        }
+      ]
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "PCS217P / PCS221P / PCS224P",
+      "code": "PCS217P/PCS221P/PCS224P",
+      "type": "Practical",
+      "room": "ISI(L408)/IOT(L302)/IS2(L409)",
+      "options": [
+        {
+          "subject_code": "PCS217P",
+          "subject_name": null,
+          "type": "Practical",
+          "place": "ISI(L408)",
+          "teacher": "HAR"
+        },
+        {
+          "subject_code": "PCS221P",
+          "subject_name": null,
+          "type": "Practical",
+          "place": "IOT(L302)",
+          "teacher": "AMO"
+        },
+        {
+          "subject_code": "PCS224P",
+          "subject_name": null,
+          "type": "Practical",
+          "place": "IS2(L409)",
+          "teacher": "MAK"
+        }
+      ]
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "PCS217P / PCS221P / PCS224P",
+      "code": "PCS217P/PCS221P/PCS224P",
+      "type": "Practical",
+      "room": "ISI(L408)/IOT(L302)/IS2(L409)",
+      "options": [
+        {
+          "subject_code": "PCS217P",
+          "subject_name": null,
+          "type": "Practical",
+          "place": "ISI(L408)",
+          "teacher": "HAR"
+        },
+        {
+          "subject_code": "PCS221P",
+          "subject_name": null,
+          "type": "Practical",
+          "place": "IOT(L302)",
+          "teacher": "AMO"
+        },
+        {
+          "subject_code": "PCS224P",
+          "subject_name": null,
+          "type": "Practical",
+          "place": "IS2(L409)",
+          "teacher": "MAK"
+        }
+      ]
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "PCS226P / PCS227P",
+      "code": "PCS226P/PCS227P",
+      "type": "Practical",
+      "room": "ISI(L408)/L003",
+      "options": [
+        {
+          "subject_code": "PCS226P",
+          "subject_name": null,
+          "type": "Practical",
+          "place": "ISI(L408)",
+          "teacher": "STT"
+        },
+        {
+          "subject_code": "PCS227P",
+          "subject_name": null,
+          "type": "Practical",
+          "place": "L003",
+          "teacher": "SRR"
+        }
+      ]
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "PCS226P / PCS227P",
+      "code": "PCS226P/PCS227P",
+      "type": "Practical",
+      "room": "ISI(L408)/L003",
+      "options": [
+        {
+          "subject_code": "PCS226P",
+          "subject_name": null,
+          "type": "Practical",
+          "place": "ISI(L408)",
+          "teacher": "STT"
+        },
+        {
+          "subject_code": "PCS227P",
+          "subject_name": null,
+          "type": "Practical",
+          "place": "L003",
+          "teacher": "SRR"
+        }
+      ]
+    },
+    {
+      "day": "Thursday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "PCS220P",
+      "code": "PCS220P",
+      "type": "Practical",
+      "room": "ML(L007)",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PCS220P",
+      "code": "PCS220P",
+      "type": "Practical",
+      "room": "ML(L007)",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PCS222P",
+      "code": "PCS222P",
+      "type": "Practical",
+      "room": "ML(L009)",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "PCS222P",
+      "code": "PCS222P",
+      "type": "Practical",
+      "room": "ML(L009)",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "PCS220L",
+      "code": "PCS220L",
+      "type": "Lecture",
+      "room": "LP106",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "PCS223L",
+      "code": "PCS223L",
+      "type": "Lecture",
+      "room": "LP106",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "PCS223L",
+      "code": "PCS223L",
+      "type": "Lecture",
+      "room": "NA1(L102)",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "PCS223L",
+      "code": "PCS223L",
+      "type": "Lecture",
+      "room": "NA1(L102)",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "PCS109L",
+      "code": "PCS109L",
+      "type": "Lecture",
+      "room": "LP106",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PCS222L",
+      "code": "PCS222L",
+      "type": "Lecture",
+      "room": "LP106",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PCS217L / PCS221L / PCS224L",
+      "code": "PCS217L/PCS221L/PCS224L",
+      "type": "Lecture",
+      "room": "LP106/LP108/LP109",
+      "options": [
+        {
+          "subject_code": "PCS217L",
+          "subject_name": null,
+          "type": "Lecture",
+          "place": "LP106",
+          "teacher": "HAR"
+        },
+        {
+          "subject_code": "PCS221L",
+          "subject_name": null,
+          "type": "Lecture",
+          "place": "LP108",
+          "teacher": "AMO"
+        },
+        {
+          "subject_code": "PCS224L",
+          "subject_name": null,
+          "type": "Lecture",
+          "place": "LP109",
+          "teacher": "MAK"
+        }
+      ]
+    },
+    {
+      "day": "Friday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "PCS227L / PCS226L",
+      "code": "PCS227L/PCS226L",
+      "type": "Lecture",
+      "room": "LP106/LP108",
+      "options": [
+        {
+          "subject_code": "PCS227L",
+          "subject_name": null,
+          "type": "Lecture",
+          "place": "LP106",
+          "teacher": "SRR"
+        },
+        {
+          "subject_code": "PCS226L",
+          "subject_name": null,
+          "type": "Lecture",
+          "place": "LP108",
+          "teacher": "STT"
+        }
+      ]
+    }
+  ]
+}

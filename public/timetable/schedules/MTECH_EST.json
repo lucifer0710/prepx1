@@ -1,0 +1,268 @@
+{
+  "batch": "MTECH_EST",
+  "semester": {
+    "label": "EVEN 26-27"
+  },
+  "classes": [
+    {
+      "day": "Wednesday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "PES225L",
+      "code": "PES225L",
+      "type": "Lecture",
+      "room": "F304",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PES205L",
+      "code": "PES205L",
+      "type": "Lecture",
+      "room": "F304",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PES216L",
+      "code": "PES216L",
+      "type": "Lecture",
+      "room": "F304",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "PES205P",
+      "code": "PES205P",
+      "type": "Practical",
+      "room": "H108",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "PES205P",
+      "code": "PES205P",
+      "type": "Practical",
+      "room": "H108",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "PES225L",
+      "code": "PES225L",
+      "type": "Lecture",
+      "room": "F304",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PES205L",
+      "code": "PES205L",
+      "type": "Lecture",
+      "room": "F304",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PES216T",
+      "code": "PES216T",
+      "type": "Tutorial",
+      "room": "F304",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "PES225T",
+      "code": "PES225T",
+      "type": "Tutorial",
+      "room": "F304",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "PES216T",
+      "code": "PES216T",
+      "type": "Tutorial",
+      "room": "F304",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "PES216L",
+      "code": "PES216L",
+      "type": "Lecture",
+      "room": "F304",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PES205L",
+      "code": "PES205L",
+      "type": "Lecture",
+      "room": "F304",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PES225L",
+      "code": "PES225L",
+      "type": "Lecture",
+      "room": "F304",
+      "options": []
+    },
+    {
+      "day": "Saturday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "PES206L",
+      "code": "PES206L",
+      "type": "Lecture",
+      "room": "F304",
+      "options": []
+    },
+    {
+      "day": "Saturday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PES206P",
+      "code": "PES206P",
+      "type": "Practical",
+      "room": "DEE103",
+      "options": []
+    },
+    {
+      "day": "Saturday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PES206P",
+      "code": "PES206P",
+      "type": "Practical",
+      "room": "DEE103",
+      "options": []
+    },
+    {
+      "day": "Saturday",
+      "start_time": "13:00",
+      "end_time": "13:50",
+      "subject": "PES206L",
+      "code": "PES206L",
+      "type": "Lecture",
+      "room": "F304",
+      "options": []
+    },
+    {
+      "day": "Saturday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "PES206T",
+      "code": "PES206T",
+      "type": "Tutorial",
+      "room": "F304",
+      "options": []
+    },
+    {
+      "day": "Saturday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "PES206T",
+      "code": "PES206T",
+      "type": "Tutorial",
+      "room": "F304",
+      "options": []
+    },
+    {
+      "day": "Sunday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "PES213L",
+      "code": "PES213L",
+      "type": "Lecture",
+      "room": "F304",
+      "options": []
+    },
+    {
+      "day": "Sunday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "PES227L",
+      "code": "PES227L",
+      "type": "Lecture",
+      "room": "F304",
+      "options": []
+    },
+    {
+      "day": "Sunday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "PES213T",
+      "code": "PES213T",
+      "type": "Tutorial",
+      "room": "F304",
+      "options": []
+    },
+    {
+      "day": "Sunday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "PES227L",
+      "code": "PES227L",
+      "type": "Lecture",
+      "room": "F304",
+      "options": []
+    },
+    {
+      "day": "Sunday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "PES213L",
+      "code": "PES213L",
+      "type": "Lecture",
+      "room": "F304",
+      "options": []
+    },
+    {
+      "day": "Sunday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "PES227L",
+      "code": "PES227L",
+      "type": "Lecture",
+      "room": "F304",
+      "options": []
+    },
+    {
+      "day": "Sunday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "PES213L",
+      "code": "PES213L",
+      "type": "Lecture",
+      "room": "F304",
+      "options": []
+    }
+  ]
+}

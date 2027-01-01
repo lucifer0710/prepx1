@@ -1,0 +1,364 @@
+{
+  "batch": "1MCA4",
+  "semester": {
+    "label": "EVEN 26-27"
+  },
+  "classes": [
+    {
+      "day": "Monday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "MCA205L",
+      "code": "MCA205L",
+      "type": "Lecture",
+      "room": "LP106",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "MCA204L",
+      "code": "MCA204L",
+      "type": "Lecture",
+      "room": "LP106",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "MCA202L",
+      "code": "MCA202L",
+      "type": "Lecture",
+      "room": "LP106",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "MCA108L",
+      "code": "MCA108L",
+      "type": "Lecture",
+      "room": "LP106",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "MCA212L / MCA208L / MCA213L",
+      "code": "MCA212L/MCA208L/MCA213L",
+      "type": "Lecture",
+      "room": "LP108/LP109/LP106",
+      "options": [
+        {
+          "subject_code": "MCA212L",
+          "subject_name": null,
+          "type": "Lecture",
+          "place": "LP108",
+          "teacher": "RJK"
+        },
+        {
+          "subject_code": "MCA208L",
+          "subject_name": null,
+          "type": "Lecture",
+          "place": "LP109",
+          "teacher": "RAH"
+        },
+        {
+          "subject_code": "MCA213L",
+          "subject_name": null,
+          "type": "Lecture",
+          "place": "LP106",
+          "teacher": "NEG"
+        }
+      ]
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "MCA212L / MCA208L / MCA213L",
+      "code": "MCA212L/MCA208L/MCA213L",
+      "type": "Lecture",
+      "room": "LP108/LP109/LP106",
+      "options": [
+        {
+          "subject_code": "MCA212L",
+          "subject_name": null,
+          "type": "Lecture",
+          "place": "LP108",
+          "teacher": "RJK"
+        },
+        {
+          "subject_code": "MCA208L",
+          "subject_name": null,
+          "type": "Lecture",
+          "place": "LP109",
+          "teacher": "RAH"
+        },
+        {
+          "subject_code": "MCA213L",
+          "subject_name": null,
+          "type": "Lecture",
+          "place": "LP106",
+          "teacher": "NEG"
+        }
+      ]
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "MCA211L",
+      "code": "MCA211L",
+      "type": "Lecture",
+      "room": "LP106",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "MCA205L",
+      "code": "MCA205L",
+      "type": "Lecture",
+      "room": "LP106",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "08:00",
+      "end_time": "08:50",
+      "subject": "MCA205L",
+      "code": "MCA205L",
+      "type": "Lecture",
+      "room": "LP106",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "08:50",
+      "end_time": "09:40",
+      "subject": "MCA108L",
+      "code": "MCA108L",
+      "type": "Lecture",
+      "room": "LP106",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "MCA211L",
+      "code": "MCA211L",
+      "type": "Lecture",
+      "room": "LP106",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "MCA212L / MCA208L / MCA213L",
+      "code": "MCA212L/MCA208L/MCA213L",
+      "type": "Lecture",
+      "room": "LP108/LP109/F109",
+      "options": [
+        {
+          "subject_code": "MCA212L",
+          "subject_name": null,
+          "type": "Lecture",
+          "place": "LP108",
+          "teacher": "RJK"
+        },
+        {
+          "subject_code": "MCA208L",
+          "subject_name": null,
+          "type": "Lecture",
+          "place": "LP109",
+          "teacher": "RAH"
+        },
+        {
+          "subject_code": "MCA213L",
+          "subject_name": null,
+          "type": "Lecture",
+          "place": "F109",
+          "teacher": "NEG"
+        }
+      ]
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "MCA204P",
+      "code": "MCA204P",
+      "type": "Practical",
+      "room": "AI(L307)",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "MCA204P",
+      "code": "MCA204P",
+      "type": "Practical",
+      "room": "AI(L307)",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "MCA208P",
+      "code": "MCA208P",
+      "type": "Practical",
+      "room": "DT(L308)",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "MCA208P",
+      "code": "MCA208P",
+      "type": "Practical",
+      "room": "DT(L308)",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "08:00",
+      "end_time": "08:50",
+      "subject": "MCA205P",
+      "code": "MCA205P",
+      "type": "Practical",
+      "room": "IS-1(L408)",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "08:50",
+      "end_time": "09:40",
+      "subject": "MCA205P",
+      "code": "MCA205P",
+      "type": "Practical",
+      "room": "IS-1(L408)",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "MCA211L",
+      "code": "MCA211L",
+      "type": "Lecture",
+      "room": "LP106",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "MCA202L",
+      "code": "MCA202L",
+      "type": "Lecture",
+      "room": "LP106",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "MCA212P",
+      "code": "MCA212P",
+      "type": "Practical",
+      "room": "AI(L307)",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "MCA212P",
+      "code": "MCA212P",
+      "type": "Practical",
+      "room": "AI(L307)",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "08:00",
+      "end_time": "08:50",
+      "subject": "MCA108P",
+      "code": "MCA108P",
+      "type": "Practical",
+      "room": "SS1(L201)",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "08:50",
+      "end_time": "09:40",
+      "subject": "MCA108P",
+      "code": "MCA108P",
+      "type": "Practical",
+      "room": "SS1(L201)",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "MCA202P",
+      "code": "MCA202P",
+      "type": "Practical",
+      "room": "SE-1(L104)",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "MCA202P",
+      "code": "MCA202P",
+      "type": "Practical",
+      "room": "SE-1(L104)",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "MCA204L",
+      "code": "MCA204L",
+      "type": "Lecture",
+      "room": "LP106",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "MCA204L",
+      "code": "MCA204L",
+      "type": "Lecture",
+      "room": "LP106",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "MCA202L",
+      "code": "MCA202L",
+      "type": "Lecture",
+      "room": "LP106",
+      "options": []
+    }
+  ]
+}

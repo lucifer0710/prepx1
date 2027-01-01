@@ -896,6 +896,10 @@
         "course_name": "SOFTWARE DESIGN PRINCIPLES"
     },
     {
+        "course_code": "UCS520",
+        "course_name": "COMPUTER NETWORKS"
+    },
+    {
         "course_code": "UCS531",
         "course_name": "CLOUD COMPUTING"
     },

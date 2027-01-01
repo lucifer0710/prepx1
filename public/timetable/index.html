@@ -297,5 +297,54 @@
         </div>
     </div>
 <script src="script.js"></script>
+<script>
+(function () {
+    const EXTRA_BATCHES = [
+        "1A11PG","1A12PG","1CT1","1CT2","1CT3","1CT4","1J12",
+        "1MCA1","1MCA2","1MCA3","1MCA4","1MCA5",
+        "2B14","2MCA","2P11","2P12","2P13","2P14","2Q42",
+        "3C81","3C82",
+        "4A12","4L11","4P11","4P12","4P13","4P14",
+        "ME_EV","ME_MEE","ME_STRUCTURES","ME_TRANSPORTATION",
+        "MSC_BTD1","MSC_BTD2","MSC_CHEM1","MSC_CHEM2","MSC_PHY1","MSC_PHY2",
+        "MTECH_BTD","MTECH_EST","MTECH_VLSI"
+    ];
+
+    function ensureExtraBatches() {
+        const list = document.getElementById('batchList');
+        if (!list) return;
+        const existing = new Set(Array.from(list.options, o => o.value));
+        let changed = false;
+        for (const b of EXTRA_BATCHES) {
+            if (!existing.has(b)) {
+                existing.add(b);
+                changed = true;
+            }
+        }
+        if (!changed) return;
+        const sorted = Array.from(existing).sort((a, b) => a.localeCompare(b));
+        const frag = document.createDocumentFragment();
+        for (const b of sorted) {
+            const opt = document.createElement('option');
+            opt.value = b;
+            frag.appendChild(opt);
+        }
+        list.innerHTML = '';
+        list.appendChild(frag);
+    }
+
+    ensureExtraBatches();
+    document.addEventListener('DOMContentLoaded', ensureExtraBatches);
+    window.addEventListener('load', ensureExtraBatches);
+
+    const origOpenBatchModal = window.openBatchModal;
+    if (typeof origOpenBatchModal === 'function') {
+        window.openBatchModal = function () {
+            ensureExtraBatches();
+            return origOpenBatchModal.apply(this, arguments);
+        };
+    }
+})();
+</script>
 </body>
 </html>

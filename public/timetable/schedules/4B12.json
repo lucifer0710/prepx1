@@ -1,107 +1,300 @@
 {
   "batch": "4B12",
   "semester": {
-    "label": "EVEN 25-26"
+    "label": "EVEN 26-27"
   },
   "classes": [
     {
       "day": "Monday",
-      "start_time": "09:40",
-      "end_time": "10:30",
-      "subject": "Infrastructure Contracts & Risk Management",
-      "code": "UCE863L",
-      "type": "Lecture",
-      "room": "F107/F311",
-      "options": []
-    },
-    {
-      "day": "Monday",
-      "start_time": "10:30",
-      "end_time": "11:20",
-      "subject": "Design Of Structures",
-      "code": "UCE807L",
-      "type": "Lecture",
-      "room": "F107",
-      "options": []
-    },
-    {
-      "day": "Monday",
       "start_time": "11:20",
       "end_time": "12:10",
-      "subject": "Design Of Smart & Sustainable Public Utilities",
-      "code": "UCE853L",
-      "type": "Lecture",
-      "room": "F107/F306",
+      "subject": "Geotechnics for Design of Underground Structures",
+      "code": "UCE824T",
+      "type": "Tutorial",
+      "room": "E207",
       "options": []
     },
     {
       "day": "Monday",
+      "start_time": "13:00",
+      "end_time": "13:50",
+      "subject": "Introduction to Cyber Security / Technologies for Sustainable Development / Introductory Course in French / Introduction to Corporate Finance / Creative Writing / Graph Theory and Applications / Campus 2 Corporate",
+      "code": "UCS002L/UEN006L/UHU016L/UHU018L/UHU051L/UMA069L/UTD004L",
+      "type": "Lecture",
+      "room": "LP101/F209/F102/LP106/F308/F103/T101",
+      "options": [
+        {
+          "subject_code": "UCS002L",
+          "subject_name": "Introduction to Cyber Security",
+          "type": "Lecture",
+          "place": "LP101",
+          "teacher": "NEG"
+        },
+        {
+          "subject_code": "UEN006L",
+          "subject_name": "Technologies for Sustainable Development",
+          "type": "Lecture",
+          "place": "F209",
+          "teacher": "GAG"
+        },
+        {
+          "subject_code": "UHU016L",
+          "subject_name": "Introductory Course in French",
+          "type": "Lecture",
+          "place": "F102",
+          "teacher": "?"
+        },
+        {
+          "subject_code": "UHU018L",
+          "subject_name": "Introduction to Corporate Finance",
+          "type": "Lecture",
+          "place": "LP106",
+          "teacher": "SCB"
+        },
+        {
+          "subject_code": "UHU051L",
+          "subject_name": "Creative Writing",
+          "type": "Lecture",
+          "place": "F308",
+          "teacher": "DKS"
+        },
+        {
+          "subject_code": "UMA069L",
+          "subject_name": "Graph Theory and Applications",
+          "type": "Lecture",
+          "place": "F103",
+          "teacher": "AM"
+        },
+        {
+          "subject_code": "UTD004L",
+          "subject_name": "Campus 2 Corporate",
+          "type": "Lecture",
+          "place": "T101",
+          "teacher": "?"
+        }
+      ]
+    },
+    {
+      "day": "Monday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005P",
+      "type": "Practical",
+      "room": "F204",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005P",
+      "type": "Practical",
+      "room": "F204",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "Prestressed Concrete Structures",
+      "code": "UCE838T",
+      "type": "Tutorial",
+      "room": "E106",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "Design Of Structures / Pavement Analysis and Design",
+      "code": "UCE807T/UCE858T",
+      "type": "Tutorial",
+      "room": "E106/E207",
+      "options": [
+        {
+          "subject_code": "UCE807T",
+          "subject_name": "Design Of Structures",
+          "type": "Tutorial",
+          "place": "E106",
+          "teacher": "PPB"
+        },
+        {
+          "subject_code": "UCE858T",
+          "subject_name": "Pavement Analysis and Design",
+          "type": "Tutorial",
+          "place": "E207",
+          "teacher": "TNC"
+        }
+      ]
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "Prestressed Concrete Structures",
+      "code": "UCE838",
+      "type": "Unknown",
+      "room": "E106/E311/E302",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "Design Of Structures / Design of Reinforced Earth Structures / Integrated Watershed Management / Pavement Analysis and Design",
+      "code": "UCE807L/UCE855L/UCE857L/UCE858L",
+      "type": "Lecture",
+      "room": "E101/F207/F307/E106",
+      "options": [
+        {
+          "subject_code": "UCE807L",
+          "subject_name": "Design Of Structures",
+          "type": "Lecture",
+          "place": "E101",
+          "teacher": "PPB"
+        },
+        {
+          "subject_code": "UCE855L",
+          "subject_name": "Design of Reinforced Earth Structures",
+          "type": "Lecture",
+          "place": "F207",
+          "teacher": "APR"
+        },
+        {
+          "subject_code": "UCE857L",
+          "subject_name": "Integrated Watershed Management",
+          "type": "Lecture",
+          "place": "F307",
+          "teacher": "RBB"
+        },
+        {
+          "subject_code": "UCE858L",
+          "subject_name": "Pavement Analysis and Design",
+          "type": "Lecture",
+          "place": "E106",
+          "teacher": "TNC"
+        }
+      ]
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "SEISMIC RESISTANT DESIGN OF STRUCTURES",
+      "code": "UCE809L",
+      "type": "Lecture",
+      "room": "E106",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
       "start_time": "12:10",
       "end_time": "13:00",
-      "subject": "Geotechiques For Design Of Underground Structures",
-      "code": "UCE864T",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005L",
+      "type": "Lecture",
+      "room": "B303",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "SEISMIC RESISTANT DESIGN OF STRUCTURES",
+      "code": "UCE809T",
       "type": "Tutorial",
-      "room": "F107",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "10:30",
-      "end_time": "11:20",
-      "subject": "Design Of Structures",
-      "code": "UCE807L",
-      "type": "Lecture",
-      "room": "F107",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "11:20",
-      "end_time": "12:10",
-      "subject": null,
-      "code": null,
-      "type": "Unknown",
-      "room": "UCE838/864/853L",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "08:50",
-      "end_time": "09:40",
-      "subject": "Design Of Structures",
-      "code": "UCE807L",
-      "type": "Lecture",
-      "room": "F107",
+      "room": "E207",
       "options": []
     },
     {
       "day": "Wednesday",
       "start_time": "09:40",
       "end_time": "10:30",
-      "subject": "Seismic Resistant Design Of Structures",
-      "code": "UCE808L",
+      "subject": "Design Of Structures / Design of Reinforced Earth Structures / Integrated Watershed Management / Pavement Analysis and Design",
+      "code": "UCE807L/UCE855L/UCE857L/UCE858L",
       "type": "Lecture",
-      "room": "F107",
-      "options": []
+      "room": "E311/F206/F207/E106",
+      "options": [
+        {
+          "subject_code": "UCE807L",
+          "subject_name": "Design Of Structures",
+          "type": "Lecture",
+          "place": "E311",
+          "teacher": "PPB"
+        },
+        {
+          "subject_code": "UCE855L",
+          "subject_name": "Design of Reinforced Earth Structures",
+          "type": "Lecture",
+          "place": "F206",
+          "teacher": "APR"
+        },
+        {
+          "subject_code": "UCE857L",
+          "subject_name": "Integrated Watershed Management",
+          "type": "Lecture",
+          "place": "F207",
+          "teacher": "RBB"
+        },
+        {
+          "subject_code": "UCE858L",
+          "subject_name": "Pavement Analysis and Design",
+          "type": "Lecture",
+          "place": "E106",
+          "teacher": "TNC"
+        }
+      ]
     },
     {
       "day": "Wednesday",
       "start_time": "10:30",
       "end_time": "11:20",
-      "subject": "Infrastructure Contracts & Risk Management",
-      "code": "UCE863L",
-      "type": "Lecture",
-      "room": "F107/E302",
+      "subject": "Prestressed Concrete Structures",
+      "code": "UCE838",
+      "type": "Unknown",
+      "room": "E106/E309/F307/B208",
       "options": []
     },
     {
       "day": "Wednesday",
       "start_time": "11:20",
       "end_time": "12:10",
-      "subject": "Geotechiques For Design Of Underground Structures",
-      "code": "UCE864L",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005L",
       "type": "Lecture",
-      "room": "LP109/E302",
+      "room": "B301",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "SEISMIC RESISTANT DESIGN OF STRUCTURES",
+      "code": "UCE809L",
+      "type": "Lecture",
+      "room": "E106",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "Design of Reinforced Earth Structures",
+      "code": "UCE855",
+      "type": "Unknown",
+      "room": "E207/E105",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "SEISMIC RESISTANT DESIGN OF STRUCTURES",
+      "code": "UCE809L",
+      "type": "Lecture",
+      "room": "E106",
       "options": []
     },
     {
@@ -109,134 +302,153 @@
       "start_time": "11:20",
       "end_time": "12:10",
       "subject": "Prestressed Concrete Structures",
-      "code": "UCE838L",
-      "type": "Lecture",
-      "room": "LP109",
-      "options": [
-        {
-          "subject_code": "UCE838L",
-          "subject_name": "Prestressed Concrete Structures",
-          "type": "Lecture",
-          "place": "LP109",
-          "teacher": "SHR"
-        },
-        {
-          "subject_code": "UCE853L",
-          "subject_name": "Design Of Smart & Sustainable Public Utilities",
-          "type": "Lecture",
-          "place": "E302",
-          "teacher": "ABK"
-        }
-      ]
+      "code": "UCE838",
+      "type": "Unknown",
+      "room": "E106/E207/F307/E303",
+      "options": []
     },
     {
       "day": "Thursday",
       "start_time": "12:10",
       "end_time": "13:00",
-      "subject": "Design Of Smart & Sustainable Public Utilities",
-      "code": "UCE853T",
-      "type": "Tutorial",
-      "room": null,
-      "options": []
-    },
-    {
-      "day": "Thursday",
-      "start_time": "13:50",
-      "end_time": "14:40",
-      "subject": "Humanities for Engineers",
-      "code": "UHU005L",
+      "subject": "Design Of Structures / Design of Reinforced Earth Structures / Integrated Watershed Management / Pavement Analysis and Design",
+      "code": "UCE807L/UCE855L/UCE857L/UCE858L",
       "type": "Lecture",
-      "room": "F107",
-      "options": []
-    },
-    {
-      "day": "Thursday",
-      "start_time": "14:40",
-      "end_time": "15:30",
-      "subject": "Seismic Resistant Design Of Structures",
-      "code": "UCE808L",
-      "type": "Lecture",
-      "room": "F107",
-      "options": []
-    },
-    {
-      "day": "Thursday",
-      "start_time": "15:30",
-      "end_time": "16:20",
-      "subject": "Humanities for Engineers",
-      "code": "UHU005P",
-      "type": "Practical",
-      "room": "E302",
-      "options": []
-    },
-    {
-      "day": "Thursday",
-      "start_time": "16:20",
-      "end_time": "17:10",
-      "subject": "Humanities for Engineers",
-      "code": "UHU005P",
-      "type": "Practical",
-      "room": "E302",
-      "options": []
+      "room": "E308/E314/F202/E108",
+      "options": [
+        {
+          "subject_code": "UCE807L",
+          "subject_name": "Design Of Structures",
+          "type": "Lecture",
+          "place": "E308",
+          "teacher": "PPB"
+        },
+        {
+          "subject_code": "UCE855L",
+          "subject_name": "Design of Reinforced Earth Structures",
+          "type": "Lecture",
+          "place": "E314",
+          "teacher": "APR"
+        },
+        {
+          "subject_code": "UCE857L",
+          "subject_name": "Integrated Watershed Management",
+          "type": "Lecture",
+          "place": "F202",
+          "teacher": "RBB"
+        },
+        {
+          "subject_code": "UCE858L",
+          "subject_name": "Pavement Analysis and Design",
+          "type": "Lecture",
+          "place": "E108",
+          "teacher": "TNC"
+        }
+      ]
     },
     {
       "day": "Friday",
       "start_time": "08:00",
       "end_time": "08:50",
-      "subject": "Design Of Structures",
-      "code": "UCE807T",
-      "type": "Tutorial",
-      "room": "E301",
-      "options": []
+      "subject": "Introduction to Cyber Security / Technologies for Sustainable Development / Introductory Course in French / Introduction to Corporate Finance / Creative Writing / Graph Theory and Applications / Campus 2 Corporate",
+      "code": "UCS002L/UEN006L/UHU016L/UHU018L/UHU051L/UMA069L/UTD004L",
+      "type": "Lecture",
+      "room": "LP101/F209/F102/LP106/F308/F103/T101",
+      "options": [
+        {
+          "subject_code": "UCS002L",
+          "subject_name": "Introduction to Cyber Security",
+          "type": "Lecture",
+          "place": "LP101",
+          "teacher": "NEG"
+        },
+        {
+          "subject_code": "UEN006L",
+          "subject_name": "Technologies for Sustainable Development",
+          "type": "Lecture",
+          "place": "F209",
+          "teacher": "GAG"
+        },
+        {
+          "subject_code": "UHU016L",
+          "subject_name": "Introductory Course in French",
+          "type": "Lecture",
+          "place": "F102",
+          "teacher": "?"
+        },
+        {
+          "subject_code": "UHU018L",
+          "subject_name": "Introduction to Corporate Finance",
+          "type": "Lecture",
+          "place": "LP106",
+          "teacher": "SCB"
+        },
+        {
+          "subject_code": "UHU051L",
+          "subject_name": "Creative Writing",
+          "type": "Lecture",
+          "place": "F308",
+          "teacher": "DKS"
+        },
+        {
+          "subject_code": "UMA069L",
+          "subject_name": "Graph Theory and Applications",
+          "type": "Lecture",
+          "place": "F103",
+          "teacher": "AM"
+        },
+        {
+          "subject_code": "UTD004L",
+          "subject_name": "Campus 2 Corporate",
+          "type": "Lecture",
+          "place": "T101",
+          "teacher": "?"
+        }
+      ]
     },
     {
       "day": "Friday",
       "start_time": "08:50",
       "end_time": "09:40",
-      "subject": "Seismic Resistant Design Of Structures",
-      "code": "UCE808T",
+      "subject": "Urban Transportation Planning / Life Cycle Assessment",
+      "code": "UCE822T/UCE825T",
       "type": "Tutorial",
-      "room": "F107",
-      "options": []
+      "room": "E106/E108",
+      "options": [
+        {
+          "subject_code": "UCE822T",
+          "subject_name": "Urban Transportation Planning",
+          "type": "Tutorial",
+          "place": "E106",
+          "teacher": "ABK"
+        },
+        {
+          "subject_code": "UCE825T",
+          "subject_name": "Life Cycle Assessment",
+          "type": "Tutorial",
+          "place": "E108",
+          "teacher": "NF1"
+        }
+      ]
     },
     {
       "day": "Friday",
       "start_time": "09:40",
       "end_time": "10:30",
-      "subject": "Humanities for Engineers",
-      "code": "UHU005L",
+      "subject": "Life Cycle Assessment",
+      "code": "UCE825L",
       "type": "Lecture",
-      "room": "F107",
-      "options": []
-    },
-    {
-      "day": "Friday",
-      "start_time": "10:30",
-      "end_time": "11:20",
-      "subject": "Infrastructure Contracts & Risk Management",
-      "code": "UCE863T",
-      "type": "Tutorial",
-      "room": "E302/F107",
-      "options": []
-    },
-    {
-      "day": "Friday",
-      "start_time": "11:20",
-      "end_time": "12:10",
-      "subject": "Infrastructure Contracts & Risk Management",
-      "code": "UCE863L",
-      "type": "Lecture",
-      "room": "E302/F107",
+      "room": "E108",
       "options": []
     },
     {
       "day": "Friday",
       "start_time": "15:30",
       "end_time": "16:20",
-      "subject": null,
-      "code": null,
-      "type": "Unknown",
-      "room": null,
+      "subject": "Capstone Project",
+      "code": "",
+      "type": "Practical",
+      "room": "",
       "options": []
     }
   ]

@@ -1,7 +1,450 @@
 {
   "batch": "4U11",
   "semester": {
-    "label": "ODD 26-27"
+    "label": "EVEN 26-27"
   },
-  "classes": []
+  "classes": [
+    {
+      "day": "Monday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "Geotechnics for Design of Underground Structures",
+      "code": "UCE824T",
+      "type": "Tutorial",
+      "room": "E207",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "13:00",
+      "end_time": "13:50",
+      "subject": "Introduction to Cyber Security / Technologies for Sustainable Development / Introductory Course in French / Introduction to Corporate Finance / Creative Writing / Graph Theory and Applications / Campus 2 Corporate",
+      "code": "UCS002L/UEN006L/UHU016L/UHU018L/UHU051L/UMA069L/UTD004L",
+      "type": "Lecture",
+      "room": "NEG/GAG/?/SCB/DKS/AM/?",
+      "options": [
+        {
+          "subject_code": "UCS002L",
+          "subject_name": "Introduction to Cyber Security",
+          "type": "Lecture",
+          "place": "NEG",
+          "teacher": null
+        },
+        {
+          "subject_code": "UEN006L",
+          "subject_name": "Technologies for Sustainable Development",
+          "type": "Lecture",
+          "place": "GAG",
+          "teacher": null
+        },
+        {
+          "subject_code": "UHU016L",
+          "subject_name": "Introductory Course in French",
+          "type": "Lecture",
+          "place": "?",
+          "teacher": null
+        },
+        {
+          "subject_code": "UHU018L",
+          "subject_name": "Introduction to Corporate Finance",
+          "type": "Lecture",
+          "place": "SCB",
+          "teacher": null
+        },
+        {
+          "subject_code": "UHU051L",
+          "subject_name": "Creative Writing",
+          "type": "Lecture",
+          "place": "DKS",
+          "teacher": null
+        },
+        {
+          "subject_code": "UMA069L",
+          "subject_name": "Graph Theory and Applications",
+          "type": "Lecture",
+          "place": "AM",
+          "teacher": null
+        },
+        {
+          "subject_code": "UTD004L",
+          "subject_name": "Campus 2 Corporate",
+          "type": "Lecture",
+          "place": "?",
+          "teacher": null
+        }
+      ]
+    },
+    {
+      "day": "Monday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005P",
+      "type": "Practical",
+      "room": "F206",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005P",
+      "type": "Practical",
+      "room": "F206",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "Sustainable and Smart Materials",
+      "code": "UCE837T",
+      "type": "Tutorial",
+      "room": "E103",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "Design Of Structures / Advanced Transportation Engineering",
+      "code": "UCE807T/UCC821T",
+      "type": "Tutorial",
+      "room": "E106/E103",
+      "options": [
+        {
+          "subject_code": "UCE807T",
+          "subject_name": "Design Of Structures",
+          "type": "Tutorial",
+          "place": "E106",
+          "teacher": "PPB"
+        },
+        {
+          "subject_code": "UCC821T",
+          "subject_name": "Advanced Transportation Engineering",
+          "type": "Tutorial",
+          "place": "E103",
+          "teacher": "NEN"
+        }
+      ]
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "Prestressed Concrete Structures",
+      "code": "UCE838",
+      "type": "Unknown",
+      "room": "E106/E207/E302",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "Design Of Structures / Design of Reinforced Earth Structures / Advanced Transportation Engineering / Integrated Watershed Management",
+      "code": "UCE807L/UCE855L/UCC821L/UCE857L",
+      "type": "Lecture",
+      "room": "E101/F207/E207/F307",
+      "options": [
+        {
+          "subject_code": "UCE807L",
+          "subject_name": "Design Of Structures",
+          "type": "Lecture",
+          "place": "E101",
+          "teacher": "PPB"
+        },
+        {
+          "subject_code": "UCE855L",
+          "subject_name": "Design of Reinforced Earth Structures",
+          "type": "Lecture",
+          "place": "F207",
+          "teacher": "APR"
+        },
+        {
+          "subject_code": "UCC821L",
+          "subject_name": "Advanced Transportation Engineering",
+          "type": "Lecture",
+          "place": "E207",
+          "teacher": "NEN"
+        },
+        {
+          "subject_code": "UCE857L",
+          "subject_name": "Integrated Watershed Management",
+          "type": "Lecture",
+          "place": "F307",
+          "teacher": "RBB"
+        }
+      ]
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "EARTHQUAKE ENGINEERING & SIMULATION",
+      "code": "UCC801L",
+      "type": "Lecture",
+      "room": "E207",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005L",
+      "type": "Lecture",
+      "room": "B303",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "EARTHQUAKE ENGINEERING & SIMULATION",
+      "code": "UCC801P",
+      "type": "Practical",
+      "room": "STR MECH(CD120)",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "EARTHQUAKE ENGINEERING & SIMULATION",
+      "code": "UCC801P",
+      "type": "Practical",
+      "room": "STR MECH(CD120)",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "Design Of Structures / Design of Reinforced Earth Structures / Advanced Transportation Engineering / Integrated Watershed Management",
+      "code": "UCE807L/UCE855L/UCC821L/UCE857L",
+      "type": "Lecture",
+      "room": "E311/F206/E207/F207",
+      "options": [
+        {
+          "subject_code": "UCE807L",
+          "subject_name": "Design Of Structures",
+          "type": "Lecture",
+          "place": "E311",
+          "teacher": "PPB"
+        },
+        {
+          "subject_code": "UCE855L",
+          "subject_name": "Design of Reinforced Earth Structures",
+          "type": "Lecture",
+          "place": "F206",
+          "teacher": "APR"
+        },
+        {
+          "subject_code": "UCC821L",
+          "subject_name": "Advanced Transportation Engineering",
+          "type": "Lecture",
+          "place": "E207",
+          "teacher": "NEN"
+        },
+        {
+          "subject_code": "UCE857L",
+          "subject_name": "Integrated Watershed Management",
+          "type": "Lecture",
+          "place": "F207",
+          "teacher": "RBB"
+        }
+      ]
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "Prestressed Concrete Structures",
+      "code": "UCE838",
+      "type": "Unknown",
+      "room": "E106/E207/F307/B208",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005L",
+      "type": "Lecture",
+      "room": "B301",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "EARTHQUAKE ENGINEERING & SIMULATION",
+      "code": "UCC801L",
+      "type": "Lecture",
+      "room": "E207",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "Design of Reinforced Earth Structures",
+      "code": "UCE855",
+      "type": "Unknown",
+      "room": "APR/RBB",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "EARTHQUAKE ENGINEERING & SIMULATION",
+      "code": "UCC801L",
+      "type": "Lecture",
+      "room": "E207",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "Prestressed Concrete Structures",
+      "code": "UCE838",
+      "type": "Unknown",
+      "room": "E106/E313/F307/E303",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "Design Of Structures / Design of Reinforced Earth Structures / Advanced Transportation Engineering / Integrated Watershed Management",
+      "code": "UCE807L/UCE855L/UCC821L/UCE857L",
+      "type": "Lecture",
+      "room": "E308/E314/E207/F202",
+      "options": [
+        {
+          "subject_code": "UCE807L",
+          "subject_name": "Design Of Structures",
+          "type": "Lecture",
+          "place": "E308",
+          "teacher": "PPB"
+        },
+        {
+          "subject_code": "UCE855L",
+          "subject_name": "Design of Reinforced Earth Structures",
+          "type": "Lecture",
+          "place": "E314",
+          "teacher": "APR"
+        },
+        {
+          "subject_code": "UCC821L",
+          "subject_name": "Advanced Transportation Engineering",
+          "type": "Lecture",
+          "place": "E207",
+          "teacher": "NEN"
+        },
+        {
+          "subject_code": "UCE857L",
+          "subject_name": "Integrated Watershed Management",
+          "type": "Lecture",
+          "place": "F202",
+          "teacher": "RBB"
+        }
+      ]
+    },
+    {
+      "day": "Friday",
+      "start_time": "08:00",
+      "end_time": "08:50",
+      "subject": "Introduction to Cyber Security / Technologies for Sustainable Development / Introductory Course in French / Introduction to Corporate Finance / Creative Writing / Graph Theory and Applications / Campus 2 Corporate",
+      "code": "UCS002L/UEN006L/UHU016L/UHU018L/UHU051L/UMA069L/UTD004L",
+      "type": "Lecture",
+      "room": "NEG/GAG/?/SCB/DKS/AM/?",
+      "options": [
+        {
+          "subject_code": "UCS002L",
+          "subject_name": "Introduction to Cyber Security",
+          "type": "Lecture",
+          "place": "NEG",
+          "teacher": null
+        },
+        {
+          "subject_code": "UEN006L",
+          "subject_name": "Technologies for Sustainable Development",
+          "type": "Lecture",
+          "place": "GAG",
+          "teacher": null
+        },
+        {
+          "subject_code": "UHU016L",
+          "subject_name": "Introductory Course in French",
+          "type": "Lecture",
+          "place": "?",
+          "teacher": null
+        },
+        {
+          "subject_code": "UHU018L",
+          "subject_name": "Introduction to Corporate Finance",
+          "type": "Lecture",
+          "place": "SCB",
+          "teacher": null
+        },
+        {
+          "subject_code": "UHU051L",
+          "subject_name": "Creative Writing",
+          "type": "Lecture",
+          "place": "DKS",
+          "teacher": null
+        },
+        {
+          "subject_code": "UMA069L",
+          "subject_name": "Graph Theory and Applications",
+          "type": "Lecture",
+          "place": "AM",
+          "teacher": null
+        },
+        {
+          "subject_code": "UTD004L",
+          "subject_name": "Campus 2 Corporate",
+          "type": "Lecture",
+          "place": "?",
+          "teacher": null
+        }
+      ]
+    },
+    {
+      "day": "Friday",
+      "start_time": "08:50",
+      "end_time": "09:40",
+      "subject": "Life Cycle Assessment",
+      "code": "UCE825T",
+      "type": "Tutorial",
+      "room": "E108",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "Life Cycle Assessment",
+      "code": "UCE825L",
+      "type": "Lecture",
+      "room": "E108",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "Capstone Project",
+      "code": "",
+      "type": "Practical",
+      "room": "",
+      "options": []
+    }
+  ]
 }

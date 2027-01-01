@@ -1,245 +1,205 @@
 {
   "batch": "2G14",
   "semester": {
-    "label": "ODD 26-27"
+    "label": "EVEN 26-27"
   },
   "classes": [
     {
       "day": "Monday",
-      "start_time": "09:40",
-      "end_time": "10:30",
-      "subject": "Biochemistry-II",
-      "code": "UBT310L",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "Biophysics and Biomaterials",
+      "code": "UPH012L",
       "type": "Lecture",
       "room": "B303",
       "options": []
     },
     {
       "day": "Monday",
-      "start_time": "10:30",
-      "end_time": "11:20",
-      "subject": "Immunotechnology",
-      "code": "UBT309L",
-      "type": "Lecture",
-      "room": "B303",
-      "options": []
-    },
-    {
-      "day": "Monday",
-      "start_time": "11:20",
-      "end_time": "12:10",
-      "subject": "Molecular Biology",
-      "code": "UBT307L",
-      "type": "Lecture",
-      "room": "B303",
-      "options": []
-    },
-    {
-      "day": "Monday",
-      "start_time": "12:10",
-      "end_time": "13:00",
-      "subject": "Material and Energy Balances",
-      "code": "UCH301L",
-      "type": "Lecture",
-      "room": "B303",
-      "options": []
-    },
-    {
-      "day": "Monday",
-      "start_time": "15:30",
-      "end_time": "16:20",
-      "subject": "Aptitude Skills Building",
-      "code": "UTD003L",
-      "type": "Lecture",
-      "room": "LT101",
-      "options": []
-    },
-    {
-      "day": "Monday",
-      "start_time": "16:20",
-      "end_time": "17:10",
-      "subject": "Aptitude Skills Building",
-      "code": "UTD003L",
-      "type": "Lecture",
-      "room": "LT101",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "10:30",
-      "end_time": "11:20",
-      "subject": "UBT321L",
-      "code": "UBT321L",
-      "type": "Lecture",
-      "room": "B303",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "11:20",
-      "end_time": "12:10",
-      "subject": "UBT321L",
-      "code": "UBT321L",
-      "type": "Lecture",
-      "room": "B303",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "12:10",
-      "end_time": "13:00",
-      "subject": "Material and Energy Balances",
-      "code": "UCH301L",
-      "type": "Lecture",
-      "room": "B303",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "08:50",
-      "end_time": "09:40",
-      "subject": "Molecular Biology",
-      "code": "UBT307L",
-      "type": "Lecture",
-      "room": "B303",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "09:40",
-      "end_time": "10:30",
-      "subject": "Food Science and Nutrition",
-      "code": "UBT308L",
-      "type": "Lecture",
-      "room": "B303",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "10:30",
-      "end_time": "11:20",
-      "subject": "Immunotechnology",
-      "code": "UBT309L",
-      "type": "Lecture",
-      "room": "B303",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "11:20",
-      "end_time": "12:10",
-      "subject": "Biochemistry-II",
-      "code": "UBT310L",
-      "type": "Lecture",
-      "room": "B303",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "12:10",
-      "end_time": "13:00",
-      "subject": "Material and Energy Balances",
-      "code": "UCH301T",
-      "type": "Tutorial",
-      "room": "B303",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "15:30",
-      "end_time": "16:20",
-      "subject": "UBT321P",
-      "code": "UBT321P",
-      "type": "Practical",
-      "room": "B303",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "16:20",
-      "end_time": "17:10",
-      "subject": "UBT321P",
-      "code": "UBT321P",
-      "type": "Practical",
-      "room": "B303",
-      "options": []
-    },
-    {
-      "day": "Thursday",
-      "start_time": "09:40",
-      "end_time": "10:30",
-      "subject": "Food Science and Nutrition",
-      "code": "UBT308L",
-      "type": "Lecture",
-      "room": "B303",
-      "options": []
-    },
-    {
-      "day": "Thursday",
-      "start_time": "10:30",
-      "end_time": "11:20",
-      "subject": "Immunotechnology",
-      "code": "UBT309L",
-      "type": "Lecture",
-      "room": "B303",
-      "options": []
-    },
-    {
-      "day": "Thursday",
-      "start_time": "12:10",
-      "end_time": "13:00",
-      "subject": "Molecular Biology",
-      "code": "UBT307L",
-      "type": "Lecture",
-      "room": "B307",
-      "options": []
-    },
-    {
-      "day": "Thursday",
       "start_time": "14:40",
       "end_time": "15:30",
-      "subject": "Molecular Biology, Food Science and Immunology Lab",
-      "code": "UBT311P",
-      "type": "Practical",
-      "room": null,
+      "subject": "Animal Biotechnology",
+      "code": "UBT409L",
+      "type": "Lecture",
+      "room": "B303",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "Plant Biotechnology",
+      "code": "UBT410L",
+      "type": "Lecture",
+      "room": "B303",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "08:50",
+      "end_time": "09:40",
+      "subject": "Bioanalytical Techniques",
+      "code": "UBT406L",
+      "type": "Lecture",
+      "room": "B303",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "Genetic & Metabolic Engineering",
+      "code": "UBT408L",
+      "type": "Lecture",
+      "room": "B303",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "Animal Biotechnology",
+      "code": "UBT409L",
+      "type": "Lecture",
+      "room": "B303",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "Ethics and Risk Mitigation in AI",
+      "code": "UCS421L",
+      "type": "Lecture",
+      "room": "B303",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "08:50",
+      "end_time": "09:40",
+      "subject": "Genetic & Metabolic Engineering",
+      "code": "UBT408L",
+      "type": "Lecture",
+      "room": "B303",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "Animal Biotechnology",
+      "code": "UBT409L",
+      "type": "Lecture",
+      "room": "B303",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "Bioanalytical Techniques",
+      "code": "UBT406L",
+      "type": "Lecture",
+      "room": "B303",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "Plant Biotechnology",
+      "code": "UBT410L",
+      "type": "Lecture",
+      "room": "B303",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "Ethics and Risk Mitigation in AI",
+      "code": "UCS421L",
+      "type": "Lecture",
+      "room": "B303",
       "options": []
     },
     {
       "day": "Thursday",
-      "start_time": "15:30",
-      "end_time": "16:20",
-      "subject": "Molecular Biology, Food Science and Immunology Lab",
-      "code": "UBT311P",
-      "type": "Practical",
-      "room": null,
+      "start_time": "08:50",
+      "end_time": "09:40",
+      "subject": "Biophysics and Biomaterials",
+      "code": "UPH012L",
+      "type": "Lecture",
+      "room": "B303",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "Plant Biotechnology",
+      "code": "UBT410L",
+      "type": "Lecture",
+      "room": "B303",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "Genetic & Metabolic Engineering",
+      "code": "UBT408L",
+      "type": "Lecture",
+      "room": "B303",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "Bioanalytical Techniques",
+      "code": "UBT406L",
+      "type": "Lecture",
+      "room": "B303",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "Ethics and Risk Mitigation in AI",
+      "code": "UCS421L",
+      "type": "Lecture",
+      "room": "B303",
       "options": []
     },
     {
       "day": "Friday",
       "start_time": "08:50",
       "end_time": "09:40",
-      "subject": "Material and Energy Balances",
-      "code": "UCH301L",
-      "type": "Lecture",
-      "room": "B303",
+      "subject": "Animal and Plant Biotechnology Lab",
+      "code": "UBT411P",
+      "type": "Practical",
+      "room": "CORE",
       "options": []
     },
     {
       "day": "Friday",
       "start_time": "09:40",
       "end_time": "10:30",
-      "subject": "Biochemistry-II",
-      "code": "UBT310L",
-      "type": "Lecture",
-      "room": "B303",
+      "subject": "Animal and Plant Biotechnology Lab",
+      "code": "UBT411P",
+      "type": "Practical",
+      "room": "CORE",
       "options": []
     },
     {
       "day": "Friday",
-      "start_time": "10:30",
-      "end_time": "11:20",
-      "subject": "Food Science and Nutrition",
-      "code": "UBT308L",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "Biophysics and Biomaterials",
+      "code": "UPH012L",
       "type": "Lecture",
       "room": "B303",
       "options": []

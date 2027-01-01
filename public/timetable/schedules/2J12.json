@@ -1,27 +1,17 @@
 {
   "batch": "2J12",
   "semester": {
-    "label": "EVEN 25-26"
+    "label": "EVEN 26-27"
   },
   "classes": [
-    {
-      "day": "Monday",
-      "start_time": "08:50",
-      "end_time": "09:40",
-      "subject": "Humanities for Engineers",
-      "code": "UHU005P",
-      "type": "Practical",
-      "room": "E308",
-      "options": []
-    },
     {
       "day": "Monday",
       "start_time": "09:40",
       "end_time": "10:30",
       "subject": "Humanities for Engineers",
-      "code": "UHU005P",
-      "type": "Practical",
-      "room": "E308",
+      "code": "UHU005L",
+      "type": "Lecture",
+      "room": "B303",
       "options": []
     },
     {
@@ -31,7 +21,7 @@
       "subject": "FRESHMAN DESIGN INNOVATION-II",
       "code": "UBM025L",
       "type": "Lecture",
-      "room": "F212",
+      "room": "E307",
       "options": []
     },
     {
@@ -41,7 +31,7 @@
       "subject": "Introduction To Biomechanics",
       "code": "UBM006L",
       "type": "Lecture",
-      "room": "F212",
+      "room": "E307",
       "options": []
     },
     {
@@ -51,7 +41,7 @@
       "subject": "Object Oriented Programming",
       "code": "UTA018L",
       "type": "Lecture",
-      "room": "F212",
+      "room": "E307",
       "options": []
     },
     {
@@ -61,37 +51,27 @@
       "subject": "Biomedical Quality Control",
       "code": "UBM005L",
       "type": "Lecture",
-      "room": "F212",
+      "room": "E307",
       "options": []
     },
     {
       "day": "Monday",
       "start_time": "15:30",
       "end_time": "16:20",
-      "subject": "Additive Manufacturing In Biomedical Engineering",
-      "code": "UBM007P",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005P",
       "type": "Practical",
-      "room": null,
+      "room": "E301",
       "options": []
     },
     {
       "day": "Monday",
       "start_time": "16:20",
       "end_time": "17:10",
-      "subject": "Additive Manufacturing In Biomedical Engineering",
-      "code": "UBM007P",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005P",
       "type": "Practical",
-      "room": null,
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "08:50",
-      "end_time": "09:40",
-      "subject": "Ethics and Risk Mitigation in AI",
-      "code": "UCS421L",
-      "type": "Lecture",
-      "room": "E103",
+      "room": "E301",
       "options": []
     },
     {
@@ -101,7 +81,7 @@
       "subject": "Additive Manufacturing In Biomedical Engineering",
       "code": "UBM007L",
       "type": "Lecture",
-      "room": "F212",
+      "room": "E307",
       "options": []
     },
     {
@@ -111,7 +91,7 @@
       "subject": "Calculus-Iii",
       "code": "UMA018L",
       "type": "Lecture",
-      "room": "F212",
+      "room": "E307",
       "options": []
     },
     {
@@ -121,7 +101,17 @@
       "subject": "Calculus-Iii",
       "code": "UMA018T",
       "type": "Tutorial",
-      "room": "F212",
+      "room": "E307",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "Ethics and Risk Mitigation in AI",
+      "code": "UCS421L",
+      "type": "Lecture",
+      "room": "E108",
       "options": []
     },
     {
@@ -131,7 +121,7 @@
       "subject": "FRESHMAN DESIGN INNOVATION-II",
       "code": "UBM025P",
       "type": "Practical",
-      "room": null,
+      "room": "BMC",
       "options": []
     },
     {
@@ -141,17 +131,7 @@
       "subject": "FRESHMAN DESIGN INNOVATION-II",
       "code": "UBM025P",
       "type": "Practical",
-      "room": null,
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "16:20",
-      "end_time": "17:10",
-      "subject": "Humanities for Engineers",
-      "code": "UHU005L",
-      "type": "Lecture",
-      "room": "E104",
+      "room": "BMC",
       "options": []
     },
     {
@@ -161,7 +141,7 @@
       "subject": "Biomedical Quality Control",
       "code": "UBM005L",
       "type": "Lecture",
-      "room": "F112",
+      "room": "E307",
       "options": []
     },
     {
@@ -171,7 +151,7 @@
       "subject": "Additive Manufacturing In Biomedical Engineering",
       "code": "UBM007L",
       "type": "Lecture",
-      "room": "F112",
+      "room": "E307",
       "options": []
     },
     {
@@ -181,7 +161,7 @@
       "subject": "Calculus-Iii",
       "code": "UMA018L",
       "type": "Lecture",
-      "room": "F212",
+      "room": "E307",
       "options": []
     },
     {
@@ -191,7 +171,7 @@
       "subject": "Introduction To Biomechanics",
       "code": "UBM006P",
       "type": "Practical",
-      "room": null,
+      "room": "BM",
       "options": []
     },
     {
@@ -201,17 +181,17 @@
       "subject": "Introduction To Biomechanics",
       "code": "UBM006P",
       "type": "Practical",
-      "room": null,
+      "room": "BM",
       "options": []
     },
     {
-      "day": "Wednesday",
-      "start_time": "15:30",
-      "end_time": "16:20",
-      "subject": "Humanities for Engineers",
-      "code": "UHU005L",
+      "day": "Thursday",
+      "start_time": "08:50",
+      "end_time": "09:40",
+      "subject": "Ethics and Risk Mitigation in AI",
+      "code": "UCS421L",
       "type": "Lecture",
-      "room": "E104",
+      "room": "E108",
       "options": []
     },
     {
@@ -219,9 +199,9 @@
       "start_time": "10:30",
       "end_time": "11:20",
       "subject": "Introduction To Biomechanics",
-      "code": "UBM006T",
-      "type": "Tutorial",
-      "room": "F209",
+      "code": "UBM006L",
+      "type": "Lecture",
+      "room": "E307",
       "options": []
     },
     {
@@ -229,9 +209,19 @@
       "start_time": "11:20",
       "end_time": "12:10",
       "subject": "Introduction To Biomechanics",
-      "code": "UBM006L",
+      "code": "UBM006T",
+      "type": "Tutorial",
+      "room": "E307",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "13:00",
+      "end_time": "13:50",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005L",
       "type": "Lecture",
-      "room": "F212",
+      "room": "B303",
       "options": []
     },
     {
@@ -241,17 +231,17 @@
       "subject": "Biomedical Quality Control",
       "code": "UBM005L",
       "type": "Lecture",
-      "room": "F212",
+      "room": "E307",
       "options": []
     },
     {
       "day": "Thursday",
       "start_time": "14:40",
       "end_time": "15:30",
-      "subject": "Ethics and Risk Mitigation in AI",
-      "code": "UCS421L",
-      "type": "Lecture",
-      "room": "F212",
+      "subject": "Biomedical Quality Control",
+      "code": "UBM005T",
+      "type": "Tutorial",
+      "room": "E307",
       "options": []
     },
     {
@@ -261,7 +251,27 @@
       "subject": "Calculus-Iii",
       "code": "UMA018L",
       "type": "Lecture",
-      "room": "F212",
+      "room": "E307",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "08:50",
+      "end_time": "09:40",
+      "subject": "Additive Manufacturing In Biomedical Engineering",
+      "code": "UBM007P",
+      "type": "Practical",
+      "room": "H107",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "Additive Manufacturing In Biomedical Engineering",
+      "code": "UBM007P",
+      "type": "Practical",
+      "room": "H107",
       "options": []
     },
     {
@@ -271,27 +281,27 @@
       "subject": "Introduction To Biomechanics",
       "code": "UBM006L",
       "type": "Lecture",
-      "room": "F212",
+      "room": "E307",
       "options": []
     },
     {
       "day": "Friday",
       "start_time": "11:20",
       "end_time": "12:10",
-      "subject": "Ethics and Risk Mitigation in AI",
-      "code": "UCS421L",
-      "type": "Lecture",
-      "room": "F212",
+      "subject": "Introduction To Biomechanics",
+      "code": "UBM006T",
+      "type": "Tutorial",
+      "room": "E307",
       "options": []
     },
     {
       "day": "Friday",
       "start_time": "12:10",
       "end_time": "13:00",
-      "subject": "Biomedical Quality Control",
-      "code": "UBM005T",
-      "type": "Tutorial",
-      "room": "F212",
+      "subject": "Ethics and Risk Mitigation in AI",
+      "code": "UCS421L",
+      "type": "Lecture",
+      "room": "E108",
       "options": []
     }
   ]

@@ -1,0 +1,258 @@
+{
+  "batch": "1J12",
+  "semester": {
+    "label": "EVEN 26-27"
+  },
+  "classes": [
+    {
+      "day": "Monday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "COMPUTER PROGRAMMING",
+      "code": "UTA003L",
+      "type": "Lecture",
+      "room": "E301",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "CALCULUS-II",
+      "code": "UMA016L",
+      "type": "Lecture",
+      "room": "E301",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "CALCULUS-II",
+      "code": "UMA016T",
+      "type": "Tutorial",
+      "room": "E301",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "UCB010L",
+      "code": "UCB010L",
+      "type": "Lecture",
+      "room": "E301",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "Electrical Circuits",
+      "code": "UBM031L",
+      "type": "Lecture",
+      "room": "E301",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "COMPUTER PROGRAMMING",
+      "code": "UTA003P",
+      "type": "Practical",
+      "room": "L011",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "COMPUTER PROGRAMMING",
+      "code": "UTA003P",
+      "type": "Practical",
+      "room": "L011",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "08:50",
+      "end_time": "09:40",
+      "subject": "Energy and Environment",
+      "code": "UEN008L",
+      "type": "Lecture",
+      "room": "E301",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "UCB010T",
+      "code": "UCB010T",
+      "type": "Tutorial",
+      "room": "E301",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "Electrical Circuits",
+      "code": "UBM031L",
+      "type": "Lecture",
+      "room": "E301",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "CALCULUS-II",
+      "code": "UMA016L",
+      "type": "Lecture",
+      "room": "E301",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "COMPUTER PROGRAMMING",
+      "code": "UTA003L",
+      "type": "Lecture",
+      "room": "E301",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "UCB010P",
+      "code": "UCB010P",
+      "type": "Practical",
+      "room": "G143",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "UCB010P",
+      "code": "UCB010P",
+      "type": "Practical",
+      "room": "G143",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "COMPUTER PROGRAMMING",
+      "code": "UTA003L",
+      "type": "Lecture",
+      "room": "E301",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "UCB010L",
+      "code": "UCB010L",
+      "type": "Lecture",
+      "room": "E301",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "Energy and Environment",
+      "code": "UEN008L",
+      "type": "Lecture",
+      "room": "E301",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "CALCULUS-II",
+      "code": "UMA016L",
+      "type": "Lecture",
+      "room": "E301",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "CALCULUS-II",
+      "code": "UMA016L",
+      "type": "Lecture",
+      "room": "E301",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "Energy and Environment",
+      "code": "UEN008L",
+      "type": "Lecture",
+      "room": "E301",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "Electrical Circuits",
+      "code": "UBM031T",
+      "type": "Tutorial",
+      "room": "E301",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "UCB010L",
+      "code": "UCB010L",
+      "type": "Lecture",
+      "room": "E301",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "Electrical Circuits",
+      "code": "UBM031L",
+      "type": "Lecture",
+      "room": "E301",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "Electrical Circuits",
+      "code": "UBM031P",
+      "type": "Practical",
+      "room": "H222",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "Electrical Circuits",
+      "code": "UBM031P",
+      "type": "Practical",
+      "room": "H222",
+      "options": []
+    }
+  ]
+}

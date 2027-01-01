@@ -1,57 +1,35 @@
 {
   "batch": "3D12",
   "semester": {
-    "label": "ODD 26-27"
+    "label": "EVEN 26-27"
   },
   "classes": [
     {
       "day": "Monday",
       "start_time": "09:40",
       "end_time": "10:30",
-      "subject": "Machine Learning Techniques",
-      "code": "ULC601L",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005L",
       "type": "Lecture",
-      "room": "E102",
+      "room": "B303",
       "options": []
     },
     {
       "day": "Monday",
       "start_time": "10:30",
       "end_time": "11:20",
-      "subject": "INTRODUCTION TO DATABASE MANAGEMENT SYSTEMS",
-      "code": "UEE514L",
+      "subject": "UEE621L",
+      "code": "UEE621L",
       "type": "Lecture",
-      "room": "E308",
-      "options": [
-        {
-          "subject_code": "UEE514L",
-          "subject_name": "INTRODUCTION TO DATABASE MANAGEMENT SYSTEMS",
-          "type": "Lecture",
-          "place": "E308",
-          "teacher": "DND"
-        },
-        {
-          "subject_code": "UEE527L",
-          "subject_name": "Restructured Power Systems",
-          "type": "Lecture",
-          "place": "E102",
-          "teacher": "SHT"
-        },
-        {
-          "subject_code": "ULC303L",
-          "subject_name": "Computer Architecture and Organization",
-          "type": "Lecture",
-          "place": "B301",
-          "teacher": "ALK"
-        }
-      ]
+      "room": "E102",
+      "options": []
     },
     {
       "day": "Monday",
       "start_time": "11:20",
       "end_time": "12:10",
-      "subject": "Power Electronics",
-      "code": "UEE504L",
+      "subject": "INDUSTRIAL DRIVES AND AUTOMATION",
+      "code": "UEE616L",
       "type": "Lecture",
       "room": "E102",
       "options": []
@@ -60,18 +38,40 @@
       "day": "Monday",
       "start_time": "12:10",
       "end_time": "13:00",
-      "subject": "Control Systems",
-      "code": "UEI501L",
+      "subject": "PLC AND SCADA / SMART GRID SYSTEMS / INTRODUCTION TO OPERATING SYSTEMS",
+      "code": "UEE638L/UEE636L/UEE614L",
       "type": "Lecture",
-      "room": "E102",
-      "options": []
+      "room": "E102/E307/E313/B301",
+      "options": [
+        {
+          "subject_code": "UEE638L",
+          "subject_name": "PLC AND SCADA",
+          "type": "Lecture",
+          "place": "E102",
+          "teacher": "ADG"
+        },
+        {
+          "subject_code": "UEE636L",
+          "subject_name": "SMART GRID SYSTEMS",
+          "type": "Lecture",
+          "place": "E307",
+          "teacher": "PAW"
+        },
+        {
+          "subject_code": "UEE614L",
+          "subject_name": "INTRODUCTION TO OPERATING SYSTEMS",
+          "type": "Lecture",
+          "place": "E313",
+          "teacher": "SHT"
+        }
+      ]
     },
     {
       "day": "Monday",
       "start_time": "14:40",
       "end_time": "15:30",
-      "subject": "Data Structures and Algorithms",
-      "code": "UEE410L",
+      "subject": "POWER SYSTEM ANALYSIS",
+      "code": "UEE509L",
       "type": "Lecture",
       "room": "E102",
       "options": []
@@ -80,150 +80,182 @@
       "day": "Monday",
       "start_time": "15:30",
       "end_time": "16:20",
-      "subject": "Innovation and Entrepreneurship",
-      "code": "UTA025P",
+      "subject": "INDUSTRIAL DRIVES AND AUTOMATION",
+      "code": "UEE616P",
       "type": "Practical",
-      "room": "VENTURE LAB(VL301)",
+      "room": "PED(C113)",
       "options": []
     },
     {
       "day": "Monday",
       "start_time": "16:20",
       "end_time": "17:10",
-      "subject": "Innovation and Entrepreneurship",
-      "code": "UTA025P",
+      "subject": "INDUSTRIAL DRIVES AND AUTOMATION",
+      "code": "UEE616P",
       "type": "Practical",
-      "room": "VENTURE LAB(VL301)",
+      "room": "PED(C113)",
       "options": []
     },
     {
       "day": "Tuesday",
       "start_time": "08:50",
       "end_time": "09:40",
-      "subject": "High Voltage Engineering",
-      "code": "UEE510P",
-      "type": "Practical",
-      "room": "HV(C102)",
+      "subject": "Power System Protection",
+      "code": "UEE610L",
+      "type": "Lecture",
+      "room": "E102",
       "options": []
     },
     {
       "day": "Tuesday",
       "start_time": "09:40",
       "end_time": "10:30",
-      "subject": "High Voltage Engineering",
-      "code": "UEE510P",
+      "subject": "Power System Protection",
+      "code": "UEE610P",
       "type": "Practical",
-      "room": "HV(C102)",
+      "room": "PSP(CD101)",
       "options": []
     },
     {
       "day": "Tuesday",
       "start_time": "10:30",
       "end_time": "11:20",
-      "subject": "UEI510P",
-      "code": "UEI510P",
+      "subject": "Power System Protection",
+      "code": "UEE610P",
       "type": "Practical",
-      "room": "I&C(C217)",
+      "room": "PSP(CD101)",
       "options": []
     },
     {
       "day": "Tuesday",
       "start_time": "11:20",
       "end_time": "12:10",
-      "subject": "UEI510P",
-      "code": "UEI510P",
-      "type": "Practical",
-      "room": "I&C(C217)",
+      "subject": "EMBEDDED SYSTEM DESIGN AND IOT",
+      "code": "UEE511L",
+      "type": "Lecture",
+      "room": "E102",
       "options": []
     },
     {
       "day": "Tuesday",
       "start_time": "13:50",
       "end_time": "14:40",
-      "subject": "Power Electronics",
-      "code": "UEE504L",
-      "type": "Lecture",
-      "room": "E102",
+      "subject": "EMBEDDED SYSTEM DESIGN AND IOT",
+      "code": "UEE511P",
+      "type": "Practical",
+      "room": "TFS(C225)",
       "options": []
     },
     {
       "day": "Tuesday",
       "start_time": "14:40",
       "end_time": "15:30",
-      "subject": "Data Structures and Algorithms",
-      "code": "UEE410L",
-      "type": "Lecture",
-      "room": "E102",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "15:30",
-      "end_time": "16:20",
-      "subject": "Control Systems",
-      "code": "UEI501T",
-      "type": "Tutorial",
-      "room": "E102",
+      "subject": "EMBEDDED SYSTEM DESIGN AND IOT",
+      "code": "UEE511P",
+      "type": "Practical",
+      "room": "TFS(C225)",
       "options": []
     },
     {
       "day": "Wednesday",
-      "start_time": "09:40",
-      "end_time": "10:30",
-      "subject": "High Voltage Engineering",
-      "code": "UEE510L",
-      "type": "Lecture",
-      "room": "E102",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "10:30",
-      "end_time": "11:20",
-      "subject": "INTRODUCTION TO DATABASE MANAGEMENT SYSTEMS",
-      "code": "UEE514L",
-      "type": "Lecture",
-      "room": "E308",
+      "start_time": "08:00",
+      "end_time": "08:50",
+      "subject": "INTRODUCTION TO OPERATING SYSTEMS / PLC AND SCADA / PLC AND SCADA",
+      "code": "UEE614P/UEE638P/UEE638P",
+      "type": "Practical",
+      "room": "B301/C220/H218",
       "options": [
         {
-          "subject_code": "UEE514L",
-          "subject_name": "INTRODUCTION TO DATABASE MANAGEMENT SYSTEMS",
-          "type": "Lecture",
-          "place": "E308",
-          "teacher": "DND"
-        },
-        {
-          "subject_code": "UEE527L",
-          "subject_name": "Restructured Power Systems",
-          "type": "Lecture",
-          "place": "E102",
-          "teacher": "SHT"
-        },
-        {
-          "subject_code": "ULC303L",
-          "subject_name": "Computer Architecture and Organization",
-          "type": "Lecture",
+          "subject_code": "UEE614P",
+          "subject_name": "INTRODUCTION TO OPERATING SYSTEMS",
+          "type": "Practical",
           "place": "B301",
-          "teacher": "ALK"
+          "teacher": "MDL"
+        },
+        {
+          "subject_code": "UEE638P",
+          "subject_name": "PLC AND SCADA",
+          "type": "Practical",
+          "place": "C220",
+          "teacher": "PAW"
+        },
+        {
+          "subject_code": "UEE638P",
+          "subject_name": "PLC AND SCADA",
+          "type": "Practical",
+          "place": "H218",
+          "teacher": "SHT"
         }
       ]
     },
     {
       "day": "Wednesday",
+      "start_time": "08:50",
+      "end_time": "09:40",
+      "subject": "INTRODUCTION TO OPERATING SYSTEMS / PLC AND SCADA / PLC AND SCADA",
+      "code": "UEE614P/UEE638P/UEE638P",
+      "type": "Practical",
+      "room": "B301/C220/H218",
+      "options": [
+        {
+          "subject_code": "UEE614P",
+          "subject_name": "INTRODUCTION TO OPERATING SYSTEMS",
+          "type": "Practical",
+          "place": "B301",
+          "teacher": "MDL"
+        },
+        {
+          "subject_code": "UEE638P",
+          "subject_name": "PLC AND SCADA",
+          "type": "Practical",
+          "place": "C220",
+          "teacher": "PAW"
+        },
+        {
+          "subject_code": "UEE638P",
+          "subject_name": "PLC AND SCADA",
+          "type": "Practical",
+          "place": "H218",
+          "teacher": "SHT"
+        }
+      ]
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005P",
+      "type": "Practical",
+      "room": "E311",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
       "start_time": "11:20",
       "end_time": "12:10",
-      "subject": "Machine Learning Techniques",
-      "code": "ULC601L",
-      "type": "Lecture",
-      "room": "E102",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005P",
+      "type": "Practical",
+      "room": "E311",
       "options": []
     },
     {
       "day": "Wednesday",
       "start_time": "12:10",
       "end_time": "13:00",
-      "subject": "Control Systems",
-      "code": "UEI501L",
+      "subject": "EMBEDDED SYSTEM DESIGN AND IOT",
+      "code": "UEE511L",
+      "type": "Lecture",
+      "room": "E102",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "Power System Protection",
+      "code": "UEE610L",
       "type": "Lecture",
       "room": "E102",
       "options": []
@@ -232,28 +264,18 @@
       "day": "Wednesday",
       "start_time": "14:40",
       "end_time": "15:30",
-      "subject": "Data Structures and Algorithms",
-      "code": "UEE410P",
-      "type": "Practical",
-      "room": "BMC(C323)",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "15:30",
-      "end_time": "16:20",
-      "subject": "Data Structures and Algorithms",
-      "code": "UEE410P",
-      "type": "Practical",
-      "room": "BMC(C323)",
+      "subject": "INDUSTRIAL DRIVES AND AUTOMATION",
+      "code": "UEE616L",
+      "type": "Lecture",
+      "room": "E102",
       "options": []
     },
     {
       "day": "Thursday",
       "start_time": "08:50",
       "end_time": "09:40",
-      "subject": "Innovation and Entrepreneurship",
-      "code": "UTA025L",
+      "subject": "UEE612L",
+      "code": "UEE612L",
       "type": "Lecture",
       "room": "E102",
       "options": []
@@ -262,8 +284,8 @@
       "day": "Thursday",
       "start_time": "09:40",
       "end_time": "10:30",
-      "subject": "Power Electronics",
-      "code": "UEE504L",
+      "subject": "POWER SYSTEM ANALYSIS",
+      "code": "UEE509L",
       "type": "Lecture",
       "room": "E102",
       "options": []
@@ -272,8 +294,8 @@
       "day": "Thursday",
       "start_time": "10:30",
       "end_time": "11:20",
-      "subject": "Data Structures and Algorithms",
-      "code": "UEE410L",
+      "subject": "INDUSTRIAL DRIVES AND AUTOMATION",
+      "code": "UEE616L",
       "type": "Lecture",
       "room": "E102",
       "options": []
@@ -282,70 +304,90 @@
       "day": "Thursday",
       "start_time": "11:20",
       "end_time": "12:10",
-      "subject": null,
-      "code": null,
-      "type": "Unknown",
-      "room": "UEE4514P",
-      "options": []
-    },
-    {
-      "day": "Thursday",
-      "start_time": "12:10",
-      "end_time": "13:00",
-      "subject": "INTRODUCTION TO DATABASE MANAGEMENT SYSTEMS",
-      "code": "UEE514P",
-      "type": "Practical",
-      "room": "RT LAB(H219A)",
+      "subject": "PLC AND SCADA / PLC AND SCADA / INTRODUCTION TO OPERATING SYSTEMS",
+      "code": "UEE638L/UEE638L/UEE614L",
+      "type": "Lecture",
+      "room": "E307/E313/B301",
       "options": [
         {
-          "subject_code": "UEE514P",
-          "subject_name": "INTRODUCTION TO DATABASE MANAGEMENT SYSTEMS",
-          "type": "Practical",
-          "place": "RT LAB(H219A)",
-          "teacher": "DND"
+          "subject_code": "UEE638L",
+          "subject_name": "PLC AND SCADA",
+          "type": "Lecture",
+          "place": "E307",
+          "teacher": "PAW"
         },
         {
-          "subject_code": "UEE527L",
-          "subject_name": "Restructured Power Systems",
+          "subject_code": "UEE638L",
+          "subject_name": "PLC AND SCADA",
           "type": "Lecture",
-          "place": "E102",
+          "place": "E313",
           "teacher": "SHT"
         },
         {
-          "subject_code": "ULC301L",
-          "subject_name": "Data Structures",
+          "subject_code": "UEE614L",
+          "subject_name": "INTRODUCTION TO OPERATING SYSTEMS",
           "type": "Lecture",
           "place": "B301",
-          "teacher": "ALK"
+          "teacher": "MDL"
         }
       ]
     },
     {
       "day": "Thursday",
+      "start_time": "13:00",
+      "end_time": "13:50",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005L",
+      "type": "Lecture",
+      "room": "B303",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "POWER SYSTEM ANALYSIS",
+      "code": "UEE509P",
+      "type": "Practical",
+      "room": "PSS(C220)",
+      "options": []
+    },
+    {
+      "day": "Thursday",
       "start_time": "14:40",
       "end_time": "15:30",
-      "subject": "Machine Learning Techniques",
-      "code": "ULC601L",
-      "type": "Lecture",
-      "room": "E102",
+      "subject": "POWER SYSTEM ANALYSIS",
+      "code": "UEE509P",
+      "type": "Practical",
+      "room": "PSS(C220)",
       "options": []
     },
     {
       "day": "Thursday",
       "start_time": "15:30",
       "end_time": "16:20",
-      "subject": "Control Systems",
-      "code": "UEI501L",
-      "type": "Lecture",
-      "room": "E102",
+      "subject": "UEE621P",
+      "code": "UEE621P",
+      "type": "Practical",
+      "room": "PSS(C220)",
       "options": []
     },
     {
       "day": "Thursday",
       "start_time": "16:20",
       "end_time": "17:10",
-      "subject": "High Voltage Engineering",
-      "code": "UEE510L",
+      "subject": "UEE621P",
+      "code": "UEE621P",
+      "type": "Practical",
+      "room": "PSS(C220)",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "08:50",
+      "end_time": "09:40",
+      "subject": "Power System Protection",
+      "code": "UEE610L",
       "type": "Lecture",
       "room": "E102",
       "options": []
@@ -354,40 +396,30 @@
       "day": "Friday",
       "start_time": "09:40",
       "end_time": "10:30",
-      "subject": "Power Electronics",
-      "code": "UEE504P",
-      "type": "Practical",
-      "room": "PE(C113)",
+      "subject": "POWER SYSTEM ANALYSIS",
+      "code": "UEE509L",
+      "type": "Lecture",
+      "room": "E102",
       "options": []
     },
     {
       "day": "Friday",
       "start_time": "10:30",
       "end_time": "11:20",
-      "subject": "Power Electronics",
-      "code": "UEE504P",
-      "type": "Practical",
-      "room": "PE(C113)",
+      "subject": "EMBEDDED SYSTEM DESIGN AND IOT",
+      "code": "UEE511L",
+      "type": "Lecture",
+      "room": "E102",
       "options": []
     },
     {
       "day": "Friday",
       "start_time": "11:20",
       "end_time": "12:10",
-      "subject": "Machine Learning Techniques",
-      "code": "ULC601P",
-      "type": "Practical",
-      "room": "IOT(D206B)",
-      "options": []
-    },
-    {
-      "day": "Friday",
-      "start_time": "12:10",
-      "end_time": "13:00",
-      "subject": "Machine Learning Techniques",
-      "code": "ULC601P",
-      "type": "Practical",
-      "room": "IOT(D206B)",
+      "subject": "POWER SYSTEM ANALYSIS",
+      "code": "UEE509T",
+      "type": "Tutorial",
+      "room": "E104",
       "options": []
     }
   ]

@@ -1,335 +1,693 @@
 {
   "batch": "3S13",
   "semester": {
-    "label": "ODD 26-27"
+    "label": "EVEN 26-27"
   },
   "classes": [
     {
       "day": "Monday",
       "start_time": "09:40",
       "end_time": "10:30",
-      "subject": "ULC502P",
-      "code": "ULC502P",
-      "type": "Practical",
-      "room": "IOT(D206B)",
-      "options": []
-    },
-    {
-      "day": "Monday",
-      "start_time": "10:30",
-      "end_time": "11:20",
-      "subject": "ULC502P",
-      "code": "ULC502P",
-      "type": "Practical",
-      "room": "IOT(D206B)",
-      "options": []
-    },
-    {
-      "day": "Monday",
-      "start_time": "11:20",
-      "end_time": "12:10",
-      "subject": "Machine Learning Techniques",
-      "code": "ULC601P",
-      "type": "Practical",
-      "room": "PSS(H220)",
-      "options": []
-    },
-    {
-      "day": "Monday",
-      "start_time": "12:10",
-      "end_time": "13:00",
-      "subject": "Machine Learning Techniques",
-      "code": "ULC601P",
-      "type": "Practical",
-      "room": "PSS(H220)",
-      "options": []
-    },
-    {
-      "day": "Monday",
-      "start_time": "14:40",
-      "end_time": "15:30",
-      "subject": "ULC502L",
-      "code": "ULC502L",
+      "subject": "ULC665L / ULC641L",
+      "code": "ULC665L/ULC641L",
       "type": "Lecture",
-      "room": "B208",
-      "options": []
-    },
-    {
-      "day": "Monday",
-      "start_time": "15:30",
-      "end_time": "16:20",
-      "subject": "UEE512T",
-      "code": "UEE512P",
-      "type": "Practical",
-      "room": "PE(C113)",
-      "options": []
-    },
-    {
-      "day": "Monday",
-      "start_time": "16:20",
-      "end_time": "17:10",
-      "subject": "UEE512T",
-      "code": "UEE512P",
-      "type": "Practical",
-      "room": "PE(C113)",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "13:50",
-      "end_time": "14:40",
-      "subject": "Computer Architecture and Organization",
-      "code": "ULC303L",
-      "type": "Lecture",
-      "room": "B208",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "14:40",
-      "end_time": "15:30",
-      "subject": "Linear Control Systems",
-      "code": "UEE508L",
-      "type": "Lecture",
-      "room": "B208",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "15:30",
-      "end_time": "16:20",
-      "subject": "Linear Control Systems",
-      "code": "UEE508T",
-      "type": "Tutorial",
-      "room": "E303",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "16:20",
-      "end_time": "17:10",
-      "subject": "UEE512T",
-      "code": "UEE512T",
-      "type": "Tutorial",
-      "room": "E305",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "09:40",
-      "end_time": "10:30",
-      "subject": "Databae Management",
-      "code": "ULC501L",
-      "type": "Lecture",
-      "room": "B208",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "10:30",
-      "end_time": "11:20",
-      "subject": "UEE512T",
-      "code": "UEE512L",
-      "type": "Lecture",
-      "room": "B208",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "11:20",
-      "end_time": "12:10",
-      "subject": "Machine Learning Techniques",
-      "code": "ULC601L",
-      "type": "Lecture",
-      "room": "B208",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "13:50",
-      "end_time": "14:40",
-      "subject": "ULC512L",
-      "code": "ULC512L",
-      "type": "Lecture",
-      "room": "B208",
+      "room": "B208/B302",
       "options": [
         {
-          "subject_code": "ULC512L",
+          "subject_code": "ULC665L",
           "subject_name": null,
           "type": "Lecture",
           "place": "B208",
           "teacher": "MDL"
         },
         {
-          "subject_code": "ULC513L",
+          "subject_code": "ULC641L",
           "subject_name": null,
           "type": "Lecture",
-          "place": "B301",
-          "teacher": "DND"
+          "place": "B302",
+          "teacher": "AMT"
         }
       ]
+    },
+    {
+      "day": "Monday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "ULC621L / UEE525L",
+      "code": "ULC621L/UEE525L",
+      "type": "Lecture",
+      "room": "B302/B208",
+      "options": [
+        {
+          "subject_code": "ULC621L",
+          "subject_name": null,
+          "type": "Lecture",
+          "place": "B302",
+          "teacher": "MBD"
+        },
+        {
+          "subject_code": "UEE525L",
+          "subject_name": null,
+          "type": "Lecture",
+          "place": "B208",
+          "teacher": "SBH"
+        }
+      ]
+    },
+    {
+      "day": "Monday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "ULC602L",
+      "code": "ULC602L",
+      "type": "Lecture",
+      "room": "B208",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "UCSXXXL",
+      "code": "UCSXXXL",
+      "type": "Lecture",
+      "room": "B208",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "ULC621P / UEE525P / Continuous Integration and Continuous Deployment / Data Engineering / Conversational AI: Speech Processing & Synthesis / Edge AI and Robotics: Embedded Vision / Ethical Hacking-1 / Predictive Analytics using Statistics",
+      "code": "ULC621P/UEE525P/UCS660P/UCS677P/UCS749P/UCS671P/UCS673P/UCS654P",
+      "type": "Practical",
+      "room": "C323/H223/L107/L201/L429/L410/L106/L313",
+      "options": [
+        {
+          "subject_code": "ULC621P",
+          "subject_name": null,
+          "type": "Practical",
+          "place": "C323",
+          "teacher": "MBD"
+        },
+        {
+          "subject_code": "UEE525P",
+          "subject_name": null,
+          "type": "Practical",
+          "place": "H223",
+          "teacher": "SBH"
+        },
+        {
+          "subject_code": "UCS660P",
+          "subject_name": "Continuous Integration and Continuous Deployment",
+          "type": "Practical",
+          "place": "L107",
+          "teacher": "GS"
+        },
+        {
+          "subject_code": "UCS677P",
+          "subject_name": "Data Engineering",
+          "type": "Practical",
+          "place": "L201",
+          "teacher": "PRM-RA"
+        },
+        {
+          "subject_code": "UCS749P",
+          "subject_name": "Conversational AI: Speech Processing & Synthesis",
+          "type": "Practical",
+          "place": "L429",
+          "teacher": "VBH-RA"
+        },
+        {
+          "subject_code": "UCS671P",
+          "subject_name": "Edge AI and Robotics: Embedded Vision",
+          "type": "Practical",
+          "place": "L410",
+          "teacher": "JHB"
+        },
+        {
+          "subject_code": "UCS673P",
+          "subject_name": "Ethical Hacking-1",
+          "type": "Practical",
+          "place": "L106",
+          "teacher": "SAL"
+        },
+        {
+          "subject_code": "UCS654P",
+          "subject_name": "Predictive Analytics using Statistics",
+          "type": "Practical",
+          "place": "L313",
+          "teacher": "PSR"
+        }
+      ]
+    },
+    {
+      "day": "Monday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "ULC621P / UEE525P / Continuous Integration and Continuous Deployment / Data Engineering / Conversational AI: Speech Processing & Synthesis / Edge AI and Robotics: Embedded Vision / Ethical Hacking-1 / Predictive Analytics using Statistics",
+      "code": "ULC621P/UEE525P/UCS660P/UCS677P/UCS749P/UCS671P/UCS673P/UCS654P",
+      "type": "Practical",
+      "room": "C323/H223/L107/L201/L429/L410/L106/L313",
+      "options": [
+        {
+          "subject_code": "ULC621P",
+          "subject_name": null,
+          "type": "Practical",
+          "place": "C323",
+          "teacher": "MBD"
+        },
+        {
+          "subject_code": "UEE525P",
+          "subject_name": null,
+          "type": "Practical",
+          "place": "H223",
+          "teacher": "SBH"
+        },
+        {
+          "subject_code": "UCS660P",
+          "subject_name": "Continuous Integration and Continuous Deployment",
+          "type": "Practical",
+          "place": "L107",
+          "teacher": "GS"
+        },
+        {
+          "subject_code": "UCS677P",
+          "subject_name": "Data Engineering",
+          "type": "Practical",
+          "place": "L201",
+          "teacher": "PRM-RA"
+        },
+        {
+          "subject_code": "UCS749P",
+          "subject_name": "Conversational AI: Speech Processing & Synthesis",
+          "type": "Practical",
+          "place": "L429",
+          "teacher": "VBH-RA"
+        },
+        {
+          "subject_code": "UCS671P",
+          "subject_name": "Edge AI and Robotics: Embedded Vision",
+          "type": "Practical",
+          "place": "L410",
+          "teacher": "JHB"
+        },
+        {
+          "subject_code": "UCS673P",
+          "subject_name": "Ethical Hacking-1",
+          "type": "Practical",
+          "place": "L106",
+          "teacher": "SAL"
+        },
+        {
+          "subject_code": "UCS654P",
+          "subject_name": "Predictive Analytics using Statistics",
+          "type": "Practical",
+          "place": "L313",
+          "teacher": "PSR"
+        }
+      ]
+    },
+    {
+      "day": "Monday",
+      "start_time": "17:10",
+      "end_time": "18:00",
+      "subject": "Financial Markets and Portfolio Theory",
+      "code": "UCS675P",
+      "type": "Practical",
+      "room": "PL1 LAB (L007)",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "18:00",
+      "end_time": "18:50",
+      "subject": "Financial Markets and Portfolio Theory",
+      "code": "UCS675P",
+      "type": "Practical",
+      "room": "PL1 LAB (L007)",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "Build and Release Management / Financial Markets and Portfolio Theory / Data Engineering / Conversational AI: Natural Language Processing / Edge AI and Robotics: Accelerated Data Science / Ethical Hacking-2 / Predictive Analytics using Statistics",
+      "code": "UCS659L/UCS675L/UCS677L/UCS664L/UCS547L/UCS674L/UCS654L",
+      "type": "Lecture",
+      "room": "F309/LT102/LT303/LT103/LP109/F308/LT403",
+      "options": [
+        {
+          "subject_code": "UCS659L",
+          "subject_name": "Build and Release Management",
+          "type": "Lecture",
+          "place": "F309",
+          "teacher": "MNK"
+        },
+        {
+          "subject_code": "UCS675L",
+          "subject_name": "Financial Markets and Portfolio Theory",
+          "type": "Lecture",
+          "place": "LT102",
+          "teacher": "ROS"
+        },
+        {
+          "subject_code": "UCS677L",
+          "subject_name": "Data Engineering",
+          "type": "Lecture",
+          "place": "LT303",
+          "teacher": "MKB"
+        },
+        {
+          "subject_code": "UCS664L",
+          "subject_name": "Conversational AI: Natural Language Processing",
+          "type": "Lecture",
+          "place": "LT103",
+          "teacher": "JS"
+        },
+        {
+          "subject_code": "UCS547L",
+          "subject_name": "Edge AI and Robotics: Accelerated Data Science",
+          "type": "Lecture",
+          "place": "LP109",
+          "teacher": "MMK"
+        },
+        {
+          "subject_code": "UCS674L",
+          "subject_name": "Ethical Hacking-2",
+          "type": "Lecture",
+          "place": "F308",
+          "teacher": "GS"
+        },
+        {
+          "subject_code": "UCS654L",
+          "subject_name": "Predictive Analytics using Statistics",
+          "type": "Lecture",
+          "place": "LT403",
+          "teacher": "AMO"
+        }
+      ]
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "Build and Release Management / Financial Markets and Portfolio Theory / Data Engineering / Conversational AI: Natural Language Processing / Edge AI and Robotics: Accelerated Data Science / Ethical Hacking-2 / Predictive Analytics using Statistics",
+      "code": "UCS659L/UCS675L/UCS677L/UCS664L/UCS547L/UCS674L/UCS654L",
+      "type": "Lecture",
+      "room": "F309/LT102/LT303/LT103/LP109/F308/LT403",
+      "options": [
+        {
+          "subject_code": "UCS659L",
+          "subject_name": "Build and Release Management",
+          "type": "Lecture",
+          "place": "F309",
+          "teacher": "MNK"
+        },
+        {
+          "subject_code": "UCS675L",
+          "subject_name": "Financial Markets and Portfolio Theory",
+          "type": "Lecture",
+          "place": "LT102",
+          "teacher": "ROS"
+        },
+        {
+          "subject_code": "UCS677L",
+          "subject_name": "Data Engineering",
+          "type": "Lecture",
+          "place": "LT303",
+          "teacher": "MKB"
+        },
+        {
+          "subject_code": "UCS664L",
+          "subject_name": "Conversational AI: Natural Language Processing",
+          "type": "Lecture",
+          "place": "LT103",
+          "teacher": "JS"
+        },
+        {
+          "subject_code": "UCS547L",
+          "subject_name": "Edge AI and Robotics: Accelerated Data Science",
+          "type": "Lecture",
+          "place": "LP109",
+          "teacher": "MMK"
+        },
+        {
+          "subject_code": "UCS674L",
+          "subject_name": "Ethical Hacking-2",
+          "type": "Lecture",
+          "place": "F308",
+          "teacher": "GS"
+        },
+        {
+          "subject_code": "UCS654L",
+          "subject_name": "Predictive Analytics using Statistics",
+          "type": "Lecture",
+          "place": "LT403",
+          "teacher": "AMO"
+        }
+      ]
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "ULC602L",
+      "code": "ULC602L",
+      "type": "Lecture",
+      "room": "B208",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "UMA601T",
+      "code": "UMA601L",
+      "type": "Lecture",
+      "room": "B208",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "EMBEDDED SYSTEM DESIGN AND IOT",
+      "code": "UEE511P",
+      "type": "Practical",
+      "room": "C225",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "EMBEDDED SYSTEM DESIGN AND IOT",
+      "code": "UEE511P",
+      "type": "Practical",
+      "room": "C225",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "17:10",
+      "end_time": "18:00",
+      "subject": "Derivatives Pricing, Trading and Strategies",
+      "code": "UCS658L",
+      "type": "Lecture",
+      "room": "LT102",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "18:00",
+      "end_time": "18:50",
+      "subject": "Derivatives Pricing, Trading and Strategies",
+      "code": "UCS658L",
+      "type": "Lecture",
+      "room": "LT102",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "UCSXXXP",
+      "code": "UCSXXXP",
+      "type": "Practical",
+      "room": "ISD(C223)",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "UCSXXXP",
+      "code": "UCSXXXP",
+      "type": "Practical",
+      "room": "ISD(C223)",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "ULC602L",
+      "code": "ULC602L",
+      "type": "Lecture",
+      "room": "B208",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "EMBEDDED SYSTEM DESIGN AND IOT",
+      "code": "UEE511L",
+      "type": "Lecture",
+      "room": "B208",
+      "options": []
     },
     {
       "day": "Wednesday",
       "start_time": "14:40",
       "end_time": "15:30",
-      "subject": "Computer Architecture and Organization",
-      "code": "ULC303L",
-      "type": "Lecture",
-      "room": "B301",
+      "subject": "UMA601T",
+      "code": "UMA601T",
+      "type": "Tutorial",
+      "room": "E307",
       "options": []
     },
     {
       "day": "Wednesday",
       "start_time": "15:30",
       "end_time": "16:20",
-      "subject": "Linear Control Systems",
-      "code": "UEE508L",
-      "type": "Lecture",
-      "room": "B301",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005P",
+      "type": "Practical",
+      "room": "E311",
       "options": []
     },
     {
       "day": "Wednesday",
       "start_time": "16:20",
       "end_time": "17:10",
-      "subject": "ULC502L",
-      "code": "ULC502L",
-      "type": "Lecture",
-      "room": "B301",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005P",
+      "type": "Practical",
+      "room": "E311",
       "options": []
     },
     {
-      "day": "Thursday",
-      "start_time": "08:00",
-      "end_time": "08:50",
-      "subject": "ULC502L",
-      "code": "ULC502L",
-      "type": "Lecture",
-      "room": "B301",
+      "day": "Wednesday",
+      "start_time": "17:10",
+      "end_time": "18:00",
+      "subject": "Derivatives Pricing, Trading and Strategies",
+      "code": "UCS658P",
+      "type": "Practical",
+      "room": "PL1 LAB (L007)",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "18:00",
+      "end_time": "18:50",
+      "subject": "Derivatives Pricing, Trading and Strategies",
+      "code": "UCS658P",
+      "type": "Practical",
+      "room": "PL1 LAB (L007)",
       "options": []
     },
     {
       "day": "Thursday",
       "start_time": "08:50",
       "end_time": "09:40",
-      "subject": "Computer Architecture and Organization",
-      "code": "ULC303L",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005L",
       "type": "Lecture",
-      "room": "B301",
+      "room": "B208",
       "options": []
     },
     {
       "day": "Thursday",
       "start_time": "09:40",
       "end_time": "10:30",
-      "subject": "Linear Control Systems",
-      "code": "UEE508P",
-      "type": "Practical",
-      "room": "I&C(C217)",
+      "subject": "EMBEDDED SYSTEM DESIGN AND IOT",
+      "code": "UEE511L",
+      "type": "Lecture",
+      "room": "B208",
       "options": []
     },
     {
       "day": "Thursday",
       "start_time": "10:30",
       "end_time": "11:20",
-      "subject": "Linear Control Systems",
-      "code": "UEE508P",
-      "type": "Practical",
-      "room": "I&C(C217)",
+      "subject": "UMA601T",
+      "code": "UMA601L",
+      "type": "Lecture",
+      "room": "B208",
       "options": []
     },
     {
       "day": "Thursday",
       "start_time": "11:20",
       "end_time": "12:10",
-      "subject": "UEE512T",
-      "code": "UEE512L",
+      "subject": "ULC621L / UEE525L / Continuous Integration and Continuous Deployment / Test Automation / Conversational AI: Speech Processing & Synthesis / Edge AI and Robotics: Embedded Vision / Ethical Hacking-1 / Deep Learning",
+      "code": "ULC621L/UEE525L/UCS660L/UCS662L/UCS749L/UCS671L/UCS673L/UCS761L",
       "type": "Lecture",
-      "room": "B208",
-      "options": []
-    },
-    {
-      "day": "Thursday",
-      "start_time": "13:50",
-      "end_time": "14:40",
-      "subject": "Databae Management",
-      "code": "ULC501L",
-      "type": "Lecture",
-      "room": "B208",
-      "options": []
-    },
-    {
-      "day": "Thursday",
-      "start_time": "14:40",
-      "end_time": "15:30",
-      "subject": "Machine Learning Techniques",
-      "code": "ULC601L",
-      "type": "Lecture",
-      "room": "B208",
-      "options": []
-    },
-    {
-      "day": "Thursday",
-      "start_time": "15:30",
-      "end_time": "16:20",
-      "subject": "UEE512T",
-      "code": "UEE512L",
-      "type": "Lecture",
-      "room": "B208",
-      "options": []
-    },
-    {
-      "day": "Thursday",
-      "start_time": "16:20",
-      "end_time": "17:10",
-      "subject": "ULC512L",
-      "code": "ULC512L",
-      "type": "Lecture",
-      "room": "B208",
+      "room": "E201/B208/F309/LT303/LT103/LP109/F308/LT403",
       "options": [
         {
-          "subject_code": "ULC512L",
+          "subject_code": "ULC621L",
+          "subject_name": null,
+          "type": "Lecture",
+          "place": "E201",
+          "teacher": "MBD"
+        },
+        {
+          "subject_code": "UEE525L",
+          "subject_name": null,
+          "type": "Lecture",
+          "place": "B208",
+          "teacher": "SBH"
+        },
+        {
+          "subject_code": "UCS660L",
+          "subject_name": "Continuous Integration and Continuous Deployment",
+          "type": "Lecture",
+          "place": "F309",
+          "teacher": "GS"
+        },
+        {
+          "subject_code": "UCS662L",
+          "subject_name": "Test Automation",
+          "type": "Lecture",
+          "place": "LT303",
+          "teacher": "MNK"
+        },
+        {
+          "subject_code": "UCS749L",
+          "subject_name": "Conversational AI: Speech Processing & Synthesis",
+          "type": "Lecture",
+          "place": "LT103",
+          "teacher": "KML"
+        },
+        {
+          "subject_code": "UCS671L",
+          "subject_name": "Edge AI and Robotics: Embedded Vision",
+          "type": "Lecture",
+          "place": "LP109",
+          "teacher": "JHB"
+        },
+        {
+          "subject_code": "UCS673L",
+          "subject_name": "Ethical Hacking-1",
+          "type": "Lecture",
+          "place": "F308",
+          "teacher": "SAL"
+        },
+        {
+          "subject_code": "UCS761L",
+          "subject_name": "Deep Learning",
+          "type": "Lecture",
+          "place": "LT403",
+          "teacher": "VJY"
+        }
+      ]
+    },
+    {
+      "day": "Thursday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "ULC665L / ULC641L / Continuous Integration and Continuous Deployment / Test Automation / Conversational AI: Speech Processing & Synthesis / Edge AI and Robotics: Embedded Vision / Ethical Hacking-1 / Deep Learning",
+      "code": "ULC665L/ULC641L/UCS660L/UCS662L/UCS749L/UCS671L/UCS673L/UCS761L",
+      "type": "Lecture",
+      "room": "B208/E102/F309/LT303/LT103/LP109/F308/LT403",
+      "options": [
+        {
+          "subject_code": "ULC665L",
           "subject_name": null,
           "type": "Lecture",
           "place": "B208",
           "teacher": "MDL"
         },
         {
-          "subject_code": "ULC513L",
+          "subject_code": "ULC641L",
           "subject_name": null,
           "type": "Lecture",
-          "place": "B209",
-          "teacher": "DND"
+          "place": "E102",
+          "teacher": "AMT"
+        },
+        {
+          "subject_code": "UCS660L",
+          "subject_name": "Continuous Integration and Continuous Deployment",
+          "type": "Lecture",
+          "place": "F309",
+          "teacher": "GS"
+        },
+        {
+          "subject_code": "UCS662L",
+          "subject_name": "Test Automation",
+          "type": "Lecture",
+          "place": "LT303",
+          "teacher": "MNK"
+        },
+        {
+          "subject_code": "UCS749L",
+          "subject_name": "Conversational AI: Speech Processing & Synthesis",
+          "type": "Lecture",
+          "place": "LT103",
+          "teacher": "KML"
+        },
+        {
+          "subject_code": "UCS671L",
+          "subject_name": "Edge AI and Robotics: Embedded Vision",
+          "type": "Lecture",
+          "place": "LP109",
+          "teacher": "JHB"
+        },
+        {
+          "subject_code": "UCS673L",
+          "subject_name": "Ethical Hacking-1",
+          "type": "Lecture",
+          "place": "F308",
+          "teacher": "SAL"
+        },
+        {
+          "subject_code": "UCS761L",
+          "subject_name": "Deep Learning",
+          "type": "Lecture",
+          "place": "LT403",
+          "teacher": "VJY"
         }
       ]
     },
     {
-      "day": "Friday",
-      "start_time": "08:00",
-      "end_time": "08:50",
-      "subject": "Databae Management",
-      "code": "ULC501P",
+      "day": "Thursday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "ULC602P",
+      "code": "ULC602P",
       "type": "Practical",
-      "room": "BMC(C323)",
+      "room": "I&C(C217)/PSP(CD101)",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "ULC602P",
+      "code": "ULC602P",
+      "type": "Practical",
+      "room": "I&C(C217)/PSP(CD101)",
       "options": []
     },
     {
       "day": "Friday",
-      "start_time": "08:50",
-      "end_time": "09:40",
-      "subject": "Databae Management",
-      "code": "ULC501P",
-      "type": "Practical",
-      "room": "BMC(C323)",
-      "options": []
-    },
-    {
-      "day": "Friday",
-      "start_time": "09:40",
-      "end_time": "10:30",
-      "subject": "Linear Control Systems",
-      "code": "UEE508L",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005L",
       "type": "Lecture",
       "room": "B208",
       "options": []
@@ -338,99 +696,56 @@
       "day": "Friday",
       "start_time": "11:20",
       "end_time": "12:10",
-      "subject": "Machine Learning Techniques",
-      "code": "ULC601L",
-      "type": "Lecture",
-      "room": "B208",
+      "subject": "UMA601T",
+      "code": "UMA601P",
+      "type": "Practical",
+      "room": "VI(B212)",
       "options": []
     },
     {
       "day": "Friday",
       "start_time": "12:10",
       "end_time": "13:00",
-      "subject": "Databae Management",
-      "code": "ULC501L",
-      "type": "Lecture",
-      "room": "B208",
+      "subject": "UMA601T",
+      "code": "UMA601P",
+      "type": "Practical",
+      "room": "VI(B212)",
       "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "ULC665L / ULC641L",
+      "code": "ULC665L/ULC641L",
+      "type": "Lecture",
+      "room": "B208/H223",
+      "options": [
+        {
+          "subject_code": "ULC665L",
+          "subject_name": null,
+          "type": "Lecture",
+          "place": "B208",
+          "teacher": "MDL"
+        },
+        {
+          "subject_code": "ULC641L",
+          "subject_name": null,
+          "type": "Lecture",
+          "place": "H223",
+          "teacher": "AMT"
+        }
+      ]
     },
     {
       "day": "Friday",
       "start_time": "14:40",
       "end_time": "15:30",
-      "subject": "Cloud Computing(G1)/Cloud Computing(G2)/ULC513(G1)/ULC513(G2)",
-      "code": "ULC512P(G1)/ULC512P(G2)/ULC513P(G1)/ULC513P(G2)",
-      "type": "Practical",
-      "room": "PSS(H220)/NETWORK(H223)/IOT(D206B)/BMC(C323)",
-      "options": [
-        {
-          "subject_code": "ULC512P(G1)",
-          "subject_name": "Cloud Computing(G1)",
-          "type": "Practical",
-          "place": "PSS(H220)",
-          "teacher": "MDL"
-        },
-        {
-          "subject_code": "ULC512P(G2)",
-          "subject_name": "Cloud Computing(G2)",
-          "type": "Practical",
-          "place": "NETWORK(H223)",
-          "teacher": "MDL"
-        },
-        {
-          "subject_code": "ULC513P(G1)",
-          "subject_name": "ULC513(G1)",
-          "type": "Practical",
-          "place": "IOT(D206B)",
-          "teacher": "DND"
-        },
-        {
-          "subject_code": "ULC513P(G2)",
-          "subject_name": "ULC513(G2)",
-          "type": "Practical",
-          "place": "BMC(C323)",
-          "teacher": "DND"
-        }
-      ]
-    },
-    {
-      "day": "Friday",
-      "start_time": "15:30",
-      "end_time": "16:20",
-      "subject": "Cloud Computing(G1)/Cloud Computing(G2)/ULC513(G1)/ULC513(G2)",
-      "code": "ULC512P(G1)/ULC512P(G2)/ULC513P(G1)/ULC513P(G2)",
-      "type": "Practical",
-      "room": "PSS(H220)/NETWORK(H223)/IOT(D206B)/BMC(C323)",
-      "options": [
-        {
-          "subject_code": "ULC512P(G1)",
-          "subject_name": "Cloud Computing(G1)",
-          "type": "Practical",
-          "place": "PSS(H220)",
-          "teacher": "MDL"
-        },
-        {
-          "subject_code": "ULC512P(G2)",
-          "subject_name": "Cloud Computing(G2)",
-          "type": "Practical",
-          "place": "NETWORK(H223)",
-          "teacher": "MDL"
-        },
-        {
-          "subject_code": "ULC513P(G1)",
-          "subject_name": "ULC513(G1)",
-          "type": "Practical",
-          "place": "IOT(D206B)",
-          "teacher": "DND"
-        },
-        {
-          "subject_code": "ULC513P(G2)",
-          "subject_name": "ULC513(G2)",
-          "type": "Practical",
-          "place": "BMC(C323)",
-          "teacher": "DND"
-        }
-      ]
+      "subject": "UCSXXXL",
+      "code": "UCSXXXL",
+      "type": "Lecture",
+      "room": "B208",
+      "options": []
     }
   ]
 }

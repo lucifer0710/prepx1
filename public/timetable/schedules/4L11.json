@@ -1,0 +1,98 @@
+{
+  "batch": "4L11",
+  "semester": {
+    "label": "EVEN 26-27"
+  },
+  "classes": [
+    {
+      "day": "Monday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "Compiler Construction",
+      "code": "UCS802L",
+      "type": "Lecture",
+      "room": "E106",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "Generative AI",
+      "code": "UCS748P",
+      "type": "Practical",
+      "room": "L107",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "Generative AI",
+      "code": "UCS748P",
+      "type": "Practical",
+      "room": "L107",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "Generative AI",
+      "code": "UCS748P",
+      "type": "Practical",
+      "room": "L410",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "Generative AI",
+      "code": "UCS748P",
+      "type": "Practical",
+      "room": "L410",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "Compiler Construction",
+      "code": "UCS802P",
+      "type": "Practical",
+      "room": "L107",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "Compiler Construction",
+      "code": "UCS802P",
+      "type": "Practical",
+      "room": "L107",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "Compiler Construction",
+      "code": "UCS802L",
+      "type": "Lecture",
+      "room": "E106",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "Compiler Construction",
+      "code": "UCS802L",
+      "type": "Lecture",
+      "room": "E106",
+      "options": []
+    }
+  ]
+}

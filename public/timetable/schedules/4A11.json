@@ -1,37 +1,27 @@
 {
   "batch": "4A11",
   "semester": {
-    "label": "EVEN 25-26"
+    "label": "EVEN 26-27"
   },
   "classes": [
     {
       "day": "Monday",
-      "start_time": "09:40",
-      "end_time": "10:30",
-      "subject": null,
-      "code": null,
-      "type": "Unknown",
-      "room": "UCH862/863L",
-      "options": []
-    },
-    {
-      "day": "Monday",
       "start_time": "10:30",
       "end_time": "11:20",
-      "subject": "Biochemical Engineering",
-      "code": "UCH604L",
+      "subject": "CHEMICAL PROCESS OPTIMIZATION AND STATISTICAL ANALYSIS",
+      "code": "UCH804L",
       "type": "Lecture",
-      "room": "E310",
+      "room": "F306",
       "options": []
     },
     {
       "day": "Monday",
       "start_time": "11:20",
       "end_time": "12:10",
-      "subject": null,
-      "code": null,
-      "type": "Unknown",
-      "room": "UCH853/854 L",
+      "subject": "FUEL CELL TECHNOLOGY",
+      "code": "UCH853L",
+      "type": "Lecture",
+      "room": "F306/F209",
       "options": []
     },
     {
@@ -41,143 +31,173 @@
       "subject": "Process Engineering And Plant Design",
       "code": "UCH801L",
       "type": "Lecture",
-      "room": "E310",
-      "options": []
-    },
-    {
-      "day": "Monday",
-      "start_time": "14:40",
-      "end_time": "15:30",
-      "subject": "Biochemical Engineering",
-      "code": "UCH604P",
-      "type": "Practical",
-      "room": "BC125",
+      "room": "F306",
       "options": []
     },
     {
       "day": "Monday",
       "start_time": "15:30",
       "end_time": "16:20",
-      "subject": "Biochemical Engineering",
-      "code": "UCH604P",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005P",
       "type": "Practical",
-      "room": "BC125",
+      "room": "E311",
       "options": []
     },
     {
-      "day": "Tuesday",
-      "start_time": "09:40",
-      "end_time": "10:30",
-      "subject": "Process Engineering And Plant Design",
-      "code": "UCH801L",
-      "type": "Lecture",
-      "room": "E310",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "10:30",
-      "end_time": "11:20",
-      "subject": "Biochemical Engineering",
-      "code": "UCH604L",
-      "type": "Lecture",
-      "room": "E310",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "12:10",
-      "end_time": "13:00",
-      "subject": "Energy Management",
-      "code": "UCH862L",
-      "type": "Lecture",
-      "room": "E310/E206",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "09:40",
-      "end_time": "10:30",
-      "subject": "Energy Management",
-      "code": "UCH862L",
-      "type": "Lecture",
-      "room": "E310/E203",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "10:30",
-      "end_time": "11:20",
-      "subject": "Petroleum And Petrochemicals",
-      "code": "UCH850T",
-      "type": "Tutorial",
-      "room": "E310",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "12:10",
-      "end_time": "13:00",
-      "subject": null,
-      "code": null,
-      "type": "Unknown",
-      "room": "UCH853/854L",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "15:30",
-      "end_time": "16:20",
-      "subject": "CAPSTONE PROJECT (STARTS)",
-      "code": "UCH893P",
-      "type": "Practical",
-      "room": "B113",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
+      "day": "Monday",
       "start_time": "16:20",
       "end_time": "17:10",
-      "subject": "CAPSTONE PROJECT (STARTS)",
-      "code": "UCH893P",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005P",
       "type": "Practical",
-      "room": "B113",
+      "room": "E311",
       "options": []
     },
     {
-      "day": "Thursday",
+      "day": "Tuesday",
+      "start_time": "08:50",
+      "end_time": "09:40",
+      "subject": "POLYMER PROCESSING",
+      "code": "UCH863L",
+      "type": "Lecture",
+      "room": "F306",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
       "start_time": "09:40",
       "end_time": "10:30",
-      "subject": "Humanities for Engineers",
-      "code": "UHU005P",
-      "type": "Practical",
-      "room": "E307",
+      "subject": "CHEMICAL PROCESS OPTIMIZATION AND STATISTICAL ANALYSIS",
+      "code": "UCH804L",
+      "type": "Lecture",
+      "room": "F306",
       "options": []
     },
     {
-      "day": "Thursday",
+      "day": "Tuesday",
       "start_time": "10:30",
       "end_time": "11:20",
+      "subject": "Energy Management",
+      "code": "UCH862L",
+      "type": "Lecture",
+      "room": "F306",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "Process Engineering And Plant Design",
+      "code": "UCH801T",
+      "type": "Tutorial",
+      "room": "F306",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "12:10",
+      "end_time": "13:00",
       "subject": "Humanities for Engineers",
-      "code": "UHU005P",
-      "type": "Practical",
-      "room": "E307",
+      "code": "UHU005L",
+      "type": "Lecture",
+      "room": "B303",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "Process Engineering And Plant Design",
+      "code": "UCH801L",
+      "type": "Lecture",
+      "room": "F306",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "FUEL CELL TECHNOLOGY",
+      "code": "UCH853L",
+      "type": "Lecture",
+      "room": "F306/F308",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005L",
+      "type": "Lecture",
+      "room": "B301",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "Energy Management",
+      "code": "UCH862L",
+      "type": "Lecture",
+      "room": "F306/F301",
       "options": []
     },
     {
       "day": "Thursday",
       "start_time": "11:20",
       "end_time": "12:10",
-      "subject": "CAPSTONE PROJECT (STARTS)",
-      "code": "UCH893P",
-      "type": "Practical",
-      "room": "B113",
+      "subject": "Energy Management",
+      "code": "UCH862L",
+      "type": "Lecture",
+      "room": "F306/F301",
       "options": []
     },
     {
       "day": "Thursday",
       "start_time": "12:10",
       "end_time": "13:00",
+      "subject": "CHEMICAL PROCESS OPTIMIZATION AND STATISTICAL ANALYSIS",
+      "code": "UCH804L",
+      "type": "Lecture",
+      "room": "F306",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "Process Engineering And Plant Design",
+      "code": "UCH801L",
+      "type": "Lecture",
+      "room": "F306",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "FUEL CELL TECHNOLOGY",
+      "code": "UCH853",
+      "type": "Unknown",
+      "room": "F306/F305",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "CHEMICAL PROCESS OPTIMIZATION AND STATISTICAL ANALYSIS",
+      "code": "UCH804T",
+      "type": "Tutorial",
+      "room": "F306",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "14:40",
+      "end_time": "15:30",
       "subject": "CAPSTONE PROJECT (STARTS)",
       "code": "UCH893P",
       "type": "Practical",
@@ -185,63 +205,13 @@
       "options": []
     },
     {
-      "day": "Thursday",
-      "start_time": "13:50",
-      "end_time": "14:40",
-      "subject": "Humanities for Engineers",
-      "code": "UHU005L",
-      "type": "Lecture",
-      "room": "F107",
-      "options": []
-    },
-    {
-      "day": "Thursday",
-      "start_time": "14:40",
-      "end_time": "15:30",
-      "subject": "Process Engineering And Plant Design",
-      "code": "UCH801L",
-      "type": "Lecture",
-      "room": "E310",
-      "options": []
-    },
-    {
-      "day": "Thursday",
+      "day": "Friday",
       "start_time": "15:30",
       "end_time": "16:20",
-      "subject": "Biochemical Engineering",
-      "code": "UCH604L",
-      "type": "Lecture",
-      "room": "E310",
-      "options": []
-    },
-    {
-      "day": "Friday",
-      "start_time": "09:40",
-      "end_time": "10:30",
-      "subject": "Humanities for Engineers",
-      "code": "UHU005L",
-      "type": "Lecture",
-      "room": "F107",
-      "options": []
-    },
-    {
-      "day": "Friday",
-      "start_time": "10:30",
-      "end_time": "11:20",
-      "subject": "Biochemical Engineering",
-      "code": "UCH604T",
-      "type": "Tutorial",
-      "room": "E310",
-      "options": []
-    },
-    {
-      "day": "Friday",
-      "start_time": "11:20",
-      "end_time": "12:10",
-      "subject": null,
-      "code": null,
-      "type": "Unknown",
-      "room": "UCH853/854 L",
+      "subject": "CAPSTONE PROJECT (STARTS)",
+      "code": "UCH893P",
+      "type": "Practical",
+      "room": "B113",
       "options": []
     }
   ]

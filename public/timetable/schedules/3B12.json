@@ -1,115 +1,136 @@
 {
   "batch": "3B12",
   "semester": {
-    "label": "ODD 26-27"
+    "label": "EVEN 26-27"
   },
   "classes": [
     {
       "day": "Monday",
-      "start_time": "09:40",
-      "end_time": "10:30",
-      "subject": "UCE521L",
-      "code": "UCE521L",
-      "type": "Lecture",
-      "room": "D115",
+      "start_time": "08:50",
+      "end_time": "09:40",
+      "subject": "BUILDING INFORMATION MODELLING IN CONSTRUCTION",
+      "code": "UCC611P",
+      "type": "Practical",
+      "room": "CED CAD LAB-2 (C218)",
       "options": []
     },
     {
       "day": "Monday",
       "start_time": "10:30",
       "end_time": "11:20",
-      "subject": "Transportation Engineering - I",
-      "code": "UCE511L",
+      "subject": "TRANSPORTATION ENGINEERING-II / Railway and Airport Engineering",
+      "code": "UCE605L/UCC612L",
       "type": "Lecture",
-      "room": "E103",
-      "options": []
+      "room": "",
+      "options": [
+        {
+          "subject_code": "UCE605L",
+          "subject_name": "TRANSPORTATION ENGINEERING-II",
+          "type": "Lecture",
+          "place": null,
+          "teacher": "TNC"
+        },
+        {
+          "subject_code": "UCC612L",
+          "subject_name": "Railway and Airport Engineering",
+          "type": "Lecture",
+          "place": null,
+          "teacher": "TNC"
+        }
+      ]
     },
     {
       "day": "Monday",
       "start_time": "11:20",
       "end_time": "12:10",
-      "subject": "Soil Mechanics",
-      "code": "UCE501L",
+      "subject": "FOUNDATION ENGINEERING",
+      "code": "UCE613L",
       "type": "Lecture",
       "room": "E103",
-      "options": []
-    },
-    {
-      "day": "Monday",
-      "start_time": "13:50",
-      "end_time": "14:40",
-      "subject": "UCE521P",
-      "code": "UCE521P",
-      "type": "Practical",
-      "room": "D115",
-      "options": []
-    },
-    {
-      "day": "Monday",
-      "start_time": "14:40",
-      "end_time": "15:30",
-      "subject": "UCE521P",
-      "code": "UCE521P",
-      "type": "Practical",
-      "room": "D115",
       "options": []
     },
     {
       "day": "Monday",
       "start_time": "15:30",
       "end_time": "16:20",
-      "subject": "Transportation Engineering - I",
-      "code": "UCE511P",
+      "subject": "FOUNDATION ENGINEERING",
+      "code": "UCE613P",
       "type": "Practical",
-      "room": "D117",
+      "room": "GEO",
       "options": []
     },
     {
       "day": "Monday",
       "start_time": "16:20",
       "end_time": "17:10",
-      "subject": "Transportation Engineering - I",
-      "code": "UCE511P",
+      "subject": "FOUNDATION ENGINEERING",
+      "code": "UCE613P",
       "type": "Practical",
-      "room": "D117",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "08:00",
-      "end_time": "08:50",
-      "subject": "Soil Mechanics",
-      "code": "UCE501L",
-      "type": "Lecture",
-      "room": "E103",
+      "room": "GEO",
       "options": []
     },
     {
       "day": "Tuesday",
       "start_time": "08:50",
       "end_time": "09:40",
-      "subject": "Hydrology and Ground Water",
-      "code": "UCE401L",
+      "subject": "CAPSTONE PROJECT (START)",
+      "code": "UCE892L",
       "type": "Lecture",
-      "room": "E103",
+      "room": "F102",
       "options": []
     },
     {
       "day": "Tuesday",
       "start_time": "09:40",
       "end_time": "10:30",
-      "subject": "Design of Steel Structures",
-      "code": "UCE512L",
+      "subject": "BUILDING INFORMATION MODELLING IN CONSTRUCTION / Bridge Engineering / Sustainable Construction Practices / Traffic Engineering and Geometric Design / INTERNET OF THINGS (IoT) & SMART CITIES",
+      "code": "UCC611L/UCE831L/UCE618L/UCE617L/UCE852L",
       "type": "Lecture",
-      "room": "E103",
-      "options": []
+      "room": "E314/E101/E201/E103/E303",
+      "options": [
+        {
+          "subject_code": "UCC611L",
+          "subject_name": "BUILDING INFORMATION MODELLING IN CONSTRUCTION",
+          "type": "Lecture",
+          "place": "E314",
+          "teacher": "HSC"
+        },
+        {
+          "subject_code": "UCE831L",
+          "subject_name": "Bridge Engineering",
+          "type": "Lecture",
+          "place": "E101",
+          "teacher": "HS"
+        },
+        {
+          "subject_code": "UCE618L",
+          "subject_name": "Sustainable Construction Practices",
+          "type": "Lecture",
+          "place": "E201",
+          "teacher": "NF1"
+        },
+        {
+          "subject_code": "UCE617L",
+          "subject_name": "Traffic Engineering and Geometric Design",
+          "type": "Lecture",
+          "place": "E103",
+          "teacher": "MNP"
+        },
+        {
+          "subject_code": "UCE852L",
+          "subject_name": "INTERNET OF THINGS (IoT) & SMART CITIES",
+          "type": "Lecture",
+          "place": "E303",
+          "teacher": "VVK"
+        }
+      ]
     },
     {
       "day": "Tuesday",
       "start_time": "10:30",
       "end_time": "11:20",
-      "subject": "Transportation Engineering - I",
-      "code": "UCE511L",
+      "subject": "HYDRAULIC ENGINEERING",
+      "code": "UCE614L",
       "type": "Lecture",
       "room": "E103",
       "options": []
@@ -118,178 +139,264 @@
       "day": "Tuesday",
       "start_time": "11:20",
       "end_time": "12:10",
-      "subject": "GROUP DESIGN PROJECT (START)",
-      "code": "UCE693P",
-      "type": "Practical",
-      "room": "C218",
+      "subject": "FOUNDATION ENGINEERING",
+      "code": "UCE613L",
+      "type": "Lecture",
+      "room": "E106",
       "options": []
     },
     {
       "day": "Tuesday",
       "start_time": "12:10",
       "end_time": "13:00",
+      "subject": "TRANSPORTATION ENGINEERING-II",
+      "code": "UCE605T",
+      "type": "Tutorial",
+      "room": "E201",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "HYDRAULIC ENGINEERING",
+      "code": "UCE614P",
+      "type": "Practical",
+      "room": "WRE(H108)",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "HYDRAULIC ENGINEERING",
+      "code": "UCE614P",
+      "type": "Practical",
+      "room": "WRE(H108)",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "08:50",
+      "end_time": "09:40",
+      "subject": "WATER AND WASTE WATER ENGINEERING",
+      "code": "UCE615L",
+      "type": "Lecture",
+      "room": "E103",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "HYDRAULIC ENGINEERING",
+      "code": "UCE614L",
+      "type": "Lecture",
+      "room": "E103",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "TRANSPORTATION ENGINEERING-II / Railway and Airport Engineering",
+      "code": "UCE605L/UCC612L",
+      "type": "Lecture",
+      "room": "E103",
+      "options": [
+        {
+          "subject_code": "UCE605L",
+          "subject_name": "TRANSPORTATION ENGINEERING-II",
+          "type": "Lecture",
+          "place": "E103",
+          "teacher": "TNC"
+        },
+        {
+          "subject_code": "UCC612L",
+          "subject_name": "Railway and Airport Engineering",
+          "type": "Lecture",
+          "place": "E103",
+          "teacher": "TNC"
+        }
+      ]
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
       "subject": "GROUP DESIGN PROJECT (START)",
       "code": "UCE693P",
       "type": "Practical",
-      "room": "C218",
+      "room": "CED CAD(C218)",
       "options": []
     },
     {
-      "day": "Tuesday",
+      "day": "Wednesday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "GROUP DESIGN PROJECT (START)",
+      "code": "UCE693P",
+      "type": "Practical",
+      "room": "CED CAD(C218)",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
       "start_time": "15:30",
       "end_time": "16:20",
-      "subject": "Innovation and Entrepreneurship",
-      "code": "UTA025P",
+      "subject": "WATER AND WASTE WATER ENGINEERING",
+      "code": "UCE615P",
       "type": "Practical",
-      "room": "D115",
+      "room": "SEE",
       "options": []
     },
     {
-      "day": "Tuesday",
+      "day": "Wednesday",
       "start_time": "16:20",
       "end_time": "17:10",
-      "subject": "Innovation and Entrepreneurship",
-      "code": "UTA025P",
+      "subject": "WATER AND WASTE WATER ENGINEERING",
+      "code": "UCE615P",
       "type": "Practical",
-      "room": "D115",
+      "room": "SEE",
       "options": []
     },
     {
-      "day": "Wednesday",
+      "day": "Thursday",
       "start_time": "08:50",
       "end_time": "09:40",
-      "subject": "Hydrology and Ground Water",
-      "code": "UCE401L",
+      "subject": "WATER AND WASTE WATER ENGINEERING",
+      "code": "UCE615L",
       "type": "Lecture",
       "room": "E103",
       "options": []
     },
     {
-      "day": "Wednesday",
+      "day": "Thursday",
       "start_time": "09:40",
       "end_time": "10:30",
-      "subject": "Design of Steel Structures",
-      "code": "UCE512L",
+      "subject": "TRANSPORTATION ENGINEERING-II / Railway and Airport Engineering",
+      "code": "UCE605L/UCC612L",
       "type": "Lecture",
       "room": "E103",
-      "options": []
+      "options": [
+        {
+          "subject_code": "UCE605L",
+          "subject_name": "TRANSPORTATION ENGINEERING-II",
+          "type": "Lecture",
+          "place": "E103",
+          "teacher": "TNC"
+        },
+        {
+          "subject_code": "UCC612L",
+          "subject_name": "Railway and Airport Engineering",
+          "type": "Lecture",
+          "place": "E103",
+          "teacher": "TNC"
+        }
+      ]
     },
     {
-      "day": "Wednesday",
+      "day": "Thursday",
       "start_time": "10:30",
       "end_time": "11:20",
-      "subject": "Transportation Engineering - I",
-      "code": "UCE511L",
+      "subject": "FOUNDATION ENGINEERING",
+      "code": "UCE613L",
       "type": "Lecture",
       "room": "E103",
       "options": []
     },
     {
-      "day": "Wednesday",
+      "day": "Thursday",
       "start_time": "11:20",
       "end_time": "12:10",
-      "subject": "UCE513T",
-      "code": "UCE513L",
+      "subject": "HYDRAULIC ENGINEERING",
+      "code": "UCE614L",
       "type": "Lecture",
       "room": "E103",
       "options": []
     },
     {
-      "day": "Wednesday",
-      "start_time": "14:40",
-      "end_time": "15:30",
-      "subject": "UCE521L",
-      "code": "UCE521L",
-      "type": "Lecture",
-      "room": "D115",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "15:30",
-      "end_time": "16:20",
-      "subject": "Design of Steel Structures",
-      "code": "UCE512T",
+      "day": "Thursday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "BUILDING INFORMATION MODELLING IN CONSTRUCTION / Bridge Engineering / Sustainable Construction Practices / Traffic Engineering and Geometric Design / INTERNET OF THINGS (IoT) & SMART CITIES",
+      "code": "UCC611T/UCE831L/UCE618L/UCE617L/UCE852L",
       "type": "Tutorial",
-      "room": "E103",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "16:20",
-      "end_time": "17:10",
-      "subject": "Soil Mechanics",
-      "code": "UCE501T",
-      "type": "Tutorial",
-      "room": "E303",
-      "options": []
-    },
-    {
-      "day": "Thursday",
-      "start_time": "08:00",
-      "end_time": "08:50",
-      "subject": "UCE513T",
-      "code": "UCE513L",
-      "type": "Lecture",
-      "room": "E103",
-      "options": []
-    },
-    {
-      "day": "Thursday",
-      "start_time": "08:50",
-      "end_time": "09:40",
-      "subject": "Hydrology and Ground Water",
-      "code": "UCE401L",
-      "type": "Lecture",
-      "room": "E103",
-      "options": []
-    },
-    {
-      "day": "Thursday",
-      "start_time": "09:40",
-      "end_time": "10:30",
-      "subject": "Innovation and Entrepreneurship",
-      "code": "UTA025L",
-      "type": "Lecture",
-      "room": "E103",
-      "options": []
+      "room": "CED CAD LAB-2 (C218)/E306/E307/E103/E310",
+      "options": [
+        {
+          "subject_code": "UCC611T",
+          "subject_name": "BUILDING INFORMATION MODELLING IN CONSTRUCTION",
+          "type": "Tutorial",
+          "place": "CED CAD LAB-2 (C218)",
+          "teacher": "HSC"
+        },
+        {
+          "subject_code": "UCE831L",
+          "subject_name": "Bridge Engineering",
+          "type": "Lecture",
+          "place": "E306",
+          "teacher": "HS"
+        },
+        {
+          "subject_code": "UCE618L",
+          "subject_name": "Sustainable Construction Practices",
+          "type": "Lecture",
+          "place": "E307",
+          "teacher": "NF1"
+        },
+        {
+          "subject_code": "UCE617L",
+          "subject_name": "Traffic Engineering and Geometric Design",
+          "type": "Lecture",
+          "place": "E103",
+          "teacher": "MNP"
+        },
+        {
+          "subject_code": "UCE852L",
+          "subject_name": "INTERNET OF THINGS (IoT) & SMART CITIES",
+          "type": "Lecture",
+          "place": "E310",
+          "teacher": "VVK"
+        }
+      ]
     },
     {
       "day": "Thursday",
       "start_time": "14:40",
       "end_time": "15:30",
-      "subject": "Hydrology and Ground Water",
-      "code": "UCE401T",
+      "subject": "WATER AND WASTE WATER ENGINEERING",
+      "code": "UCE615T",
       "type": "Tutorial",
-      "room": "F312",
+      "room": "E103",
       "options": []
     },
     {
       "day": "Thursday",
       "start_time": "15:30",
       "end_time": "16:20",
-      "subject": "Soil Mechanics",
-      "code": "UCE501P",
-      "type": "Practical",
-      "room": "CD122",
+      "subject": "FOUNDATION ENGINEERING",
+      "code": "UCE613T",
+      "type": "Tutorial",
+      "room": "E103",
       "options": []
     },
     {
       "day": "Thursday",
       "start_time": "16:20",
       "end_time": "17:10",
-      "subject": "Soil Mechanics",
-      "code": "UCE501P",
-      "type": "Practical",
-      "room": "CD122",
+      "subject": "HYDRAULIC ENGINEERING",
+      "code": "UCE614T",
+      "type": "Tutorial",
+      "room": "E207",
       "options": []
     },
     {
       "day": "Friday",
       "start_time": "08:50",
       "end_time": "09:40",
-      "subject": "Soil Mechanics",
-      "code": "UCE501L",
+      "subject": "WATER AND WASTE WATER ENGINEERING",
+      "code": "UCE615L",
       "type": "Lecture",
       "room": "E103",
       "options": []
@@ -298,8 +405,8 @@
       "day": "Friday",
       "start_time": "09:40",
       "end_time": "10:30",
-      "subject": "UCE513T",
-      "code": "UCE513L",
+      "subject": "GROUP DESIGN PROJECT (START)",
+      "code": "UCE693L",
       "type": "Lecture",
       "room": "E103",
       "options": []
@@ -308,8 +415,8 @@
       "day": "Friday",
       "start_time": "10:30",
       "end_time": "11:20",
-      "subject": "Design of Steel Structures",
-      "code": "UCE512L",
+      "subject": "UEC613L",
+      "code": "UEC613L",
       "type": "Lecture",
       "room": "E103",
       "options": []
@@ -318,21 +425,79 @@
       "day": "Friday",
       "start_time": "11:20",
       "end_time": "12:10",
-      "subject": "CONSTRUCTION MANAGEMENT",
-      "code": "UCE513T",
-      "type": "Tutorial",
-      "room": "E308",
-      "options": []
+      "subject": "BUILDING INFORMATION MODELLING IN CONSTRUCTION / Bridge Engineering / Sustainable Construction Practices / Traffic Engineering and Geometric Design / INTERNET OF THINGS (IoT) & SMART CITIES",
+      "code": "UCC611P/UCE831L/UCE618L/UCE617L/UCE852L",
+      "type": "Practical",
+      "room": "CED CAD LAB-2 (C218)/E311/E308/E103/E306",
+      "options": [
+        {
+          "subject_code": "UCC611P",
+          "subject_name": "BUILDING INFORMATION MODELLING IN CONSTRUCTION",
+          "type": "Practical",
+          "place": "CED CAD LAB-2 (C218)",
+          "teacher": "HSC"
+        },
+        {
+          "subject_code": "UCE831L",
+          "subject_name": "Bridge Engineering",
+          "type": "Lecture",
+          "place": "E311",
+          "teacher": "HS"
+        },
+        {
+          "subject_code": "UCE618L",
+          "subject_name": "Sustainable Construction Practices",
+          "type": "Lecture",
+          "place": "E308",
+          "teacher": "NF1"
+        },
+        {
+          "subject_code": "UCE617L",
+          "subject_name": "Traffic Engineering and Geometric Design",
+          "type": "Lecture",
+          "place": "E103",
+          "teacher": "MNP"
+        },
+        {
+          "subject_code": "UCE852L",
+          "subject_name": "INTERNET OF THINGS (IoT) & SMART CITIES",
+          "type": "Lecture",
+          "place": "E306",
+          "teacher": "VVK"
+        }
+      ]
     },
     {
       "day": "Friday",
       "start_time": "12:10",
       "end_time": "13:00",
-      "subject": "CONSTRUCTION MANAGEMENT",
-      "code": "UCE513T",
+      "subject": "Sustainable Construction Practices / Traffic Engineering and Geometric Design / INTERNET OF THINGS (IoT) & SMART CITIES",
+      "code": "UCE618T/UCE617T/UCE852T",
       "type": "Tutorial",
-      "room": "E308",
-      "options": []
+      "room": "CED CAD LAB-2 (C218)/E311/E308/E103/E306",
+      "options": [
+        {
+          "subject_code": "UCE618T",
+          "subject_name": "Sustainable Construction Practices",
+          "type": "Tutorial",
+          "place": "CED CAD LAB-2 (C218)",
+          "teacher": "HSC"
+        },
+        {
+          "subject_code": "UCE617T",
+          "subject_name": "Traffic Engineering and Geometric Design",
+          "type": "Tutorial",
+          "place": "E311",
+          "teacher": "HS"
+        },
+        {
+          "subject_code": "UCE852T",
+          "subject_name": "INTERNET OF THINGS (IoT) & SMART CITIES",
+          "type": "Tutorial",
+          "place": "E308",
+          "teacher": "NF1"
+        }
+      ]
     }
   ]
 }

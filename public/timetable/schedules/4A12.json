@@ -1,0 +1,218 @@
+{
+  "batch": "4A12",
+  "semester": {
+    "label": "EVEN 26-27"
+  },
+  "classes": [
+    {
+      "day": "Monday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "CHEMICAL PROCESS OPTIMIZATION AND STATISTICAL ANALYSIS",
+      "code": "UCH804L",
+      "type": "Lecture",
+      "room": "F306",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "FUEL CELL TECHNOLOGY",
+      "code": "UCH853L",
+      "type": "Lecture",
+      "room": "F306/F209",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "Process Engineering And Plant Design",
+      "code": "UCH801L",
+      "type": "Lecture",
+      "room": "F306",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005P",
+      "type": "Practical",
+      "room": "E311",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005P",
+      "type": "Practical",
+      "room": "E311",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "08:50",
+      "end_time": "09:40",
+      "subject": "POLYMER PROCESSING",
+      "code": "UCH863L",
+      "type": "Lecture",
+      "room": "F306",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "CHEMICAL PROCESS OPTIMIZATION AND STATISTICAL ANALYSIS",
+      "code": "UCH804L",
+      "type": "Lecture",
+      "room": "F306",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "Energy Management",
+      "code": "UCH862L",
+      "type": "Lecture",
+      "room": "F306",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "CHEMICAL PROCESS OPTIMIZATION AND STATISTICAL ANALYSIS",
+      "code": "UCH804T",
+      "type": "Tutorial",
+      "room": "F308",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005L",
+      "type": "Lecture",
+      "room": "B303",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "Process Engineering And Plant Design",
+      "code": "UCH801L",
+      "type": "Lecture",
+      "room": "F306",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "FUEL CELL TECHNOLOGY",
+      "code": "UCH853L",
+      "type": "Lecture",
+      "room": "F306/F308",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005L",
+      "type": "Lecture",
+      "room": "B301",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "Energy Management",
+      "code": "UCH862L",
+      "type": "Lecture",
+      "room": "F306/F301",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "Process Engineering And Plant Design",
+      "code": "UCH801T",
+      "type": "Tutorial",
+      "room": "F306",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "Energy Management",
+      "code": "UCH862L",
+      "type": "Lecture",
+      "room": "F306/F301",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "CHEMICAL PROCESS OPTIMIZATION AND STATISTICAL ANALYSIS",
+      "code": "UCH804L",
+      "type": "Lecture",
+      "room": "F306",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "Process Engineering And Plant Design",
+      "code": "UCH801L",
+      "type": "Lecture",
+      "room": "F306",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "FUEL CELL TECHNOLOGY",
+      "code": "UCH853",
+      "type": "Unknown",
+      "room": "F306/F305",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "CAPSTONE PROJECT (STARTS)",
+      "code": "UCH893P",
+      "type": "Practical",
+      "room": "B113",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "CAPSTONE PROJECT (STARTS)",
+      "code": "UCH893P",
+      "type": "Practical",
+      "room": "B113",
+      "options": []
+    }
+  ]
+}

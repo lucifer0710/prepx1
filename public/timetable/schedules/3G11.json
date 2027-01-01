@@ -1,15 +1,15 @@
 {
   "batch": "3G11",
   "semester": {
-    "label": "ODD 26-27"
+    "label": "EVEN 26-27"
   },
   "classes": [
     {
       "day": "Monday",
       "start_time": "09:40",
       "end_time": "10:30",
-      "subject": "UBT517T",
-      "code": "UBT517L",
+      "subject": "Downstream Processing",
+      "code": "UBT618L",
       "type": "Lecture",
       "room": "F208",
       "options": []
@@ -18,8 +18,8 @@
       "day": "Monday",
       "start_time": "10:30",
       "end_time": "11:20",
-      "subject": "AI in Biotechnology",
-      "code": "UBT521L",
+      "subject": "Pharmaceutical Technology",
+      "code": "UBT619L",
       "type": "Lecture",
       "room": "F208",
       "options": []
@@ -28,153 +28,145 @@
       "day": "Monday",
       "start_time": "11:20",
       "end_time": "12:10",
-      "subject": "UBT514T",
-      "code": "UBT514L",
-      "type": "Lecture",
-      "room": "F208/F307",
-      "options": []
-    },
-    {
-      "day": "Monday",
-      "start_time": "12:10",
-      "end_time": "13:00",
-      "subject": "Bioinformatics",
-      "code": "UBT516L",
+      "subject": "Biosafety, Bioethics & IPR",
+      "code": "UBT614L",
       "type": "Lecture",
       "room": "F208",
       "options": []
     },
     {
       "day": "Monday",
-      "start_time": "15:30",
-      "end_time": "16:20",
-      "subject": "Innovation and Entrepreneurship",
-      "code": "UTA025P",
-      "type": "Practical",
-      "room": "F208",
-      "options": []
-    },
-    {
-      "day": "Monday",
-      "start_time": "16:20",
-      "end_time": "17:10",
-      "subject": "Innovation and Entrepreneurship",
-      "code": "UTA025P",
-      "type": "Practical",
-      "room": "F208",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "08:50",
-      "end_time": "09:40",
-      "subject": "UBT517T",
-      "code": "UBT517L",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "Food Processing / Medical Biotechnology / Protein Engineering",
+      "code": "UBT502L/UBT624L/UBT616L",
       "type": "Lecture",
-      "room": "F208",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "09:40",
-      "end_time": "10:30",
-      "subject": "Bioinformatics",
-      "code": "UBT516L",
-      "type": "Lecture",
-      "room": "F208",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "10:30",
-      "end_time": "11:20",
-      "subject": "Biostatistics",
-      "code": "UBT515L",
-      "type": "Lecture",
-      "room": "F208",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "11:20",
-      "end_time": "12:10",
-      "subject": "Cell and Tissue Engineering",
-      "code": "UBT513L",
-      "type": "Lecture",
-      "room": "F208",
+      "room": "F208/E311/E111",
       "options": [
         {
-          "subject_code": "UBT513L",
-          "subject_name": "Cell and Tissue Engineering",
+          "subject_code": "UBT502L",
+          "subject_name": "Food Processing",
           "type": "Lecture",
           "place": "F208",
+          "teacher": "OVQ"
+        },
+        {
+          "subject_code": "UBT624L",
+          "subject_name": "Medical Biotechnology",
+          "type": "Lecture",
+          "place": "E311",
           "teacher": "PD"
         },
         {
-          "subject_code": "UBT512L",
-          "subject_name": "Structural Biology",
+          "subject_code": "UBT616L",
+          "subject_name": "Protein Engineering",
           "type": "Lecture",
-          "place": "F307",
+          "place": "E111",
           "teacher": "DD"
         }
       ]
     },
     {
-      "day": "Tuesday",
+      "day": "Monday",
       "start_time": "15:30",
       "end_time": "16:20",
-      "subject": "Biostatistics and OMICS Lab",
-      "code": "UBT518P",
+      "subject": "Transducers and Biosensors",
+      "code": "UBT407P",
       "type": "Practical",
-      "room": null,
+      "room": "MOL BIO",
       "options": []
     },
     {
-      "day": "Tuesday",
+      "day": "Monday",
       "start_time": "16:20",
       "end_time": "17:10",
-      "subject": "Biostatistics and OMICS Lab",
-      "code": "UBT518P",
+      "subject": "Transducers and Biosensors",
+      "code": "UBT407P",
       "type": "Practical",
-      "room": null,
+      "room": "MOL BIO",
       "options": []
     },
     {
       "day": "Tuesday",
-      "start_time": "17:10",
-      "end_time": "18:00",
-      "subject": "Biostatistics and OMICS Lab",
-      "code": "UBT518P",
-      "type": "Practical",
-      "room": null,
+      "start_time": "08:50",
+      "end_time": "09:40",
+      "subject": "Medical Biotechnology",
+      "code": "UBT624L",
+      "type": "Lecture",
+      "room": "F208",
       "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "UCT618L",
+      "code": "UCT618L",
+      "type": "Lecture",
+      "room": "F208",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "Pharmaceutical Technology",
+      "code": "UBT619L",
+      "type": "Lecture",
+      "room": "F208",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005L",
+      "type": "Lecture",
+      "room": "F208",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "Food Processing / Protein Engineering",
+      "code": "UBT502L/UBT616L",
+      "type": "Lecture",
+      "room": "F208/E302",
+      "options": [
+        {
+          "subject_code": "UBT502L",
+          "subject_name": "Food Processing",
+          "type": "Lecture",
+          "place": "F208",
+          "teacher": "OVQ"
+        },
+        {
+          "subject_code": "UBT616L",
+          "subject_name": "Protein Engineering",
+          "type": "Lecture",
+          "place": "E302",
+          "teacher": "DD"
+        }
+      ]
     },
     {
       "day": "Wednesday",
       "start_time": "08:50",
       "end_time": "09:40",
-      "subject": "Bioinformatics",
-      "code": "UBT516L",
+      "subject": "Transducers and Biosensors",
+      "code": "UBT407L",
       "type": "Lecture",
       "room": "F208",
       "options": []
     },
     {
       "day": "Wednesday",
-      "start_time": "09:40",
-      "end_time": "10:30",
-      "subject": "UBT517T",
-      "code": "UBT517L",
-      "type": "Lecture",
-      "room": "F208",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "10:30",
-      "end_time": "11:20",
-      "subject": "Bioinformatics",
-      "code": "UBT516L",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "Biosafety, Bioethics & IPR",
+      "code": "UBT614L",
       "type": "Lecture",
       "room": "F208",
       "options": []
@@ -183,116 +175,60 @@
       "day": "Wednesday",
       "start_time": "12:10",
       "end_time": "13:00",
-      "subject": "Introduction To Cyber Security / Campus 2 Corporate / Introductory Course In French / Graph Theory And Applications",
-      "code": "UCS002L/UTD004L/UHU016L/UMA069L",
+      "subject": "Pharmaceutical Technology",
+      "code": "UBT619L",
       "type": "Lecture",
-      "room": "LT101/LT102/B303/F201",
-      "options": [
-        {
-          "subject_code": "UCS002L",
-          "subject_name": "Introduction To Cyber Security",
-          "type": "Lecture",
-          "place": "LT101",
-          "teacher": null
-        },
-        {
-          "subject_code": "UTD004L",
-          "subject_name": "Campus 2 Corporate",
-          "type": "Lecture",
-          "place": "LT102",
-          "teacher": null
-        },
-        {
-          "subject_code": "UHU016L",
-          "subject_name": "Introductory Course In French",
-          "type": "Lecture",
-          "place": "B303",
-          "teacher": null
-        },
-        {
-          "subject_code": "UMA069L",
-          "subject_name": "Graph Theory And Applications",
-          "type": "Lecture",
-          "place": "F201",
-          "teacher": null
-        }
-      ]
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "13:00",
-      "end_time": "13:50",
-      "subject": "Introduction to Corporate Finance",
-      "code": "UHU018L",
-      "type": "Lecture",
-      "room": "LT101",
+      "room": "F208",
       "options": []
-    },
-    {
-      "day": "Thursday",
-      "start_time": "08:00",
-      "end_time": "08:50",
-      "subject": "Introduction To Cyber Security / Campus 2 Corporate / Introductory Course In French / Graph Theory And Applications",
-      "code": "UCS002L/UTD004L/UHU016L/UMA069L",
-      "type": "Lecture",
-      "room": "LT101/LT102/B303/F201",
-      "options": [
-        {
-          "subject_code": "UCS002L",
-          "subject_name": "Introduction To Cyber Security",
-          "type": "Lecture",
-          "place": "LT101",
-          "teacher": null
-        },
-        {
-          "subject_code": "UTD004L",
-          "subject_name": "Campus 2 Corporate",
-          "type": "Lecture",
-          "place": "LT102",
-          "teacher": null
-        },
-        {
-          "subject_code": "UHU016L",
-          "subject_name": "Introductory Course In French",
-          "type": "Lecture",
-          "place": "B303",
-          "teacher": null
-        },
-        {
-          "subject_code": "UMA069L",
-          "subject_name": "Graph Theory And Applications",
-          "type": "Lecture",
-          "place": "F201",
-          "teacher": null
-        }
-      ]
     },
     {
       "day": "Thursday",
       "start_time": "08:50",
       "end_time": "09:40",
-      "subject": "Introduction to Corporate Finance",
-      "code": "UHU018L",
+      "subject": "Food Processing / Medical Biotechnology / Protein Engineering",
+      "code": "UBT502L/UBT624L/UBT616L",
       "type": "Lecture",
-      "room": "LT101",
-      "options": []
+      "room": "F208/E307/E302",
+      "options": [
+        {
+          "subject_code": "UBT502L",
+          "subject_name": "Food Processing",
+          "type": "Lecture",
+          "place": "F208",
+          "teacher": "OVQ"
+        },
+        {
+          "subject_code": "UBT624L",
+          "subject_name": "Medical Biotechnology",
+          "type": "Lecture",
+          "place": "E307",
+          "teacher": "PD"
+        },
+        {
+          "subject_code": "UBT616L",
+          "subject_name": "Protein Engineering",
+          "type": "Lecture",
+          "place": "E302",
+          "teacher": "DD"
+        }
+      ]
     },
     {
       "day": "Thursday",
       "start_time": "09:40",
       "end_time": "10:30",
-      "subject": "Cell and Tissue Engineering",
-      "code": "UBT513L",
+      "subject": "Transducers and Biosensors",
+      "code": "UBT407L",
       "type": "Lecture",
-      "room": "F208/F202",
+      "room": "F208",
       "options": []
     },
     {
       "day": "Thursday",
       "start_time": "10:30",
       "end_time": "11:20",
-      "subject": "AI in Biotechnology",
-      "code": "UBT521L",
+      "subject": "UCT618L",
+      "code": "UCT618L",
       "type": "Lecture",
       "room": "F208",
       "options": []
@@ -301,39 +237,9 @@
       "day": "Thursday",
       "start_time": "11:20",
       "end_time": "12:10",
-      "subject": "Innovation and Entrepreneurship",
-      "code": "UTA025L",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005L",
       "type": "Lecture",
-      "room": "F208",
-      "options": []
-    },
-    {
-      "day": "Thursday",
-      "start_time": "14:40",
-      "end_time": "15:30",
-      "subject": "UBT514T",
-      "code": "UBT514L",
-      "type": "Lecture",
-      "room": "F208",
-      "options": []
-    },
-    {
-      "day": "Thursday",
-      "start_time": "15:30",
-      "end_time": "16:20",
-      "subject": "AI in Biotechnology",
-      "code": "UBT521P",
-      "type": "Practical",
-      "room": "F208",
-      "options": []
-    },
-    {
-      "day": "Thursday",
-      "start_time": "16:20",
-      "end_time": "17:10",
-      "subject": "AI in Biotechnology",
-      "code": "UBT521P",
-      "type": "Practical",
       "room": "F208",
       "options": []
     },
@@ -341,20 +247,80 @@
       "day": "Friday",
       "start_time": "08:50",
       "end_time": "09:40",
-      "subject": "Natural Products",
-      "code": "UBT514T",
-      "type": "Tutorial",
+      "subject": "Transducers and Biosensors",
+      "code": "UBT407L",
+      "type": "Lecture",
       "room": "F208",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "Process Lab",
+      "code": "UBT620P",
+      "type": "Practical",
+      "room": "BIO PROCESS",
       "options": []
     },
     {
       "day": "Friday",
       "start_time": "10:30",
       "end_time": "11:20",
-      "subject": "UBT514T",
-      "code": "UBT514L",
-      "type": "Lecture",
-      "room": "F208/F307",
+      "subject": "Process Lab",
+      "code": "UBT620P",
+      "type": "Practical",
+      "room": "BIO PROCESS",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "Process Lab",
+      "code": "UBT620P",
+      "type": "Practical",
+      "room": "BIO PROCESS",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "Process Lab",
+      "code": "UBT620P",
+      "type": "Practical",
+      "room": "BIO PROCESS",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "13:00",
+      "end_time": "13:50",
+      "subject": "Process Lab",
+      "code": "UBT620P",
+      "type": "Practical",
+      "room": "BIO PROCESS",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005P",
+      "type": "Practical",
+      "room": "E304",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005P",
+      "type": "Practical",
+      "room": "E304",
       "options": []
     }
   ]

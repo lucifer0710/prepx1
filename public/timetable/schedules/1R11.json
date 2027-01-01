@@ -1,225 +1,225 @@
 {
   "batch": "1R11",
   "semester": {
-    "label": "ODD 26-27"
+    "label": "EVEN 26-27"
   },
   "classes": [
     {
       "day": "Monday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "LINEAR ALGEBRA",
+      "code": "UCT201L",
+      "type": "Lecture",
+      "room": "E108",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "OBJECT ORIENTED PROGRAMMING",
+      "code": "UCT303L",
+      "type": "Lecture",
+      "room": "E108",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "UCT205L",
+      "code": "UCT205L",
+      "type": "Lecture",
+      "room": "E108",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "STATISTICAL MODELING",
+      "code": "UCT202L",
+      "type": "Lecture",
+      "room": "E108",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "FUNDAMENTALS OF ECONOMICS",
+      "code": "UHU007L",
+      "type": "Lecture",
+      "room": "E108",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "PRINCIPLES OF ELECTRONICS",
+      "code": "UEC002L",
+      "type": "Lecture",
+      "room": "E108",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "08:50",
+      "end_time": "09:40",
+      "subject": "UCT205L",
+      "code": "UCT205L",
+      "type": "Lecture",
+      "room": "E108",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "LINEAR ALGEBRA",
+      "code": "UCT201L",
+      "type": "Lecture",
+      "room": "E108",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "OBJECT ORIENTED PROGRAMMING",
+      "code": "UCT303L",
+      "type": "Lecture",
+      "room": "E108",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "STATISTICAL MODELING",
+      "code": "UCT202L",
+      "type": "Lecture",
+      "room": "E108",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "PRINCIPLES OF ELECTRONICS",
+      "code": "UEC002P",
+      "type": "Practical",
+      "room": "C212",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "PRINCIPLES OF ELECTRONICS",
+      "code": "UEC002P",
+      "type": "Practical",
+      "room": "C212",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "OBJECT ORIENTED PROGRAMMING",
+      "code": "UCT303P",
+      "type": "Practical",
+      "room": "L011",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "OBJECT ORIENTED PROGRAMMING",
+      "code": "UCT303P",
+      "type": "Practical",
+      "room": "L011",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "08:50",
+      "end_time": "09:40",
+      "subject": "UCT204L",
+      "code": "UCT204L",
+      "type": "Lecture",
+      "room": "E108",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "PRINCIPLES OF ELECTRONICS",
+      "code": "UEC002L",
+      "type": "Lecture",
+      "room": "E108",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "OBJECT ORIENTED PROGRAMMING",
+      "code": "UCT303L",
+      "type": "Lecture",
+      "room": "E108",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "STATISTICAL MODELING",
+      "code": "UCT202P",
+      "type": "Practical",
+      "room": "L011",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "STATISTICAL MODELING",
+      "code": "UCT202P",
+      "type": "Practical",
+      "room": "L011",
+      "options": []
+    },
+    {
+      "day": "Thursday",
       "start_time": "08:00",
       "end_time": "08:50",
-      "subject": "Physics for Computing Science",
-      "code": "UPH014P",
+      "subject": "UCT206P",
+      "code": "UCT206P",
       "type": "Practical",
-      "room": "G325",
+      "room": "L002",
       "options": []
     },
     {
-      "day": "Monday",
+      "day": "Thursday",
       "start_time": "08:50",
       "end_time": "09:40",
-      "subject": "Physics for Computing Science",
-      "code": "UPH014P",
+      "subject": "UCT206P",
+      "code": "UCT206P",
       "type": "Practical",
-      "room": "G325",
-      "options": []
-    },
-    {
-      "day": "Monday",
-      "start_time": "09:40",
-      "end_time": "10:30",
-      "subject": "Discrete Mathematics",
-      "code": "UCT101L",
-      "type": "Lecture",
-      "room": "E108",
-      "options": []
-    },
-    {
-      "day": "Monday",
-      "start_time": "10:30",
-      "end_time": "11:20",
-      "subject": "Fundamentals of Computer Science",
-      "code": "UCT104L",
-      "type": "Lecture",
-      "room": "E108",
-      "options": []
-    },
-    {
-      "day": "Monday",
-      "start_time": "11:20",
-      "end_time": "12:10",
-      "subject": "Physics for Computing Science",
-      "code": "UPH014L",
-      "type": "Lecture",
-      "room": "E108",
-      "options": []
-    },
-    {
-      "day": "Monday",
-      "start_time": "13:50",
-      "end_time": "14:40",
-      "subject": "Business Communication & Value Science-I",
-      "code": "UHU011L",
-      "type": "Lecture",
-      "room": "E108",
-      "options": []
-    },
-    {
-      "day": "Monday",
-      "start_time": "14:40",
-      "end_time": "15:30",
-      "subject": "Principles of Electrical Engineering",
-      "code": "UEE002L",
-      "type": "Lecture",
-      "room": "E108",
-      "options": []
-    },
-    {
-      "day": "Monday",
-      "start_time": "15:30",
-      "end_time": "16:20",
-      "subject": "Fundamentals of Computer Science",
-      "code": "UCT104P",
-      "type": "Practical",
-      "room": "ES-1(L401)",
-      "options": []
-    },
-    {
-      "day": "Monday",
-      "start_time": "16:20",
-      "end_time": "17:10",
-      "subject": "Fundamentals of Computer Science",
-      "code": "UCT104P",
-      "type": "Practical",
-      "room": "ES-1(L401)",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "08:50",
-      "end_time": "09:40",
-      "subject": "Physics for Computing Science",
-      "code": "UPH014L",
-      "type": "Lecture",
-      "room": "E108",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "09:40",
-      "end_time": "10:30",
-      "subject": "Discrete Mathematics",
-      "code": "UCT101L",
-      "type": "Lecture",
-      "room": "E108",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "10:30",
-      "end_time": "11:20",
-      "subject": null,
-      "code": null,
-      "type": "Unknown",
-      "room": "UCT104",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "11:20",
-      "end_time": "12:10",
-      "subject": "Probability & Statistics",
-      "code": "UCT102L",
-      "type": "Lecture",
-      "room": "E108",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "13:50",
-      "end_time": "14:40",
-      "subject": "Business Communication & Value Science-I",
-      "code": "UHU011P",
-      "type": "Practical",
-      "room": "C309",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "14:40",
-      "end_time": "15:30",
-      "subject": "Business Communication & Value Science-I",
-      "code": "UHU011P",
-      "type": "Practical",
-      "room": "C309",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "15:30",
-      "end_time": "16:20",
-      "subject": "Principles of Electrical Engineering",
-      "code": "UEE002P",
-      "type": "Practical",
-      "room": "H221",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "16:20",
-      "end_time": "17:10",
-      "subject": "Principles of Electrical Engineering",
-      "code": "UEE002P",
-      "type": "Practical",
-      "room": "H221",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "08:50",
-      "end_time": "09:40",
-      "subject": "Physics for Computing Science",
-      "code": "UPH014L",
-      "type": "Lecture",
-      "room": "E108",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "09:40",
-      "end_time": "10:30",
-      "subject": "Principles of Electrical Engineering",
-      "code": "UEE002L",
-      "type": "Lecture",
-      "room": "E108",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "10:30",
-      "end_time": "11:20",
-      "subject": "Fundamentals of Computer Science",
-      "code": "UCT104L",
-      "type": "Lecture",
-      "room": "E108",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "12:10",
-      "end_time": "13:00",
-      "subject": "Physics for Computing Science",
-      "code": "UPH014T",
-      "type": "Tutorial",
-      "room": "E306",
+      "room": "L002",
       "options": []
     },
     {
       "day": "Thursday",
       "start_time": "09:40",
       "end_time": "10:30",
-      "subject": "Principles of Electrical Engineering",
-      "code": "UEE002L",
+      "subject": "UEC202L",
+      "code": "UEC202L",
       "type": "Lecture",
       "room": "E108",
       "options": []
@@ -228,38 +228,68 @@
       "day": "Thursday",
       "start_time": "10:30",
       "end_time": "11:20",
-      "subject": "Probability & Statistics",
-      "code": "UCT102L",
+      "subject": "STATISTICAL MODELING",
+      "code": "UCT202L",
       "type": "Lecture",
       "room": "E108",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "FUNDAMENTALS OF ECONOMICS",
+      "code": "UHU007L",
+      "type": "Lecture",
+      "room": "E108",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "UCT206P",
+      "code": "UCT206P",
+      "type": "Practical",
+      "room": "L002",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "UCT206P",
+      "code": "UCT206P",
+      "type": "Practical",
+      "room": "L002",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "LINEAR ALGEBRA",
+      "code": "UCT201T",
+      "type": "Tutorial",
+      "room": "E303",
       "options": []
     },
     {
       "day": "Friday",
       "start_time": "10:30",
       "end_time": "11:20",
-      "subject": "Discrete Mathematics",
-      "code": "UCT101T",
-      "type": "Tutorial",
-      "room": "E306",
-      "options": []
-    },
-    {
-      "day": "Friday",
-      "start_time": "11:20",
-      "end_time": "12:10",
-      "subject": "Probability & Statistics",
-      "code": "UCT102L",
+      "subject": "UCT204L",
+      "code": "UCT204L",
       "type": "Lecture",
       "room": "E108",
       "options": []
     },
     {
       "day": "Friday",
-      "start_time": "12:10",
-      "end_time": "13:00",
-      "subject": "Discrete Mathematics",
-      "code": "UCT101L",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "LINEAR ALGEBRA",
+      "code": "UCT201L",
       "type": "Lecture",
       "room": "E108",
       "options": []

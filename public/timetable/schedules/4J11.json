@@ -1,147 +1,97 @@
 {
   "batch": "4J11",
   "semester": {
-    "label": "ODD 26-27"
+    "label": "EVEN 26-27"
   },
   "classes": [
     {
       "day": "Tuesday",
-      "start_time": "09:40",
-      "end_time": "10:30",
-      "subject": "Advanced Medical Instruments",
-      "code": "UBM603L",
-      "type": "Lecture",
-      "room": "E313",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "10:30",
-      "end_time": "11:20",
-      "subject": "Advanced Medical Instruments",
-      "code": "UBM603L",
-      "type": "Lecture",
-      "room": "E313",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "11:20",
-      "end_time": "12:10",
-      "subject": "Hospital Engineering and Managment",
-      "code": "UBM702L",
-      "type": "Lecture",
-      "room": "E313",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "13:50",
-      "end_time": "14:40",
-      "subject": "Medical Image Processing",
-      "code": "UBM701P",
-      "type": "Practical",
-      "room": "BMC(C323)",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
       "start_time": "14:40",
       "end_time": "15:30",
-      "subject": "Medical Image Processing",
-      "code": "UBM701P",
+      "subject": "BIOMETRICS (basket",
+      "code": "UEI613P",
       "type": "Practical",
-      "room": "BMC(C323)",
+      "room": "H219",
       "options": []
     },
     {
       "day": "Tuesday",
       "start_time": "15:30",
       "end_time": "16:20",
-      "subject": "Medical Image Processing",
-      "code": "UBM701L",
+      "subject": "BIOMETRICS (basket",
+      "code": "UEI613P",
+      "type": "Practical",
+      "room": "H219",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "FUNDAMENTALS OF MICROPROCESSORS AND MICROCONTROLLERS",
+      "code": "UEI610L",
       "type": "Lecture",
-      "room": "E313",
+      "room": "E105",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "FUNDAMENTALS OF MICROPROCESSORS AND MICROCONTROLLERS",
+      "code": "UEI610L",
+      "type": "Lecture",
+      "room": "E105",
       "options": []
     },
     {
       "day": "Thursday",
       "start_time": "10:30",
       "end_time": "11:20",
-      "subject": "ROBOTICS IN HEALTHCARE",
-      "code": "UBM706L",
+      "subject": "BIOMETRICS (basket",
+      "code": "UEI613L",
       "type": "Lecture",
-      "room": "E313",
+      "room": "E105",
       "options": []
     },
     {
       "day": "Thursday",
       "start_time": "11:20",
       "end_time": "12:10",
-      "subject": "Hospital Engineering and Managment",
-      "code": "UBM702L",
+      "subject": "BIOMETRICS (basket",
+      "code": "UEI613L",
       "type": "Lecture",
-      "room": "E313",
-      "options": []
-    },
-    {
-      "day": "Thursday",
-      "start_time": "12:10",
-      "end_time": "13:00",
-      "subject": "Medical Image Processing",
-      "code": "UBM701L",
-      "type": "Lecture",
-      "room": "E313",
-      "options": []
-    },
-    {
-      "day": "Friday",
-      "start_time": "08:50",
-      "end_time": "09:40",
-      "subject": "Advanced Medical Instruments",
-      "code": "UBM603L",
-      "type": "Lecture",
-      "room": "E313",
+      "room": "E105",
       "options": []
     },
     {
       "day": "Friday",
       "start_time": "09:40",
       "end_time": "10:30",
-      "subject": "Medical Image Processing",
-      "code": "UBM701L",
-      "type": "Lecture",
-      "room": "E313",
+      "subject": "FUNDAMENTALS OF MICROPROCESSORS AND MICROCONTROLLERS",
+      "code": "UEI610P",
+      "type": "Practical",
+      "room": "C225",
       "options": []
     },
     {
       "day": "Friday",
       "start_time": "10:30",
       "end_time": "11:20",
-      "subject": "ROBOTICS IN HEALTHCARE",
-      "code": "UBM706L",
+      "subject": "FUNDAMENTALS OF MICROPROCESSORS AND MICROCONTROLLERS",
+      "code": "UEI610P",
+      "type": "Practical",
+      "room": "C225",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "FUNDAMENTALS OF MICROPROCESSORS AND MICROCONTROLLERS",
+      "code": "UEI610L",
       "type": "Lecture",
-      "room": "E313",
-      "options": []
-    },
-    {
-      "day": "Friday",
-      "start_time": "13:50",
-      "end_time": "14:40",
-      "subject": "ROBOTICS IN HEALTHCARE",
-      "code": "UBM706P",
-      "type": "Practical",
-      "room": "ISD(C223)",
-      "options": []
-    },
-    {
-      "day": "Friday",
-      "start_time": "14:40",
-      "end_time": "15:30",
-      "subject": "ROBOTICS IN HEALTHCARE",
-      "code": "UBM706P",
-      "type": "Practical",
-      "room": "ISD(C223)",
+      "room": "E105",
       "options": []
     }
   ]

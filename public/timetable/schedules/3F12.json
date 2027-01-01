@@ -1,35 +1,15 @@
 {
   "batch": "3F12",
   "semester": {
-    "label": "ODD 26-27"
+    "label": "EVEN 26-27"
   },
   "classes": [
     {
       "day": "Monday",
-      "start_time": "09:40",
-      "end_time": "10:30",
-      "subject": "Analog and Digital Communication Systems",
-      "code": "UEC519T",
-      "type": "Tutorial",
-      "room": "F316",
-      "options": []
-    },
-    {
-      "day": "Monday",
-      "start_time": "10:30",
-      "end_time": "11:20",
-      "subject": "Mos Circuit Design",
-      "code": "UEC750T",
-      "type": "Tutorial",
-      "room": "F316",
-      "options": []
-    },
-    {
-      "day": "Monday",
       "start_time": "11:20",
       "end_time": "12:10",
-      "subject": "Mos Circuit Design",
-      "code": "UEC750L",
+      "subject": "Electromagnetic Field Theory and Transmission Line",
+      "code": "UEC307L",
       "type": "Lecture",
       "room": "B309",
       "options": []
@@ -38,8 +18,8 @@
       "day": "Monday",
       "start_time": "12:10",
       "end_time": "13:00",
-      "subject": "Linear Integrated Circuits and Applications",
-      "code": "UEC512L",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005L",
       "type": "Lecture",
       "room": "B309",
       "options": []
@@ -48,65 +28,158 @@
       "day": "Monday",
       "start_time": "13:50",
       "end_time": "14:40",
-      "subject": "Digital Signal Processing",
-      "code": "UEC502L",
-      "type": "Lecture",
-      "room": "B309",
-      "options": []
+      "subject": "Continuous Integration and Continuous Deployment / Data Engineering / Conversational AI: Speech Processing & Synthesis / Edge AI and Robotics: Embedded Vision / ANALOG IC DESIGN / DATABASE MANAGEMENT SYSTEMS",
+      "code": "UCS660P/UCS677P/UCS749P/UCS671P/UEC644P/UNC602P",
+      "type": "Practical",
+      "room": "L107/L201/L429/L410/C221/C328",
+      "options": [
+        {
+          "subject_code": "UCS660P",
+          "subject_name": "Continuous Integration and Continuous Deployment",
+          "type": "Practical",
+          "place": "L107",
+          "teacher": "GS"
+        },
+        {
+          "subject_code": "UCS677P",
+          "subject_name": "Data Engineering",
+          "type": "Practical",
+          "place": "L201",
+          "teacher": "PRM-RA"
+        },
+        {
+          "subject_code": "UCS749P",
+          "subject_name": "Conversational AI: Speech Processing & Synthesis",
+          "type": "Practical",
+          "place": "L429",
+          "teacher": "VBH-RA"
+        },
+        {
+          "subject_code": "UCS671P",
+          "subject_name": "Edge AI and Robotics: Embedded Vision",
+          "type": "Practical",
+          "place": "L410",
+          "teacher": "JHB"
+        },
+        {
+          "subject_code": "UEC644P",
+          "subject_name": "ANALOG IC DESIGN",
+          "type": "Practical",
+          "place": "C221",
+          "teacher": "KSS"
+        },
+        {
+          "subject_code": "UNC602P",
+          "subject_name": "DATABASE MANAGEMENT SYSTEMS",
+          "type": "Practical",
+          "place": "C328",
+          "teacher": "PV"
+        }
+      ]
     },
     {
       "day": "Monday",
       "start_time": "14:40",
       "end_time": "15:30",
-      "subject": "Embedded Systems",
-      "code": "UEC513L",
-      "type": "Lecture",
-      "room": "B309",
-      "options": []
+      "subject": "Continuous Integration and Continuous Deployment / Data Engineering / Conversational AI: Speech Processing & Synthesis / Edge AI and Robotics: Embedded Vision / ANALOG IC DESIGN / DATABASE MANAGEMENT SYSTEMS",
+      "code": "UCS660P/UCS677P/UCS749P/UCS671P/UEC644P/UNC602P",
+      "type": "Practical",
+      "room": "L107/L201/L429/L410/C221/C328",
+      "options": [
+        {
+          "subject_code": "UCS660P",
+          "subject_name": "Continuous Integration and Continuous Deployment",
+          "type": "Practical",
+          "place": "L107",
+          "teacher": "GS"
+        },
+        {
+          "subject_code": "UCS677P",
+          "subject_name": "Data Engineering",
+          "type": "Practical",
+          "place": "L201",
+          "teacher": "PRM-RA"
+        },
+        {
+          "subject_code": "UCS749P",
+          "subject_name": "Conversational AI: Speech Processing & Synthesis",
+          "type": "Practical",
+          "place": "L429",
+          "teacher": "VBH-RA"
+        },
+        {
+          "subject_code": "UCS671P",
+          "subject_name": "Edge AI and Robotics: Embedded Vision",
+          "type": "Practical",
+          "place": "L410",
+          "teacher": "JHB"
+        },
+        {
+          "subject_code": "UEC644P",
+          "subject_name": "ANALOG IC DESIGN",
+          "type": "Practical",
+          "place": "C221",
+          "teacher": "KSS"
+        },
+        {
+          "subject_code": "UNC602P",
+          "subject_name": "DATABASE MANAGEMENT SYSTEMS",
+          "type": "Practical",
+          "place": "C328",
+          "teacher": "PV"
+        }
+      ]
     },
     {
       "day": "Monday",
       "start_time": "15:30",
       "end_time": "16:20",
-      "subject": "Machine Learning",
-      "code": "UEC520P",
+      "subject": "Image Processing & Computer Vision / VLSI TESTING AND VERIFICATION / Build and Release Management / Test Automation / Conversational AI: Natural Language Processing / Edge AI and Robotics: Accelerated Data Science",
+      "code": "UEC754P/UEC638P/UCS659P/UCS662P/UCS664P/UCS547P",
       "type": "Practical",
-      "room": "C333",
+      "room": "C211/C221/L107/L201/LP109/L501",
       "options": [
         {
-          "subject_code": "UEC520P",
-          "subject_name": "Machine Learning",
+          "subject_code": "UEC754P",
+          "subject_name": "Image Processing & Computer Vision",
           "type": "Practical",
-          "place": "C333",
-          "teacher": "SUK"
+          "place": "C211",
+          "teacher": "KBS"
         },
         {
-          "subject_code": "UCS534P",
-          "subject_name": "Computer & Network Security",
+          "subject_code": "UEC638P",
+          "subject_name": "VLSI TESTING AND VERIFICATION",
           "type": "Practical",
           "place": "C221",
-          "teacher": "SSK"
+          "teacher": "HVR"
         },
         {
-          "subject_code": "UCS668P",
-          "subject_name": "Edge AI and Robotics: Data Centre Vision",
+          "subject_code": "UCS659P",
+          "subject_name": "Build and Release Management",
           "type": "Practical",
-          "place": "L408",
-          "teacher": "MAN"
+          "place": "L107",
+          "teacher": "MNK"
         },
         {
-          "subject_code": "UCS550P",
-          "subject_name": "Network Defence",
+          "subject_code": "UCS662P",
+          "subject_name": "Test Automation",
           "type": "Practical",
-          "place": "L004",
-          "teacher": "JHB"
+          "place": "L201",
+          "teacher": "SFL-RA"
         },
         {
-          "subject_code": "UCS539L",
-          "subject_name": "Finance, Accounting and Valuation",
-          "type": "Lecture",
-          "place": "L102",
-          "teacher": "SAL"
+          "subject_code": "UCS664P",
+          "subject_name": "Conversational AI: Natural Language Processing",
+          "type": "Practical",
+          "place": "LP109",
+          "teacher": "JS"
+        },
+        {
+          "subject_code": "UCS547P",
+          "subject_name": "Edge AI and Robotics: Accelerated Data Science",
+          "type": "Practical",
+          "place": "L501",
+          "teacher": "MMK"
         }
       ]
     },
@@ -114,45 +187,52 @@
       "day": "Monday",
       "start_time": "16:20",
       "end_time": "17:10",
-      "subject": "Machine Learning",
-      "code": "UEC520P",
+      "subject": "Image Processing & Computer Vision / VLSI TESTING AND VERIFICATION / Build and Release Management / Test Automation / Conversational AI: Natural Language Processing / Edge AI and Robotics: Accelerated Data Science",
+      "code": "UEC754P/UEC638P/UCS659P/UCS662P/UCS664P/UCS547P",
       "type": "Practical",
-      "room": "C333",
+      "room": "C211/C221/L107/L201/LP109/L501",
       "options": [
         {
-          "subject_code": "UEC520P",
-          "subject_name": "Machine Learning",
+          "subject_code": "UEC754P",
+          "subject_name": "Image Processing & Computer Vision",
           "type": "Practical",
-          "place": "C333",
-          "teacher": "SUK"
+          "place": "C211",
+          "teacher": "KBS"
         },
         {
-          "subject_code": "UCS534P",
-          "subject_name": "Computer & Network Security",
+          "subject_code": "UEC638P",
+          "subject_name": "VLSI TESTING AND VERIFICATION",
           "type": "Practical",
           "place": "C221",
-          "teacher": "SSK"
+          "teacher": "HVR"
         },
         {
-          "subject_code": "UCS668P",
-          "subject_name": "Edge AI and Robotics: Data Centre Vision",
+          "subject_code": "UCS659P",
+          "subject_name": "Build and Release Management",
           "type": "Practical",
-          "place": "L408",
-          "teacher": "MAN"
+          "place": "L107",
+          "teacher": "MNK"
         },
         {
-          "subject_code": "UCS550P",
-          "subject_name": "Network Defence",
+          "subject_code": "UCS662P",
+          "subject_name": "Test Automation",
           "type": "Practical",
-          "place": "L004",
-          "teacher": "JHB"
+          "place": "L201",
+          "teacher": "SFL-RA"
         },
         {
-          "subject_code": "UCS539L",
-          "subject_name": "Finance, Accounting and Valuation",
-          "type": "Lecture",
-          "place": "L102",
-          "teacher": "SAL"
+          "subject_code": "UCS664P",
+          "subject_name": "Conversational AI: Natural Language Processing",
+          "type": "Practical",
+          "place": "LP109",
+          "teacher": "JS"
+        },
+        {
+          "subject_code": "UCS547P",
+          "subject_name": "Edge AI and Robotics: Accelerated Data Science",
+          "type": "Practical",
+          "place": "L501",
+          "teacher": "MMK"
         }
       ]
     },
@@ -160,198 +240,339 @@
       "day": "Monday",
       "start_time": "17:10",
       "end_time": "18:00",
-      "subject": "Finance, Accounting and Valuation",
-      "code": "UCS539P",
+      "subject": "Financial Markets and Portfolio Theory",
+      "code": "UCS675P",
       "type": "Practical",
-      "room": "L002",
+      "room": "PL2 LAB (L008)",
       "options": []
     },
     {
       "day": "Monday",
       "start_time": "18:00",
       "end_time": "18:50",
-      "subject": "Finance, Accounting and Valuation",
-      "code": "UCS539P",
+      "subject": "Financial Markets and Portfolio Theory",
+      "code": "UCS675P",
       "type": "Practical",
-      "room": "L002",
+      "room": "PL2 LAB (L008)",
       "options": []
     },
     {
       "day": "Tuesday",
-      "start_time": "09:40",
-      "end_time": "10:30",
-      "subject": null,
-      "code": null,
-      "type": "Unknown",
-      "room": "B309",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "10:30",
-      "end_time": "11:20",
-      "subject": null,
-      "code": null,
-      "type": "Unknown",
-      "room": "B309",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "11:20",
-      "end_time": "12:10",
-      "subject": "Linear Integrated Circuits and Applications",
-      "code": "UEC512L",
-      "type": "Lecture",
-      "room": "B309",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "12:10",
-      "end_time": "13:00",
-      "subject": "Analog and Digital Communication Systems",
-      "code": "UEC519L",
-      "type": "Lecture",
-      "room": "B309",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "13:50",
-      "end_time": "14:40",
-      "subject": "Innovation and Entrepreneurship",
-      "code": "UTA025L",
-      "type": "Lecture",
-      "room": "B309",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "14:40",
-      "end_time": "15:30",
-      "subject": "Digital Signal Processing",
-      "code": "UEC502L",
-      "type": "Lecture",
-      "room": "B309",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "15:30",
-      "end_time": "16:20",
-      "subject": "Analog and Digital Communication Systems",
-      "code": "UEC519P",
-      "type": "Practical",
-      "room": "B214",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "16:20",
-      "end_time": "17:10",
-      "subject": "Analog and Digital Communication Systems",
-      "code": "UEC519P",
-      "type": "Practical",
-      "room": "B214",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
       "start_time": "08:00",
       "end_time": "08:50",
-      "subject": "Design Using System Verilog",
-      "code": "UEC521P",
-      "type": "Practical",
-      "room": "C221",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005L",
+      "type": "Lecture",
+      "room": "B309",
       "options": []
     },
     {
-      "day": "Wednesday",
+      "day": "Tuesday",
       "start_time": "08:50",
       "end_time": "09:40",
-      "subject": "Design Using System Verilog",
-      "code": "UEC521P",
+      "subject": "Computer Architecture",
+      "code": "UEC610L",
+      "type": "Lecture",
+      "room": "B309",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "Build and Release Management / Financial Markets and Portfolio Theory / Data Engineering / Conversational AI: Natural Language Processing / Edge AI and Robotics: Accelerated Data Science",
+      "code": "UCS659L/UCS675L/UCS677L/UCS664L/UCS547L",
+      "type": "Lecture",
+      "room": "F309/LT102/LT303/LT103/LP109",
+      "options": [
+        {
+          "subject_code": "UCS659L",
+          "subject_name": "Build and Release Management",
+          "type": "Lecture",
+          "place": "F309",
+          "teacher": "MNK"
+        },
+        {
+          "subject_code": "UCS675L",
+          "subject_name": "Financial Markets and Portfolio Theory",
+          "type": "Lecture",
+          "place": "LT102",
+          "teacher": "ROS"
+        },
+        {
+          "subject_code": "UCS677L",
+          "subject_name": "Data Engineering",
+          "type": "Lecture",
+          "place": "LT303",
+          "teacher": "MKB"
+        },
+        {
+          "subject_code": "UCS664L",
+          "subject_name": "Conversational AI: Natural Language Processing",
+          "type": "Lecture",
+          "place": "LT103",
+          "teacher": "JS"
+        },
+        {
+          "subject_code": "UCS547L",
+          "subject_name": "Edge AI and Robotics: Accelerated Data Science",
+          "type": "Lecture",
+          "place": "LP109",
+          "teacher": "MMK"
+        }
+      ]
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "Image Processing & Computer Vision / VLSI TESTING AND VERIFICATION / Build and Release Management / Financial Markets and Portfolio Theory / Data Engineering / Conversational AI: Natural Language Processing / Edge AI and Robotics: Accelerated Data Science",
+      "code": "UEC754L/UEC638L/UCS659L/UCS675L/UCS677L/UCS664L/UCS547L",
+      "type": "Lecture",
+      "room": "B309/F206/F309/LT102/LT303/LT103/LP109",
+      "options": [
+        {
+          "subject_code": "UEC754L",
+          "subject_name": "Image Processing & Computer Vision",
+          "type": "Lecture",
+          "place": "B309",
+          "teacher": "KBS"
+        },
+        {
+          "subject_code": "UEC638L",
+          "subject_name": "VLSI TESTING AND VERIFICATION",
+          "type": "Lecture",
+          "place": "F206",
+          "teacher": "HVR"
+        },
+        {
+          "subject_code": "UCS659L",
+          "subject_name": "Build and Release Management",
+          "type": "Lecture",
+          "place": "F309",
+          "teacher": "MNK"
+        },
+        {
+          "subject_code": "UCS675L",
+          "subject_name": "Financial Markets and Portfolio Theory",
+          "type": "Lecture",
+          "place": "LT102",
+          "teacher": "ROS"
+        },
+        {
+          "subject_code": "UCS677L",
+          "subject_name": "Data Engineering",
+          "type": "Lecture",
+          "place": "LT303",
+          "teacher": "MKB"
+        },
+        {
+          "subject_code": "UCS664L",
+          "subject_name": "Conversational AI: Natural Language Processing",
+          "type": "Lecture",
+          "place": "LT103",
+          "teacher": "JS"
+        },
+        {
+          "subject_code": "UCS547L",
+          "subject_name": "Edge AI and Robotics: Accelerated Data Science",
+          "type": "Lecture",
+          "place": "LP109",
+          "teacher": "MMK"
+        }
+      ]
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "ANALOG IC DESIGN / DATABASE MANAGEMENT SYSTEMS",
+      "code": "UEC644L/UNC602L",
+      "type": "Lecture",
+      "room": "B309/F206",
+      "options": [
+        {
+          "subject_code": "UEC644L",
+          "subject_name": "ANALOG IC DESIGN",
+          "type": "Lecture",
+          "place": "B309",
+          "teacher": "KSS"
+        },
+        {
+          "subject_code": "UNC602L",
+          "subject_name": "DATABASE MANAGEMENT SYSTEMS",
+          "type": "Lecture",
+          "place": "F206",
+          "teacher": "PV"
+        }
+      ]
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "Modern Control Theory",
+      "code": "UEC867L",
+      "type": "Lecture",
+      "room": "B309",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "DATABASE MANAGEMENT SYSTEMS / ANALOG IC DESIGN",
+      "code": "UNC602P/UEC644P",
       "type": "Practical",
-      "room": "C221",
+      "room": "C326/C221",
+      "options": [
+        {
+          "subject_code": "UNC602P",
+          "subject_name": "DATABASE MANAGEMENT SYSTEMS",
+          "type": "Practical",
+          "place": "C326",
+          "teacher": "PPS"
+        },
+        {
+          "subject_code": "UEC644P",
+          "subject_name": "ANALOG IC DESIGN",
+          "type": "Practical",
+          "place": "C221",
+          "teacher": "KSS"
+        }
+      ]
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "DATABASE MANAGEMENT SYSTEMS / ANALOG IC DESIGN",
+      "code": "UNC602P/UEC644P",
+      "type": "Practical",
+      "room": "C326/C221",
+      "options": [
+        {
+          "subject_code": "UNC602P",
+          "subject_name": "DATABASE MANAGEMENT SYSTEMS",
+          "type": "Practical",
+          "place": "C326",
+          "teacher": "PPS"
+        },
+        {
+          "subject_code": "UEC644P",
+          "subject_name": "ANALOG IC DESIGN",
+          "type": "Practical",
+          "place": "C221",
+          "teacher": "KSS"
+        }
+      ]
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "17:10",
+      "end_time": "18:00",
+      "subject": "Derivatives Pricing, Trading and Strategies",
+      "code": "UCS658L",
+      "type": "Lecture",
+      "room": "LT102",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "18:00",
+      "end_time": "18:50",
+      "subject": "Derivatives Pricing, Trading and Strategies",
+      "code": "UCS658L",
+      "type": "Lecture",
+      "room": "LT102",
       "options": []
     },
     {
       "day": "Wednesday",
       "start_time": "09:40",
       "end_time": "10:30",
-      "subject": "Embedded Systems",
-      "code": "UEC513P",
+      "subject": "DATABASE MANAGEMENT SYSTEMS",
+      "code": "UNC602P",
       "type": "Practical",
-      "room": "C202",
+      "room": "C326",
       "options": []
     },
     {
       "day": "Wednesday",
       "start_time": "10:30",
       "end_time": "11:20",
-      "subject": "Embedded Systems",
-      "code": "UEC513P",
+      "subject": "DATABASE MANAGEMENT SYSTEMS",
+      "code": "UNC602P",
       "type": "Practical",
-      "room": "C202",
+      "room": "C326",
       "options": []
     },
     {
       "day": "Wednesday",
       "start_time": "11:20",
       "end_time": "12:10",
-      "subject": "Linear Integrated Circuits and Applications",
-      "code": "UEC512P",
+      "subject": "Image Processing & Computer Vision / VLSI TESTING AND VERIFICATION",
+      "code": "UEC754P/UEC638P",
       "type": "Practical",
-      "room": "C210",
-      "options": []
+      "room": "C211/C221",
+      "options": [
+        {
+          "subject_code": "UEC754P",
+          "subject_name": "Image Processing & Computer Vision",
+          "type": "Practical",
+          "place": "C211",
+          "teacher": "KBS"
+        },
+        {
+          "subject_code": "UEC638P",
+          "subject_name": "VLSI TESTING AND VERIFICATION",
+          "type": "Practical",
+          "place": "C221",
+          "teacher": "HVR"
+        }
+      ]
     },
     {
       "day": "Wednesday",
       "start_time": "12:10",
       "end_time": "13:00",
-      "subject": "Linear Integrated Circuits and Applications",
-      "code": "UEC512P",
+      "subject": "Image Processing & Computer Vision / VLSI TESTING AND VERIFICATION",
+      "code": "UEC754P/UEC638P",
       "type": "Practical",
-      "room": "C210",
-      "options": []
+      "room": "C211/C221",
+      "options": [
+        {
+          "subject_code": "UEC754P",
+          "subject_name": "Image Processing & Computer Vision",
+          "type": "Practical",
+          "place": "C211",
+          "teacher": "KBS"
+        },
+        {
+          "subject_code": "UEC638P",
+          "subject_name": "VLSI TESTING AND VERIFICATION",
+          "type": "Practical",
+          "place": "C221",
+          "teacher": "HVR"
+        }
+      ]
     },
     {
       "day": "Wednesday",
       "start_time": "13:50",
       "end_time": "14:40",
-      "subject": "Digital Signal Processing",
-      "code": "UEC502P",
-      "type": "Practical",
-      "room": "C326",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "14:40",
-      "end_time": "15:30",
-      "subject": "Digital Signal Processing",
-      "code": "UEC502P",
-      "type": "Practical",
-      "room": "C326",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "15:30",
-      "end_time": "16:20",
-      "subject": "Analog and Digital Communication Systems",
-      "code": "UEC519L",
+      "subject": "Computer Architecture",
+      "code": "UEC610L",
       "type": "Lecture",
       "room": "B309",
       "options": []
     },
     {
       "day": "Wednesday",
-      "start_time": "16:20",
-      "end_time": "17:10",
-      "subject": "Mos Circuit Design",
-      "code": "UEC750L",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "IOT BASED SYSTEMS",
+      "code": "UEC640L",
       "type": "Lecture",
       "room": "B309",
       "options": []
@@ -360,144 +581,112 @@
       "day": "Wednesday",
       "start_time": "17:10",
       "end_time": "18:00",
-      "subject": "Finance, Accounting and Valuation",
-      "code": "UCS539L",
-      "type": "Lecture",
-      "room": "LT101/ROS",
+      "subject": "Derivatives Pricing, Trading and Strategies",
+      "code": "UCS658P",
+      "type": "Practical",
+      "room": "PL2 LAB (L008)",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "18:00",
+      "end_time": "18:50",
+      "subject": "Derivatives Pricing, Trading and Strategies",
+      "code": "UCS658P",
+      "type": "Practical",
+      "room": "PL2 LAB (L008)",
       "options": []
     },
     {
       "day": "Thursday",
       "start_time": "08:00",
       "end_time": "08:50",
-      "subject": null,
-      "code": null,
-      "type": "Unknown",
-      "room": "B309",
+      "subject": "DATABASE MANAGEMENT SYSTEMS",
+      "code": "UNC602P",
+      "type": "Practical",
+      "room": "C326",
       "options": []
     },
     {
       "day": "Thursday",
       "start_time": "08:50",
       "end_time": "09:40",
-      "subject": null,
-      "code": null,
-      "type": "Unknown",
-      "room": "B309",
+      "subject": "DATABASE MANAGEMENT SYSTEMS",
+      "code": "UNC602P",
+      "type": "Practical",
+      "room": "C326",
       "options": []
     },
     {
       "day": "Thursday",
       "start_time": "09:40",
       "end_time": "10:30",
-      "subject": "Embedded Systems",
-      "code": "UEC513L",
-      "type": "Lecture",
-      "room": "B309",
+      "subject": "Modern Control Theory",
+      "code": "UEC867T",
+      "type": "Tutorial",
+      "room": "F307",
       "options": []
     },
     {
       "day": "Thursday",
       "start_time": "10:30",
       "end_time": "11:20",
-      "subject": "Digital Signal Processing",
-      "code": "UEC502L",
-      "type": "Lecture",
-      "room": "B309",
+      "subject": "Electromagnetic Field Theory and Transmission Line",
+      "code": "UEC307T",
+      "type": "Tutorial",
+      "room": "F307",
       "options": []
     },
     {
       "day": "Thursday",
       "start_time": "11:20",
       "end_time": "12:10",
-      "subject": "Design Using System Verilog",
-      "code": "UEC521L",
+      "subject": "UEC654L / VLSI TESTING AND VERIFICATION / Continuous Integration and Continuous Deployment / Test Automation / Conversational AI: Speech Processing & Synthesis / Edge AI and Robotics: Embedded Vision",
+      "code": "UEC654L/UEC638L/UCS660L/UCS662L/UCS749L/UCS671L",
       "type": "Lecture",
-      "room": "B305",
+      "room": "B309/F206/F309/LT303/LT103/LP109",
       "options": [
         {
-          "subject_code": "UEC521L",
-          "subject_name": "Design Using System Verilog",
-          "type": "Lecture",
-          "place": "B305",
-          "teacher": "SSK"
-        },
-        {
-          "subject_code": "UEC520L",
-          "subject_name": "Machine Learning",
+          "subject_code": "UEC654L",
+          "subject_name": null,
           "type": "Lecture",
           "place": "B309",
-          "teacher": "SUK"
+          "teacher": "KBS"
         },
         {
-          "subject_code": "UCS531L",
-          "subject_name": "Cloud Computing",
+          "subject_code": "UEC638L",
+          "subject_name": "VLSI TESTING AND VERIFICATION",
           "type": "Lecture",
-          "place": "LT301",
-          "teacher": "SAM"
+          "place": "F206",
+          "teacher": "HVR"
         },
         {
-          "subject_code": "UCS548L",
-          "subject_name": "Foundation of Data Science",
+          "subject_code": "UCS660L",
+          "subject_name": "Continuous Integration and Continuous Deployment",
           "type": "Lecture",
-          "place": "LT401",
-          "teacher": "DET"
-        },
-        {
-          "subject_code": "UCS532L",
-          "subject_name": "Computer Vision",
-          "type": "Lecture",
-          "place": "LP109",
-          "teacher": "ST"
-        },
-        {
-          "subject_code": "UCS534L",
-          "subject_name": "Computer & Network Security",
-          "type": "Lecture",
-          "place": "LP108",
-          "teacher": "MAN"
-        },
-        {
-          "subject_code": "UCS537L",
-          "subject_name": "Source Code Management",
-          "type": "Lecture",
-          "place": "E101",
+          "place": "F309",
           "teacher": "GS"
         },
         {
-          "subject_code": "UCS542L",
-          "subject_name": "UI & UX Specialist",
+          "subject_code": "UCS662L",
+          "subject_name": "Test Automation",
           "type": "Lecture",
-          "place": "LT101",
-          "teacher": "MKB"
+          "place": "LT303",
+          "teacher": "MNK"
         },
         {
-          "subject_code": "UCS551L",
-          "subject_name": "Conversational AI: Accelerated Data Science",
+          "subject_code": "UCS749L",
+          "subject_name": "Conversational AI: Speech Processing & Synthesis",
           "type": "Lecture",
-          "place": "LT101",
-          "teacher": "JS"
+          "place": "LT103",
+          "teacher": "KML"
         },
         {
-          "subject_code": "UCS668L",
-          "subject_name": "Edge AI and Robotics: Data Centre Vision",
+          "subject_code": "UCS671L",
+          "subject_name": "Edge AI and Robotics: Embedded Vision",
           "type": "Lecture",
-          "place": "LT102",
+          "place": "LP109",
           "teacher": "JHB"
-        },
-        {
-          "subject_code": "UCS550L",
-          "subject_name": "Network Defence",
-          "type": "Lecture",
-          "place": "E104",
-          "teacher": "SAL"
-        },
-        {
-          "subject_code": "UMC513L",
-          "subject_name": "Linear Algebra for Artificial Intelligence and Machine Learning",
-          "type": "Lecture",
-          "place": "T106",
-          "teacher": "YK"
         }
       ]
     },
@@ -505,153 +694,111 @@
       "day": "Thursday",
       "start_time": "12:10",
       "end_time": "13:00",
-      "subject": "Design Using System Verilog",
-      "code": "UEC521L",
+      "subject": "UNC644L / DATABASE MANAGEMENT SYSTEMS / Continuous Integration and Continuous Deployment / Test Automation / Conversational AI: Speech Processing & Synthesis / Edge AI and Robotics: Embedded Vision",
+      "code": "UNC644L/UNC602L/UCS660L/UCS662L/UCS749L/UCS671L",
       "type": "Lecture",
-      "room": "B305",
+      "room": "B309/F206/F309/LT303/LT103/LP109",
       "options": [
         {
-          "subject_code": "UEC521L",
-          "subject_name": "Design Using System Verilog",
-          "type": "Lecture",
-          "place": "B305",
-          "teacher": "SSK"
-        },
-        {
-          "subject_code": "UEC520L",
-          "subject_name": "Machine Learning",
+          "subject_code": "UNC644L",
+          "subject_name": null,
           "type": "Lecture",
           "place": "B309",
-          "teacher": "SUK"
+          "teacher": "KSS"
         },
         {
-          "subject_code": "UCS531L",
-          "subject_name": "Cloud Computing",
+          "subject_code": "UNC602L",
+          "subject_name": "DATABASE MANAGEMENT SYSTEMS",
           "type": "Lecture",
-          "place": "LT301",
-          "teacher": "SAM"
+          "place": "F206",
+          "teacher": "PV"
         },
         {
-          "subject_code": "UCS548L",
-          "subject_name": "Foundation of Data Science",
+          "subject_code": "UCS660L",
+          "subject_name": "Continuous Integration and Continuous Deployment",
           "type": "Lecture",
-          "place": "LT401",
-          "teacher": "DET"
-        },
-        {
-          "subject_code": "UCS532L",
-          "subject_name": "Computer Vision",
-          "type": "Lecture",
-          "place": "LP109",
-          "teacher": "ST"
-        },
-        {
-          "subject_code": "UCS534L",
-          "subject_name": "Computer & Network Security",
-          "type": "Lecture",
-          "place": "LP108",
-          "teacher": "MAN"
-        },
-        {
-          "subject_code": "UCS537L",
-          "subject_name": "Source Code Management",
-          "type": "Lecture",
-          "place": "E101",
+          "place": "F309",
           "teacher": "GS"
         },
         {
-          "subject_code": "UCS542L",
-          "subject_name": "UI & UX Specialist",
+          "subject_code": "UCS662L",
+          "subject_name": "Test Automation",
           "type": "Lecture",
-          "place": "LT101",
-          "teacher": "MKB"
+          "place": "LT303",
+          "teacher": "MNK"
         },
         {
-          "subject_code": "UCS551L",
-          "subject_name": "Conversational AI: Accelerated Data Science",
+          "subject_code": "UCS749L",
+          "subject_name": "Conversational AI: Speech Processing & Synthesis",
           "type": "Lecture",
-          "place": "LT101",
-          "teacher": "JS"
+          "place": "LT103",
+          "teacher": "KML"
         },
         {
-          "subject_code": "UCS668L",
-          "subject_name": "Edge AI and Robotics: Data Centre Vision",
+          "subject_code": "UCS671L",
+          "subject_name": "Edge AI and Robotics: Embedded Vision",
           "type": "Lecture",
-          "place": "LT102",
+          "place": "LP109",
           "teacher": "JHB"
-        },
-        {
-          "subject_code": "UCS550L",
-          "subject_name": "Network Defence",
-          "type": "Lecture",
-          "place": "E104",
-          "teacher": "SAL"
-        },
-        {
-          "subject_code": "UMC513L",
-          "subject_name": "Linear Algebra for Artificial Intelligence and Machine Learning",
-          "type": "Lecture",
-          "place": "T106",
-          "teacher": "YK"
         }
       ]
     },
     {
       "day": "Thursday",
-      "start_time": "13:50",
-      "end_time": "14:40",
-      "subject": "Mos Circuit Design",
-      "code": "UEC750L",
-      "type": "Lecture",
-      "room": "B301",
-      "options": []
-    },
-    {
-      "day": "Thursday",
       "start_time": "14:40",
       "end_time": "15:30",
-      "subject": "Linear Integrated Circuits and Applications",
-      "code": "UEC512L",
+      "subject": "Computer Architecture",
+      "code": "UEC610L",
       "type": "Lecture",
-      "room": "B301",
+      "room": "B309",
       "options": []
     },
     {
       "day": "Thursday",
       "start_time": "15:30",
       "end_time": "16:20",
-      "subject": "Mos Circuit Design",
-      "code": "UEC750P",
-      "type": "Practical",
-      "room": "C221",
+      "subject": "IOT BASED SYSTEMS",
+      "code": "UEC640L",
+      "type": "Lecture",
+      "room": "B309",
       "options": []
     },
     {
       "day": "Thursday",
       "start_time": "16:20",
       "end_time": "17:10",
-      "subject": "Mos Circuit Design",
-      "code": "UEC750P",
+      "subject": "Electromagnetic Field Theory and Transmission Line",
+      "code": "UEC307L",
+      "type": "Lecture",
+      "room": "B309",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005P",
       "type": "Practical",
-      "room": "C221",
+      "room": "E313",
       "options": []
     },
     {
       "day": "Friday",
       "start_time": "10:30",
       "end_time": "11:20",
-      "subject": "Digital Signal Processing",
-      "code": "UEC502T",
-      "type": "Tutorial",
-      "room": "F316",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005P",
+      "type": "Practical",
+      "room": "E313",
       "options": []
     },
     {
       "day": "Friday",
       "start_time": "11:20",
       "end_time": "12:10",
-      "subject": "Embedded Systems",
-      "code": "UEC513L",
+      "subject": "Modern Control Theory",
+      "code": "UEC867L",
       "type": "Lecture",
       "room": "B309",
       "options": []
@@ -660,8 +807,8 @@
       "day": "Friday",
       "start_time": "12:10",
       "end_time": "13:00",
-      "subject": "Analog and Digital Communication Systems",
-      "code": "UEC519L",
+      "subject": "Electromagnetic Field Theory and Transmission Line",
+      "code": "UEC307L",
       "type": "Lecture",
       "room": "B309",
       "options": []
@@ -670,71 +817,21 @@
       "day": "Friday",
       "start_time": "13:50",
       "end_time": "14:40",
-      "subject": "Innovation and Entrepreneurship",
-      "code": "UTA025T",
-      "type": "Tutorial",
-      "room": "F310",
+      "subject": "IOT BASED SYSTEMS",
+      "code": "UEC640P",
+      "type": "Practical",
+      "room": "C210",
       "options": []
     },
     {
       "day": "Friday",
       "start_time": "14:40",
       "end_time": "15:30",
-      "subject": "Innovation and Entrepreneurship",
-      "code": "UTA025T",
-      "type": "Tutorial",
-      "room": "F310",
+      "subject": "IOT BASED SYSTEMS",
+      "code": "UEC640P",
+      "type": "Practical",
+      "room": "C210",
       "options": []
-    },
-    {
-      "day": "Friday",
-      "start_time": "15:30",
-      "end_time": "16:20",
-      "subject": "Design Using System Verilog",
-      "code": "UEC521P",
-      "type": "Practical",
-      "room": "C221",
-      "options": [
-        {
-          "subject_code": "UEC521P",
-          "subject_name": "Design Using System Verilog",
-          "type": "Practical",
-          "place": "C221",
-          "teacher": "SSK"
-        },
-        {
-          "subject_code": "UEC520P",
-          "subject_name": "Machine Learning",
-          "type": "Practical",
-          "place": "C333",
-          "teacher": "SUK"
-        }
-      ]
-    },
-    {
-      "day": "Friday",
-      "start_time": "16:20",
-      "end_time": "17:10",
-      "subject": "Design Using System Verilog",
-      "code": "UEC521P",
-      "type": "Practical",
-      "room": "C221",
-      "options": [
-        {
-          "subject_code": "UEC521P",
-          "subject_name": "Design Using System Verilog",
-          "type": "Practical",
-          "place": "C221",
-          "teacher": "SSK"
-        },
-        {
-          "subject_code": "UEC520P",
-          "subject_name": "Machine Learning",
-          "type": "Practical",
-          "place": "C333",
-          "teacher": "SUK"
-        }
-      ]
     }
   ]
 }

@@ -1,75 +1,70 @@
 {
   "batch": "2W11",
   "semester": {
-    "label": "ODD 26-27"
+    "label": "EVEN 26-27"
   },
   "classes": [
     {
       "day": "Monday",
-      "start_time": "08:00",
-      "end_time": "08:50",
-      "subject": "Optimization Methods",
-      "code": "UMA034P",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "ROBOTICS SENSORS AND ACTUATORS",
+      "code": "URA402L",
+      "type": "Lecture",
+      "room": "B302",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "NUMERICAL ANALYSIS",
+      "code": "UMA011P",
       "type": "Practical",
       "room": "PG(G201)",
       "options": []
     },
     {
       "day": "Monday",
-      "start_time": "08:50",
-      "end_time": "09:40",
-      "subject": "Optimization Methods",
-      "code": "UMA034P",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "NUMERICAL ANALYSIS",
+      "code": "UMA011P",
       "type": "Practical",
       "room": "PG(G201)",
       "options": []
     },
     {
       "day": "Monday",
-      "start_time": "09:40",
-      "end_time": "10:30",
-      "subject": null,
-      "code": null,
-      "type": "Unknown",
-      "room": null,
-      "options": []
-    },
-    {
-      "day": "Monday",
-      "start_time": "10:30",
-      "end_time": "11:20",
-      "subject": null,
-      "code": null,
-      "type": "Unknown",
-      "room": null,
-      "options": []
-    },
-    {
-      "day": "Monday",
-      "start_time": "11:20",
-      "end_time": "12:10",
-      "subject": "Python Programming",
-      "code": "URA302P",
-      "type": "Practical",
-      "room": null,
-      "options": []
-    },
-    {
-      "day": "Monday",
-      "start_time": "12:10",
-      "end_time": "13:00",
-      "subject": "Python Programming",
-      "code": "URA302P",
-      "type": "Practical",
-      "room": null,
-      "options": []
-    },
-    {
-      "day": "Monday",
       "start_time": "13:50",
       "end_time": "14:40",
-      "subject": "Optimization Methods",
-      "code": "UMA034L",
+      "subject": "AUTOMOTIVE MECHATRONICS SYSTEMS / ALTERNATIVE FUELS FOR VEHICLE POWERTRAIN",
+      "code": "URA743L/UME625L",
+      "type": "Lecture",
+      "room": "F102/B302",
+      "options": [
+        {
+          "subject_code": "URA743L",
+          "subject_name": "AUTOMOTIVE MECHATRONICS SYSTEMS",
+          "type": "Lecture",
+          "place": "F102",
+          "teacher": "DK"
+        },
+        {
+          "subject_code": "UME625L",
+          "subject_name": "ALTERNATIVE FUELS FOR VEHICLE POWERTRAIN",
+          "type": "Lecture",
+          "place": "B302",
+          "teacher": "ASO"
+        }
+      ]
+    },
+    {
+      "day": "Monday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "Ethics and Risk Mitigation in AI",
+      "code": "UCS421L",
       "type": "Lecture",
       "room": "B302",
       "options": []
@@ -78,290 +73,527 @@
       "day": "Monday",
       "start_time": "15:30",
       "end_time": "16:20",
-      "subject": "Python Programming",
-      "code": "URA302L",
-      "type": "Lecture",
-      "room": "B302",
+      "subject": "ROBOTICS SENSORS AND ACTUATORS",
+      "code": "URA402P",
+      "type": "Practical",
+      "room": "ISD",
       "options": []
     },
     {
       "day": "Monday",
       "start_time": "16:20",
       "end_time": "17:10",
-      "subject": "Object Oriented Programming",
-      "code": "UTA018L",
-      "type": "Lecture",
-      "room": "B302",
+      "subject": "ROBOTICS SENSORS AND ACTUATORS",
+      "code": "URA402P",
+      "type": "Practical",
+      "room": "ISD",
       "options": []
     },
     {
       "day": "Tuesday",
-      "start_time": "13:50",
-      "end_time": "14:40",
-      "subject": null,
-      "code": null,
-      "type": "Unknown",
-      "room": "B302",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "14:40",
-      "end_time": "15:30",
-      "subject": null,
-      "code": null,
-      "type": "Unknown",
-      "room": "PN/RF-1",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "15:30",
-      "end_time": "16:20",
-      "subject": null,
-      "code": null,
-      "type": "Unknown",
-      "room": "PN/RF-1",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "08:50",
-      "end_time": "09:40",
-      "subject": "AI for Engineers",
-      "code": "UCS321L",
-      "type": "Lecture",
-      "room": "B302",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "09:40",
-      "end_time": "10:30",
-      "subject": "Data Structures",
-      "code": "UMT404L",
-      "type": "Lecture",
-      "room": "B302",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "11:20",
-      "end_time": "12:10",
-      "subject": null,
-      "code": null,
-      "type": "Unknown",
-      "room": "B302",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "12:10",
-      "end_time": "13:00",
-      "subject": null,
-      "code": null,
-      "type": "Unknown",
-      "room": "E308",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "13:50",
-      "end_time": "14:40",
-      "subject": null,
-      "code": null,
-      "type": "Unknown",
-      "room": null,
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "14:40",
-      "end_time": "15:30",
-      "subject": null,
-      "code": null,
-      "type": "Unknown",
-      "room": null,
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "16:20",
-      "end_time": "17:10",
-      "subject": null,
-      "code": null,
-      "type": "Unknown",
-      "room": "BEST3.3L",
-      "options": []
-    },
-    {
-      "day": "Thursday",
       "start_time": "08:00",
       "end_time": "08:50",
-      "subject": "Data Structures",
-      "code": "UMT404P",
+      "subject": "UME519P",
+      "code": "UME519P",
       "type": "Practical",
-      "room": "CAD-2",
+      "room": "ROBOTICS(D202)",
       "options": []
     },
     {
-      "day": "Thursday",
+      "day": "Tuesday",
       "start_time": "08:50",
       "end_time": "09:40",
-      "subject": "Data Structures",
-      "code": "UMT404P",
+      "subject": "UME519P",
+      "code": "UME519P",
       "type": "Practical",
-      "room": "CAD-2",
+      "room": "ROBOTICS(D202)",
       "options": []
     },
     {
-      "day": "Thursday",
+      "day": "Tuesday",
       "start_time": "09:40",
       "end_time": "10:30",
-      "subject": null,
-      "code": null,
-      "type": "Unknown",
-      "room": "BEST3.3T",
+      "subject": "SMART MATERIALS FOR ROBOTICS",
+      "code": "URA301L",
+      "type": "Lecture",
+      "room": "B302",
       "options": []
     },
     {
-      "day": "Thursday",
+      "day": "Tuesday",
       "start_time": "10:30",
       "end_time": "11:20",
-      "subject": null,
-      "code": null,
-      "type": "Unknown",
-      "room": "E308",
+      "subject": "NUMERICAL ANALYSIS",
+      "code": "UMA011L",
+      "type": "Lecture",
+      "room": "B302",
       "options": []
     },
     {
-      "day": "Thursday",
+      "day": "Tuesday",
       "start_time": "11:20",
       "end_time": "12:10",
-      "subject": null,
-      "code": null,
-      "type": "Unknown",
-      "room": "E308",
+      "subject": "Ethics and Risk Mitigation in AI",
+      "code": "UCS421L",
+      "type": "Lecture",
+      "room": "B302",
       "options": []
     },
     {
-      "day": "Thursday",
+      "day": "Tuesday",
       "start_time": "12:10",
       "end_time": "13:00",
-      "subject": null,
-      "code": null,
-      "type": "Unknown",
-      "room": "E303",
-      "options": []
-    },
-    {
-      "day": "Thursday",
-      "start_time": "13:50",
-      "end_time": "14:40",
-      "subject": "Optimization Methods",
-      "code": "UMA034L",
+      "subject": "UME519L",
+      "code": "UME519L",
       "type": "Lecture",
       "room": "B302",
       "options": []
     },
     {
-      "day": "Thursday",
-      "start_time": "14:40",
-      "end_time": "15:30",
-      "subject": null,
-      "code": null,
-      "type": "Unknown",
-      "room": "BEST3.3L",
-      "options": []
-    },
-    {
-      "day": "Thursday",
+      "day": "Tuesday",
       "start_time": "15:30",
       "end_time": "16:20",
-      "subject": "AI for Engineers",
-      "code": "UCS321P",
-      "type": "Practical",
-      "room": "B302",
-      "options": []
+      "subject": "INDUSTRIAL SMART SENSORS / ALTERNATIVE FUELS FOR VEHICLE POWERTRAIN / Iot Based Systems / DATA BASE MANAGEMENT SYSTEMS / CONVERSATIONAL AI: ACCELERATED DATA SCIENCE [BASICS]",
+      "code": "URA411L/UME625L/UEI514L/UCS312L/UCS546L",
+      "type": "Lecture",
+      "room": "F103/B302/F107/F108/F109",
+      "options": [
+        {
+          "subject_code": "URA411L",
+          "subject_name": "INDUSTRIAL SMART SENSORS",
+          "type": "Lecture",
+          "place": "F103",
+          "teacher": "PBK"
+        },
+        {
+          "subject_code": "UME625L",
+          "subject_name": "ALTERNATIVE FUELS FOR VEHICLE POWERTRAIN",
+          "type": "Lecture",
+          "place": "B302",
+          "teacher": "ASO"
+        },
+        {
+          "subject_code": "UEI514L",
+          "subject_name": "Iot Based Systems",
+          "type": "Lecture",
+          "place": "F107",
+          "teacher": "SJ"
+        },
+        {
+          "subject_code": "UCS312L",
+          "subject_name": "DATA BASE MANAGEMENT SYSTEMS",
+          "type": "Lecture",
+          "place": "F108",
+          "teacher": "CSED"
+        },
+        {
+          "subject_code": "UCS546L",
+          "subject_name": "CONVERSATIONAL AI: ACCELERATED DATA SCIENCE [BASICS]",
+          "type": "Lecture",
+          "place": "F109",
+          "teacher": "CSED"
+        }
+      ]
     },
     {
-      "day": "Thursday",
+      "day": "Tuesday",
       "start_time": "16:20",
       "end_time": "17:10",
-      "subject": "AI for Engineers",
-      "code": "UCS321P",
-      "type": "Practical",
-      "room": "B302",
-      "options": []
-    },
-    {
-      "day": "Friday",
-      "start_time": "08:50",
-      "end_time": "09:40",
-      "subject": "Python Programming",
-      "code": "URA302L",
+      "subject": "AUTOMOTIVE MECHATRONICS SYSTEMS",
+      "code": "URA743L",
       "type": "Lecture",
-      "room": "B302",
+      "room": "F102",
       "options": []
     },
     {
-      "day": "Friday",
+      "day": "Wednesday",
       "start_time": "09:40",
       "end_time": "10:30",
-      "subject": null,
-      "code": null,
-      "type": "Unknown",
-      "room": "B302",
-      "options": []
-    },
-    {
-      "day": "Friday",
-      "start_time": "10:30",
-      "end_time": "11:20",
-      "subject": "Data Structures",
-      "code": "UMT404L",
+      "subject": "ROBOTICS SENSORS AND ACTUATORS",
+      "code": "URA402L",
       "type": "Lecture",
       "room": "B302",
       "options": []
     },
     {
-      "day": "Friday",
+      "day": "Wednesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "UME519L",
+      "code": "UME519L",
+      "type": "Lecture",
+      "room": "B302",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
       "start_time": "11:20",
       "end_time": "12:10",
-      "subject": null,
-      "code": null,
-      "type": "Unknown",
+      "subject": "DATA SCIENCE",
+      "code": "URA401P",
+      "type": "Practical",
+      "room": "SIMULATION",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "DATA SCIENCE",
+      "code": "URA401P",
+      "type": "Practical",
+      "room": "SIMULATION",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "DATA SCIENCE",
+      "code": "URA401T",
+      "type": "Tutorial",
       "room": "F209",
       "options": []
     },
     {
+      "day": "Wednesday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "UME519T",
+      "code": "UME519T",
+      "type": "Tutorial",
+      "room": "F209",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "DATA BASE MANAGEMENT SYSTEMS / CONVERSATIONAL AI: ACCELERATED DATA SCIENCE [BASICS]",
+      "code": "UCS312P/UCS546P",
+      "type": "Practical",
+      "room": "L207/L011",
+      "options": [
+        {
+          "subject_code": "UCS312P",
+          "subject_name": "DATA BASE MANAGEMENT SYSTEMS",
+          "type": "Practical",
+          "place": "L207",
+          "teacher": "ASM"
+        },
+        {
+          "subject_code": "UCS546P",
+          "subject_name": "CONVERSATIONAL AI: ACCELERATED DATA SCIENCE [BASICS]",
+          "type": "Practical",
+          "place": "L011",
+          "teacher": "NNA"
+        }
+      ]
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "DATA BASE MANAGEMENT SYSTEMS / CONVERSATIONAL AI: ACCELERATED DATA SCIENCE [BASICS]",
+      "code": "UCS312P/UCS546P",
+      "type": "Practical",
+      "room": "L207/L011",
+      "options": [
+        {
+          "subject_code": "UCS312P",
+          "subject_name": "DATA BASE MANAGEMENT SYSTEMS",
+          "type": "Practical",
+          "place": "L207",
+          "teacher": "ASM"
+        },
+        {
+          "subject_code": "UCS546P",
+          "subject_name": "CONVERSATIONAL AI: ACCELERATED DATA SCIENCE [BASICS]",
+          "type": "Practical",
+          "place": "L011",
+          "teacher": "NNA"
+        }
+      ]
+    },
+    {
+      "day": "Thursday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "SMART MATERIALS FOR ROBOTICS",
+      "code": "URA301P",
+      "type": "Practical",
+      "room": "SMA",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "SMART MATERIALS FOR ROBOTICS",
+      "code": "URA301P",
+      "type": "Practical",
+      "room": "SMA",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "NUMERICAL ANALYSIS",
+      "code": "UMA011L",
+      "type": "Lecture",
+      "room": "B302",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "SMART MATERIALS FOR ROBOTICS",
+      "code": "URA301L",
+      "type": "Lecture",
+      "room": "B302",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "AUTOMOTIVE MECHATRONICS SYSTEMS / INDUSTRIAL SMART SENSORS / ALTERNATIVE FUELS FOR VEHICLE POWERTRAIN / Iot Based Systems / DATA BASE MANAGEMENT SYSTEMS / CONVERSATIONAL AI: ACCELERATED DATA SCIENCE [BASICS]",
+      "code": "URA743L/URA411L/UME625L/UEI514L/UCS312L/UCS546L",
+      "type": "Lecture",
+      "room": "F102/F103/B302/F107/F108/F109",
+      "options": [
+        {
+          "subject_code": "URA743L",
+          "subject_name": "AUTOMOTIVE MECHATRONICS SYSTEMS",
+          "type": "Lecture",
+          "place": "F102",
+          "teacher": "DK"
+        },
+        {
+          "subject_code": "URA411L",
+          "subject_name": "INDUSTRIAL SMART SENSORS",
+          "type": "Lecture",
+          "place": "F103",
+          "teacher": "PBK"
+        },
+        {
+          "subject_code": "UME625L",
+          "subject_name": "ALTERNATIVE FUELS FOR VEHICLE POWERTRAIN",
+          "type": "Lecture",
+          "place": "B302",
+          "teacher": "ASO"
+        },
+        {
+          "subject_code": "UEI514L",
+          "subject_name": "Iot Based Systems",
+          "type": "Lecture",
+          "place": "F107",
+          "teacher": "SJ"
+        },
+        {
+          "subject_code": "UCS312L",
+          "subject_name": "DATA BASE MANAGEMENT SYSTEMS",
+          "type": "Lecture",
+          "place": "F108",
+          "teacher": "CSED"
+        },
+        {
+          "subject_code": "UCS546L",
+          "subject_name": "CONVERSATIONAL AI: ACCELERATED DATA SCIENCE [BASICS]",
+          "type": "Lecture",
+          "place": "F109",
+          "teacher": "CSED"
+        }
+      ]
+    },
+    {
+      "day": "Thursday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "DATA SCIENCE",
+      "code": "URA401L",
+      "type": "Lecture",
+      "room": "B302",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "Iot Based Systems / DATA BASE MANAGEMENT SYSTEMS / CONVERSATIONAL AI: ACCELERATED DATA SCIENCE [BASICS] / INDUSTRIAL SMART SENSORS",
+      "code": "UEI514P/UCS312P/UCS546P/URA411P",
+      "type": "Practical",
+      "room": "EIED/L207/L011/IA(H214)",
+      "options": [
+        {
+          "subject_code": "UEI514P",
+          "subject_name": "Iot Based Systems",
+          "type": "Practical",
+          "place": "EIED",
+          "teacher": "EIED"
+        },
+        {
+          "subject_code": "UCS312P",
+          "subject_name": "DATA BASE MANAGEMENT SYSTEMS",
+          "type": "Practical",
+          "place": "L207",
+          "teacher": "ASM"
+        },
+        {
+          "subject_code": "UCS546P",
+          "subject_name": "CONVERSATIONAL AI: ACCELERATED DATA SCIENCE [BASICS]",
+          "type": "Practical",
+          "place": "L011",
+          "teacher": "NNA"
+        },
+        {
+          "subject_code": "URA411P",
+          "subject_name": "INDUSTRIAL SMART SENSORS",
+          "type": "Practical",
+          "place": "IA(H214)",
+          "teacher": "PBK"
+        }
+      ]
+    },
+    {
+      "day": "Thursday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "Iot Based Systems / DATA BASE MANAGEMENT SYSTEMS / CONVERSATIONAL AI: ACCELERATED DATA SCIENCE [BASICS] / INDUSTRIAL SMART SENSORS",
+      "code": "UEI514P/UCS312P/UCS546P/URA411P",
+      "type": "Practical",
+      "room": "EIED/L207/L011/IA(H214)",
+      "options": [
+        {
+          "subject_code": "UEI514P",
+          "subject_name": "Iot Based Systems",
+          "type": "Practical",
+          "place": "EIED",
+          "teacher": "EIED"
+        },
+        {
+          "subject_code": "UCS312P",
+          "subject_name": "DATA BASE MANAGEMENT SYSTEMS",
+          "type": "Practical",
+          "place": "L207",
+          "teacher": "ASM"
+        },
+        {
+          "subject_code": "UCS546P",
+          "subject_name": "CONVERSATIONAL AI: ACCELERATED DATA SCIENCE [BASICS]",
+          "type": "Practical",
+          "place": "L011",
+          "teacher": "NNA"
+        },
+        {
+          "subject_code": "URA411P",
+          "subject_name": "INDUSTRIAL SMART SENSORS",
+          "type": "Practical",
+          "place": "IA(H214)",
+          "teacher": "PBK"
+        }
+      ]
+    },
+    {
+      "day": "Friday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "DATA SCIENCE",
+      "code": "URA401L",
+      "type": "Lecture",
+      "room": "B302",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "ROBOTICS SENSORS AND ACTUATORS",
+      "code": "URA402L",
+      "type": "Lecture",
+      "room": "B302",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "NUMERICAL ANALYSIS",
+      "code": "UMA011L",
+      "type": "Lecture",
+      "room": "B302",
+      "options": []
+    },
+    {
       "day": "Friday",
       "start_time": "12:10",
       "end_time": "13:00",
-      "subject": null,
-      "code": null,
-      "type": "Unknown",
-      "room": "CAD-1 LAB",
+      "subject": "Ethics and Risk Mitigation in AI",
+      "code": "UCS421L",
+      "type": "Lecture",
+      "room": "B302",
       "options": []
     },
     {
       "day": "Friday",
       "start_time": "13:50",
       "end_time": "14:40",
-      "subject": "Optimization Methods",
-      "code": "UMA034L",
-      "type": "Lecture",
-      "room": "B302",
-      "options": []
+      "subject": "Iot Based Systems / INDUSTRIAL SMART SENSORS",
+      "code": "UEI514P/URA411P",
+      "type": "Practical",
+      "room": "C323/IA(H214)",
+      "options": [
+        {
+          "subject_code": "UEI514P",
+          "subject_name": "Iot Based Systems",
+          "type": "Practical",
+          "place": "C323",
+          "teacher": "EIED"
+        },
+        {
+          "subject_code": "URA411P",
+          "subject_name": "INDUSTRIAL SMART SENSORS",
+          "type": "Practical",
+          "place": "IA(H214)",
+          "teacher": "PBK"
+        }
+      ]
     },
     {
       "day": "Friday",
       "start_time": "14:40",
       "end_time": "15:30",
-      "subject": "AI for Engineers",
-      "code": "UCS321L",
+      "subject": "Iot Based Systems / INDUSTRIAL SMART SENSORS",
+      "code": "UEI514P/URA411P",
+      "type": "Practical",
+      "room": "C323/IA(H214)",
+      "options": [
+        {
+          "subject_code": "UEI514P",
+          "subject_name": "Iot Based Systems",
+          "type": "Practical",
+          "place": "C323",
+          "teacher": "EIED"
+        },
+        {
+          "subject_code": "URA411P",
+          "subject_name": "INDUSTRIAL SMART SENSORS",
+          "type": "Practical",
+          "place": "IA(H214)",
+          "teacher": "PBK"
+        }
+      ]
+    },
+    {
+      "day": "Friday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "AUTOMOTIVE MECHATRONICS SYSTEMS",
+      "code": "URA743L",
       "type": "Lecture",
-      "room": "B302",
+      "room": "F102",
       "options": []
     }
   ]

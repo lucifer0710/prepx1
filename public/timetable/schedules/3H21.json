@@ -1,45 +1,15 @@
 {
   "batch": "3H21",
   "semester": {
-    "label": "ODD 26-27"
+    "label": "EVEN 26-27"
   },
   "classes": [
     {
       "day": "Monday",
-      "start_time": "09:40",
-      "end_time": "10:30",
-      "subject": "Applied Thermodynamics",
-      "code": "UME718T",
-      "type": "Tutorial",
-      "room": "F210",
-      "options": []
-    },
-    {
-      "day": "Monday",
-      "start_time": "10:30",
-      "end_time": "11:20",
-      "subject": "Mechanics of Deformable Bodies",
-      "code": "UME404T",
-      "type": "Tutorial",
-      "room": "F210",
-      "options": []
-    },
-    {
-      "day": "Monday",
       "start_time": "11:20",
       "end_time": "12:10",
-      "subject": "Applied Thermodynamics",
-      "code": "UME718L",
-      "type": "Lecture",
-      "room": "F108",
-      "options": []
-    },
-    {
-      "day": "Monday",
-      "start_time": "12:10",
-      "end_time": "13:00",
-      "subject": "Automobile Engineering",
-      "code": "UME511L",
+      "subject": "Machine Design –II",
+      "code": "UME606L",
       "type": "Lecture",
       "room": "F108",
       "options": []
@@ -48,58 +18,68 @@
       "day": "Monday",
       "start_time": "13:50",
       "end_time": "14:40",
-      "subject": "Machine Design-I",
-      "code": "UME408L",
+      "subject": "AUTOMOTIVE MECHATRONICS SYSTEMS / CONVERSATIONAL AI: ACCELERATED DATA SCIENCE [ADVANCED] / INDUSTRIAL ROBOTICS / Robot Dynamics And Control / Mechanics of Composite Materials / Total Quality Management / Solar Energy Engineering",
+      "code": "URA743L/UCS622L/URA621L/UME627L/UME628L/UME630L/UME631L",
       "type": "Lecture",
-      "room": "F102",
-      "options": []
+      "room": "F102/F107/F108/F103/F310/F313/E306",
+      "options": [
+        {
+          "subject_code": "URA743L",
+          "subject_name": "AUTOMOTIVE MECHATRONICS SYSTEMS",
+          "type": "Lecture",
+          "place": "F102",
+          "teacher": "DK"
+        },
+        {
+          "subject_code": "UCS622L",
+          "subject_name": "CONVERSATIONAL AI: ACCELERATED DATA SCIENCE [ADVANCED]",
+          "type": "Lecture",
+          "place": "F107",
+          "teacher": "CSED"
+        },
+        {
+          "subject_code": "URA621L",
+          "subject_name": "INDUSTRIAL ROBOTICS",
+          "type": "Lecture",
+          "place": "F108",
+          "teacher": "JPT"
+        },
+        {
+          "subject_code": "UME627L",
+          "subject_name": "Robot Dynamics And Control",
+          "type": "Lecture",
+          "place": "F103",
+          "teacher": "PBK"
+        },
+        {
+          "subject_code": "UME628L",
+          "subject_name": "Mechanics of Composite Materials",
+          "type": "Lecture",
+          "place": "F310",
+          "teacher": "NG"
+        },
+        {
+          "subject_code": "UME630L",
+          "subject_name": "Total Quality Management",
+          "type": "Lecture",
+          "place": "F313",
+          "teacher": "VKS"
+        },
+        {
+          "subject_code": "UME631L",
+          "subject_name": "Solar Energy Engineering",
+          "type": "Lecture",
+          "place": "E306",
+          "teacher": "MDM"
+        }
+      ]
     },
     {
       "day": "Monday",
       "start_time": "14:40",
       "end_time": "15:30",
-      "subject": "Heat Transfer",
-      "code": "UME720L",
-      "type": "Lecture",
-      "room": "F102",
-      "options": []
-    },
-    {
-      "day": "Monday",
-      "start_time": "15:30",
-      "end_time": "16:20",
-      "subject": "Innovation and Entrepreneurship",
-      "code": "UTA025P",
-      "type": "Practical",
-      "room": "F309",
-      "options": []
-    },
-    {
-      "day": "Monday",
-      "start_time": "16:20",
-      "end_time": "17:10",
-      "subject": "Innovation and Entrepreneurship",
-      "code": "UTA025P",
-      "type": "Practical",
-      "room": "F309",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "09:40",
-      "end_time": "10:30",
-      "subject": "Innovation and Entrepreneurship",
-      "code": "UTA025L",
-      "type": "Lecture",
-      "room": "F108",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "10:30",
-      "end_time": "11:20",
-      "subject": "Engineering Design Project II",
-      "code": "UTA024L",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005L",
       "type": "Lecture",
       "room": "F108",
       "options": []
@@ -108,8 +88,8 @@
       "day": "Tuesday",
       "start_time": "11:20",
       "end_time": "12:10",
-      "subject": "Mechanics of Deformable Bodies",
-      "code": "UME404L",
+      "subject": "Machine Design –II",
+      "code": "UME606L",
       "type": "Lecture",
       "room": "F108",
       "options": []
@@ -118,8 +98,8 @@
       "day": "Tuesday",
       "start_time": "12:10",
       "end_time": "13:00",
-      "subject": "Applied Thermodynamics",
-      "code": "UME718L",
+      "subject": "Dynamics and Vibration",
+      "code": "UME513L",
       "type": "Lecture",
       "room": "F108",
       "options": []
@@ -128,316 +108,387 @@
       "day": "Tuesday",
       "start_time": "13:50",
       "end_time": "14:40",
-      "subject": "Machine Design-I",
-      "code": "UME408T",
-      "type": "Tutorial",
-      "room": "F313",
+      "subject": "Refrigeration and Air Conditioning",
+      "code": "UME719L",
+      "type": "Lecture",
+      "room": "F108",
       "options": []
     },
     {
       "day": "Tuesday",
       "start_time": "14:40",
       "end_time": "15:30",
-      "subject": "Machine Design-I",
-      "code": "UME408T",
-      "type": "Tutorial",
-      "room": "F313",
+      "subject": "Fluid Machines",
+      "code": "UME723L",
+      "type": "Lecture",
+      "room": "F108",
       "options": []
     },
     {
       "day": "Tuesday",
       "start_time": "15:30",
       "end_time": "16:20",
-      "subject": "Engineering Design Project II",
-      "code": "UTA024P",
-      "type": "Practical",
-      "room": "B216/L101",
-      "options": []
+      "subject": "Capstone Project (Starts) / CAPSTONE PROJECT (STARTS)",
+      "code": "UME793L/UMT893L",
+      "type": "Lecture",
+      "room": "F102",
+      "options": [
+        {
+          "subject_code": "UME793L",
+          "subject_name": "Capstone Project (Starts)",
+          "type": "Lecture",
+          "place": "F102",
+          "teacher": "SSM"
+        },
+        {
+          "subject_code": "UMT893L",
+          "subject_name": "CAPSTONE PROJECT (STARTS)",
+          "type": "Lecture",
+          "place": "F102",
+          "teacher": "SSM"
+        }
+      ]
     },
     {
       "day": "Tuesday",
       "start_time": "16:20",
       "end_time": "17:10",
-      "subject": "Engineering Design Project II",
-      "code": "UTA024P",
-      "type": "Practical",
-      "room": "B216/L101",
-      "options": []
+      "subject": "AUTOMOTIVE MECHATRONICS SYSTEMS / CONVERSATIONAL AI: ACCELERATED DATA SCIENCE [ADVANCED] / INDUSTRIAL ROBOTICS / Robot Dynamics And Control / Mechanics of Composite Materials / Total Quality Management / Solar Energy Engineering",
+      "code": "URA743L/UCS622L/URA621L/UME627L/UME628L/UME630L/UME631L",
+      "type": "Lecture",
+      "room": "F102/F107/F108/F103/F301/E303/E306",
+      "options": [
+        {
+          "subject_code": "URA743L",
+          "subject_name": "AUTOMOTIVE MECHATRONICS SYSTEMS",
+          "type": "Lecture",
+          "place": "F102",
+          "teacher": "DK"
+        },
+        {
+          "subject_code": "UCS622L",
+          "subject_name": "CONVERSATIONAL AI: ACCELERATED DATA SCIENCE [ADVANCED]",
+          "type": "Lecture",
+          "place": "F107",
+          "teacher": "CSED"
+        },
+        {
+          "subject_code": "URA621L",
+          "subject_name": "INDUSTRIAL ROBOTICS",
+          "type": "Lecture",
+          "place": "F108",
+          "teacher": "JPT"
+        },
+        {
+          "subject_code": "UME627L",
+          "subject_name": "Robot Dynamics And Control",
+          "type": "Lecture",
+          "place": "F103",
+          "teacher": "PBK"
+        },
+        {
+          "subject_code": "UME628L",
+          "subject_name": "Mechanics of Composite Materials",
+          "type": "Lecture",
+          "place": "F301",
+          "teacher": "NG"
+        },
+        {
+          "subject_code": "UME630L",
+          "subject_name": "Total Quality Management",
+          "type": "Lecture",
+          "place": "E303",
+          "teacher": "VKS"
+        },
+        {
+          "subject_code": "UME631L",
+          "subject_name": "Solar Energy Engineering",
+          "type": "Lecture",
+          "place": "E306",
+          "teacher": "MDM"
+        }
+      ]
     },
     {
       "day": "Wednesday",
       "start_time": "08:00",
       "end_time": "08:50",
-      "subject": "Automobile Engineering",
-      "code": "UME511P",
-      "type": "Practical",
-      "room": "AUTO(W121)",
-      "options": [
-        {
-          "subject_code": "UME511P",
-          "subject_name": "Automobile Engineering",
-          "type": "Practical",
-          "place": "AUTO(W121)",
-          "teacher": "GTS"
-        },
-        {
-          "subject_code": "UME720P",
-          "subject_name": "Heat Transfer",
-          "type": "Practical",
-          "place": "HT(W118A)",
-          "teacher": "SSH"
-        }
-      ]
+      "subject": "Refrigeration and Air Conditioning",
+      "code": "UME719T",
+      "type": "Tutorial",
+      "room": "F308",
+      "options": []
     },
     {
       "day": "Wednesday",
       "start_time": "08:50",
       "end_time": "09:40",
-      "subject": "Automobile Engineering",
-      "code": "UME511P",
-      "type": "Practical",
-      "room": "AUTO(W121)",
-      "options": [
-        {
-          "subject_code": "UME511P",
-          "subject_name": "Automobile Engineering",
-          "type": "Practical",
-          "place": "AUTO(W121)",
-          "teacher": "GTS"
-        },
-        {
-          "subject_code": "UME720P",
-          "subject_name": "Heat Transfer",
-          "type": "Practical",
-          "place": "HT(W118A)",
-          "teacher": "SSH"
-        }
-      ]
+      "subject": "Industrial Engineering",
+      "code": "UME515T",
+      "type": "Tutorial",
+      "room": "F308",
+      "options": []
     },
     {
       "day": "Wednesday",
       "start_time": "09:40",
       "end_time": "10:30",
-      "subject": "Automobile Engineering",
-      "code": "UME511L",
-      "type": "Lecture",
-      "room": "F108",
+      "subject": "Dynamics and Vibration",
+      "code": "UME513P",
+      "type": "Practical",
+      "room": "DOM(H216)",
       "options": []
     },
     {
       "day": "Wednesday",
       "start_time": "10:30",
       "end_time": "11:20",
-      "subject": "Applied Thermodynamics",
-      "code": "UME718L",
-      "type": "Lecture",
-      "room": "F108",
+      "subject": "Dynamics and Vibration",
+      "code": "UME513P",
+      "type": "Practical",
+      "room": "DOM(H216)",
       "options": []
     },
     {
       "day": "Wednesday",
       "start_time": "11:20",
       "end_time": "12:10",
-      "subject": "Mechanics of Deformable Bodies",
-      "code": "UME404L",
-      "type": "Lecture",
-      "room": "F108",
+      "subject": "Machine Design –II",
+      "code": "UME606T",
+      "type": "Tutorial",
+      "room": "F210",
       "options": []
     },
     {
       "day": "Wednesday",
       "start_time": "12:10",
       "end_time": "13:00",
-      "subject": "Introduction To Cyber Security / Campus 2 Corporate / Introductory Course In French / Graph Theory And Applications",
-      "code": "UCS002L/UTD004L/UHU016L/UMA069L",
-      "type": "Lecture",
-      "room": "LT101/LT102/B303/F201",
-      "options": [
-        {
-          "subject_code": "UCS002L",
-          "subject_name": "Introduction To Cyber Security",
-          "type": "Lecture",
-          "place": "LT101",
-          "teacher": null
-        },
-        {
-          "subject_code": "UTD004L",
-          "subject_name": "Campus 2 Corporate",
-          "type": "Lecture",
-          "place": "LT102",
-          "teacher": null
-        },
-        {
-          "subject_code": "UHU016L",
-          "subject_name": "Introductory Course In French",
-          "type": "Lecture",
-          "place": "B303",
-          "teacher": null
-        },
-        {
-          "subject_code": "UMA069L",
-          "subject_name": "Graph Theory And Applications",
-          "type": "Lecture",
-          "place": "F201",
-          "teacher": null
-        }
-      ]
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "13:00",
-      "end_time": "13:50",
-      "subject": "Introduction to Corporate Finance",
-      "code": "UHU018L",
-      "type": "Lecture",
-      "room": "LT101",
+      "subject": "Machine Design –II",
+      "code": "UME606T",
+      "type": "Tutorial",
+      "room": "F210",
       "options": []
     },
     {
       "day": "Wednesday",
       "start_time": "13:50",
       "end_time": "14:40",
-      "subject": "Applied Thermodynamics",
-      "code": "UME718P",
-      "type": "Practical",
-      "room": "ICE(H106)",
+      "subject": "Industrial Engineering",
+      "code": "UME515L",
+      "type": "Lecture",
+      "room": "F108",
       "options": []
     },
     {
       "day": "Wednesday",
       "start_time": "14:40",
       "end_time": "15:30",
-      "subject": "Applied Thermodynamics",
-      "code": "UME718P",
-      "type": "Practical",
-      "room": "ICE(H106)",
+      "subject": "Fluid Machines",
+      "code": "UME723L",
+      "type": "Lecture",
+      "room": "F108",
       "options": []
     },
     {
-      "day": "Thursday",
-      "start_time": "08:00",
-      "end_time": "08:50",
-      "subject": "Introduction To Cyber Security / Campus 2 Corporate / Introductory Course In French / Graph Theory And Applications",
-      "code": "UCS002L/UTD004L/UHU016L/UMA069L",
-      "type": "Lecture",
-      "room": "LT101/LT102/B303/F201",
+      "day": "Wednesday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "CONVERSATIONAL AI: ACCELERATED DATA SCIENCE [ADVANCED] / INDUSTRIAL ROBOTICS / Mechanics of Composite Materials",
+      "code": "UCS622P/URA621P/UME628T",
+      "type": "Practical",
+      "room": "L313/ROBOTICS(B202)/E314",
       "options": [
         {
-          "subject_code": "UCS002L",
-          "subject_name": "Introduction To Cyber Security",
-          "type": "Lecture",
-          "place": "LT101",
-          "teacher": null
+          "subject_code": "UCS622P",
+          "subject_name": "CONVERSATIONAL AI: ACCELERATED DATA SCIENCE [ADVANCED]",
+          "type": "Practical",
+          "place": "L313",
+          "teacher": "NIS"
         },
         {
-          "subject_code": "UTD004L",
-          "subject_name": "Campus 2 Corporate",
-          "type": "Lecture",
-          "place": "LT102",
-          "teacher": null
+          "subject_code": "URA621P",
+          "subject_name": "INDUSTRIAL ROBOTICS",
+          "type": "Practical",
+          "place": "ROBOTICS(B202)",
+          "teacher": "JPT"
         },
         {
-          "subject_code": "UHU016L",
-          "subject_name": "Introductory Course In French",
-          "type": "Lecture",
-          "place": "B303",
-          "teacher": null
-        },
-        {
-          "subject_code": "UMA069L",
-          "subject_name": "Graph Theory And Applications",
-          "type": "Lecture",
-          "place": "F201",
-          "teacher": null
+          "subject_code": "UME628T",
+          "subject_name": "Mechanics of Composite Materials",
+          "type": "Tutorial",
+          "place": "E314",
+          "teacher": "NG"
         }
       ]
     },
     {
-      "day": "Thursday",
-      "start_time": "08:50",
-      "end_time": "09:40",
-      "subject": "Introduction to Corporate Finance",
-      "code": "UHU018L",
-      "type": "Lecture",
-      "room": "LT101",
-      "options": []
+      "day": "Wednesday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "CONVERSATIONAL AI: ACCELERATED DATA SCIENCE [ADVANCED] / INDUSTRIAL ROBOTICS / Mechanics of Composite Materials",
+      "code": "UCS622P/URA621P/UME628T",
+      "type": "Practical",
+      "room": "L313/ROBOTICS(B202)/E314",
+      "options": [
+        {
+          "subject_code": "UCS622P",
+          "subject_name": "CONVERSATIONAL AI: ACCELERATED DATA SCIENCE [ADVANCED]",
+          "type": "Practical",
+          "place": "L313",
+          "teacher": "NIS"
+        },
+        {
+          "subject_code": "URA621P",
+          "subject_name": "INDUSTRIAL ROBOTICS",
+          "type": "Practical",
+          "place": "ROBOTICS(B202)",
+          "teacher": "JPT"
+        },
+        {
+          "subject_code": "UME628T",
+          "subject_name": "Mechanics of Composite Materials",
+          "type": "Tutorial",
+          "place": "E314",
+          "teacher": "NG"
+        }
+      ]
     },
     {
       "day": "Thursday",
       "start_time": "09:40",
       "end_time": "10:30",
-      "subject": "UME633L",
-      "code": "UME633L",
-      "type": "Lecture",
-      "room": "F108",
-      "options": []
+      "subject": "Fluid Machines / Refrigeration and Air Conditioning",
+      "code": "UME723P/UME719P",
+      "type": "Practical",
+      "room": "FM(W124)/RAC(W119)",
+      "options": [
+        {
+          "subject_code": "UME723P",
+          "subject_name": "Fluid Machines",
+          "type": "Practical",
+          "place": "FM(W124)",
+          "teacher": "AM"
+        },
+        {
+          "subject_code": "UME719P",
+          "subject_name": "Refrigeration and Air Conditioning",
+          "type": "Practical",
+          "place": "RAC(W119)",
+          "teacher": "RKS"
+        }
+      ]
     },
     {
       "day": "Thursday",
       "start_time": "10:30",
       "end_time": "11:20",
-      "subject": "Automobile Engineering",
-      "code": "UME511L",
-      "type": "Lecture",
-      "room": "F108",
-      "options": []
+      "subject": "Fluid Machines / Refrigeration and Air Conditioning",
+      "code": "UME723P/UME719P",
+      "type": "Practical",
+      "room": "FM(W124)/RAC(W119)",
+      "options": [
+        {
+          "subject_code": "UME723P",
+          "subject_name": "Fluid Machines",
+          "type": "Practical",
+          "place": "FM(W124)",
+          "teacher": "AM"
+        },
+        {
+          "subject_code": "UME719P",
+          "subject_name": "Refrigeration and Air Conditioning",
+          "type": "Practical",
+          "place": "RAC(W119)",
+          "teacher": "RKS"
+        }
+      ]
     },
     {
       "day": "Thursday",
       "start_time": "11:20",
       "end_time": "12:10",
-      "subject": "Heat Transfer",
-      "code": "UME720L",
+      "subject": "Dynamics and Vibration",
+      "code": "UME513L",
       "type": "Lecture",
-      "room": "F108",
+      "room": "F207",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "Machine Design –II",
+      "code": "UME606L",
+      "type": "Lecture",
+      "room": "F207",
       "options": []
     },
     {
       "day": "Thursday",
       "start_time": "13:50",
       "end_time": "14:40",
-      "subject": "Mechanics of Deformable Bodies",
-      "code": "UME404L",
-      "type": "Lecture",
-      "room": "F108",
-      "options": []
-    },
-    {
-      "day": "Thursday",
-      "start_time": "14:40",
-      "end_time": "15:30",
-      "subject": "Machine Design-I",
-      "code": "UME408L",
-      "type": "Lecture",
-      "room": "F108",
-      "options": []
-    },
-    {
-      "day": "Friday",
-      "start_time": "08:00",
-      "end_time": "08:50",
-      "subject": "Heat Transfer",
-      "code": "UME720T",
-      "type": "Tutorial",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005P",
+      "type": "Practical",
       "room": "F313",
       "options": []
     },
     {
+      "day": "Thursday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005P",
+      "type": "Practical",
+      "room": "F313",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "Capstone Project",
+      "code": "",
+      "type": "Practical",
+      "room": "",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "Capstone Project",
+      "code": "",
+      "type": "Practical",
+      "room": "",
+      "options": []
+    },
+    {
       "day": "Friday",
-      "start_time": "08:50",
-      "end_time": "09:40",
-      "subject": "Heat Transfer",
-      "code": "UME720L",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "Refrigeration and Air Conditioning",
+      "code": "UME719L",
       "type": "Lecture",
-      "room": "F108",
+      "room": "F207",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "Fluid Machines",
+      "code": "UME723L",
+      "type": "Lecture",
+      "room": "F207",
       "options": []
     },
     {
       "day": "Friday",
       "start_time": "11:20",
       "end_time": "12:10",
-      "subject": "UME633L",
-      "code": "UME633L",
+      "subject": "Industrial Engineering",
+      "code": "UME515L",
       "type": "Lecture",
       "room": "F108",
       "options": []
@@ -446,8 +497,8 @@
       "day": "Friday",
       "start_time": "12:10",
       "end_time": "13:00",
-      "subject": "Machine Design-I",
-      "code": "UME408L",
+      "subject": "Dynamics and Vibration",
+      "code": "UME513L",
       "type": "Lecture",
       "room": "F108",
       "options": []
@@ -456,20 +507,76 @@
       "day": "Friday",
       "start_time": "13:50",
       "end_time": "14:40",
-      "subject": "UME633P",
-      "code": "UME633P",
-      "type": "Practical",
-      "room": "F108",
+      "subject": "Dynamics and Vibration",
+      "code": "UME513T",
+      "type": "Tutorial",
+      "room": "F310",
       "options": []
     },
     {
       "day": "Friday",
       "start_time": "14:40",
       "end_time": "15:30",
-      "subject": "UME633P",
-      "code": "UME633P",
-      "type": "Practical",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005L",
+      "type": "Lecture",
       "room": "F108",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "AUTOMOTIVE MECHATRONICS SYSTEMS / Robot Dynamics And Control / Mechanics of Composite Materials / Total Quality Management / Solar Energy Engineering",
+      "code": "URA743L/UME627L/UME628L/UME630L/UME631L",
+      "type": "Lecture",
+      "room": "F102/F103/F310/F313/F305",
+      "options": [
+        {
+          "subject_code": "URA743L",
+          "subject_name": "AUTOMOTIVE MECHATRONICS SYSTEMS",
+          "type": "Lecture",
+          "place": "F102",
+          "teacher": "DK"
+        },
+        {
+          "subject_code": "UME627L",
+          "subject_name": "Robot Dynamics And Control",
+          "type": "Lecture",
+          "place": "F103",
+          "teacher": "PBK"
+        },
+        {
+          "subject_code": "UME628L",
+          "subject_name": "Mechanics of Composite Materials",
+          "type": "Lecture",
+          "place": "F310",
+          "teacher": "NG"
+        },
+        {
+          "subject_code": "UME630L",
+          "subject_name": "Total Quality Management",
+          "type": "Lecture",
+          "place": "F313",
+          "teacher": "VKS"
+        },
+        {
+          "subject_code": "UME631L",
+          "subject_name": "Solar Energy Engineering",
+          "type": "Lecture",
+          "place": "F305",
+          "teacher": "MDM"
+        }
+      ]
+    },
+    {
+      "day": "Friday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "Refrigeration and Air Conditioning",
+      "code": "UME719T",
+      "type": "Tutorial",
+      "room": "F310",
       "options": []
     }
   ]

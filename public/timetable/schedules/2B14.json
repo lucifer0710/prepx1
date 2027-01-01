@@ -1,0 +1,408 @@
+{
+  "batch": "2B14",
+  "semester": {
+    "label": "EVEN 26-27"
+  },
+  "classes": [
+    {
+      "day": "Monday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "Engineering Materials",
+      "code": "UES012L",
+      "type": "Lecture",
+      "room": "F104",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "SURVEYING",
+      "code": "UCE405L",
+      "type": "Lecture",
+      "room": "F104",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "DESIGN OF CONCRETE STRUCTURES / UCC405L",
+      "code": "UCE406L/UCC405L",
+      "type": "Lecture",
+      "room": "F104",
+      "options": [
+        {
+          "subject_code": "UCE406L",
+          "subject_name": "DESIGN OF CONCRETE STRUCTURES",
+          "type": "Lecture",
+          "place": "F104",
+          "teacher": "ABD"
+        },
+        {
+          "subject_code": "UCC405L",
+          "subject_name": null,
+          "type": "Lecture",
+          "place": "F104",
+          "teacher": "ABD"
+        }
+      ]
+    },
+    {
+      "day": "Monday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "NUMERICAL AND STATISTICAL COMPUTATIONS",
+      "code": "UMA012L",
+      "type": "Lecture",
+      "room": "F104",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "08:50",
+      "end_time": "09:40",
+      "subject": "Engineering Materials",
+      "code": "UES012L",
+      "type": "Lecture",
+      "room": "F104",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "STRUCTURAL ANALYSIS / STRUCTRUAL ANALYSIS",
+      "code": "UCE303L/UCC401L",
+      "type": "Lecture",
+      "room": "F104",
+      "options": [
+        {
+          "subject_code": "UCE303L",
+          "subject_name": "STRUCTURAL ANALYSIS",
+          "type": "Lecture",
+          "place": "F104",
+          "teacher": "TRN"
+        },
+        {
+          "subject_code": "UCC401L",
+          "subject_name": "STRUCTRUAL ANALYSIS",
+          "type": "Lecture",
+          "place": "F104",
+          "teacher": "TRN"
+        }
+      ]
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "Ethics and Risk Mitigation in AI",
+      "code": "UCS421L",
+      "type": "Lecture",
+      "room": "F104",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "STRUCTURAL ANALYSIS",
+      "code": "UCE303P",
+      "type": "Practical",
+      "room": "STR MECH",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "STRUCTURAL ANALYSIS",
+      "code": "UCE303P",
+      "type": "Practical",
+      "room": "STR MECH",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "SURVEYING",
+      "code": "UCE405P",
+      "type": "Practical",
+      "room": "SURVEY(CD120)",
+      "options": []
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "SURVEYING",
+      "code": "UCE405P",
+      "type": "Practical",
+      "room": "SURVEY(CD120)",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "Engineering Materials",
+      "code": "UES012T",
+      "type": "Tutorial",
+      "room": "F308",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "DESIGN OF CONCRETE STRUCTURES / UCC405L",
+      "code": "UCE406L/UCC405L",
+      "type": "Lecture",
+      "room": "F104",
+      "options": [
+        {
+          "subject_code": "UCE406L",
+          "subject_name": "DESIGN OF CONCRETE STRUCTURES",
+          "type": "Lecture",
+          "place": "F104",
+          "teacher": "ABD"
+        },
+        {
+          "subject_code": "UCC405L",
+          "subject_name": null,
+          "type": "Lecture",
+          "place": "F104",
+          "teacher": "ABD"
+        }
+      ]
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "NUMERICAL AND STATISTICAL COMPUTATIONS",
+      "code": "UMA012L",
+      "type": "Lecture",
+      "room": "F104",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "Ethics and Risk Mitigation in AI",
+      "code": "UCS421L",
+      "type": "Lecture",
+      "room": "F104",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "Engineering Materials",
+      "code": "UES012P",
+      "type": "Practical",
+      "room": "G321",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "Engineering Materials",
+      "code": "UES012P",
+      "type": "Practical",
+      "room": "G321",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "NUMERICAL AND STATISTICAL COMPUTATIONS",
+      "code": "UMA012P",
+      "type": "Practical",
+      "room": "NA1(G203)",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "NUMERICAL AND STATISTICAL COMPUTATIONS",
+      "code": "UMA012P",
+      "type": "Practical",
+      "room": "NA1(G203)",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "08:50",
+      "end_time": "09:40",
+      "subject": "Engineering Materials",
+      "code": "UES012L",
+      "type": "Lecture",
+      "room": "F104",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "SURVEYING",
+      "code": "UCE405L",
+      "type": "Lecture",
+      "room": "F104",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "STRUCTURAL ANALYSIS / STRUCTRUAL ANALYSIS",
+      "code": "UCE303L/UCC401L",
+      "type": "Lecture",
+      "room": "F104",
+      "options": [
+        {
+          "subject_code": "UCE303L",
+          "subject_name": "STRUCTURAL ANALYSIS",
+          "type": "Lecture",
+          "place": "F104",
+          "teacher": "TRN"
+        },
+        {
+          "subject_code": "UCC401L",
+          "subject_name": "STRUCTRUAL ANALYSIS",
+          "type": "Lecture",
+          "place": "F104",
+          "teacher": "TRN"
+        }
+      ]
+    },
+    {
+      "day": "Thursday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "NUMERICAL AND STATISTICAL COMPUTATIONS",
+      "code": "UMA012L",
+      "type": "Lecture",
+      "room": "F104",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "STRUCTURAL ANALYSIS",
+      "code": "UCE303T",
+      "type": "Tutorial",
+      "room": "F104",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "DESIGN OF CONCRETE STRUCTURES",
+      "code": "UCE406P",
+      "type": "Practical",
+      "room": "STR",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "DESIGN OF CONCRETE STRUCTURES",
+      "code": "UCE406P",
+      "type": "Practical",
+      "room": "STR",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "08:50",
+      "end_time": "09:40",
+      "subject": "DESIGN OF CONCRETE STRUCTURES",
+      "code": "UCE406T",
+      "type": "Tutorial",
+      "room": "F104",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "Ethics and Risk Mitigation in AI",
+      "code": "UCS421L",
+      "type": "Lecture",
+      "room": "F104",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "DESIGN OF CONCRETE STRUCTURES / UCC405L",
+      "code": "UCE406L/UCC405L",
+      "type": "Lecture",
+      "room": "F104",
+      "options": [
+        {
+          "subject_code": "UCE406L",
+          "subject_name": "DESIGN OF CONCRETE STRUCTURES",
+          "type": "Lecture",
+          "place": "F104",
+          "teacher": "ABD"
+        },
+        {
+          "subject_code": "UCC405L",
+          "subject_name": null,
+          "type": "Lecture",
+          "place": "F104",
+          "teacher": "ABD"
+        }
+      ]
+    },
+    {
+      "day": "Friday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "STRUCTURAL ANALYSIS / STRUCTRUAL ANALYSIS",
+      "code": "UCE303L/UCC401L",
+      "type": "Lecture",
+      "room": "F104",
+      "options": [
+        {
+          "subject_code": "UCE303L",
+          "subject_name": "STRUCTURAL ANALYSIS",
+          "type": "Lecture",
+          "place": "F104",
+          "teacher": "TRN"
+        },
+        {
+          "subject_code": "UCC401L",
+          "subject_name": "STRUCTRUAL ANALYSIS",
+          "type": "Lecture",
+          "place": "F104",
+          "teacher": "TRN"
+        }
+      ]
+    },
+    {
+      "day": "Friday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "SURVEYING",
+      "code": "UCE405L",
+      "type": "Lecture",
+      "room": "F104",
+      "options": []
+    }
+  ]
+}

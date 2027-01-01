@@ -1,733 +1,98 @@
 {
   "batch": "4H11",
   "semester": {
-    "label": "ODD 26-27"
+    "label": "EVEN 26-27"
   },
   "classes": [
     {
       "day": "Monday",
-      "start_time": "08:00",
-      "end_time": "08:50",
-      "subject": "ARTIFICIAL INTELLIGENCE IN PRODUCTION",
-      "code": "URA731P",
-      "type": "Practical",
-      "room": "B302",
-      "options": []
-    },
-    {
-      "day": "Monday",
-      "start_time": "08:50",
-      "end_time": "09:40",
-      "subject": "ARTIFICIAL INTELLIGENCE IN PRODUCTION",
-      "code": "URA731P",
-      "type": "Practical",
-      "room": "B302",
-      "options": []
-    },
-    {
-      "day": "Monday",
       "start_time": "09:40",
       "end_time": "10:30",
-      "subject": "ELECTRIC AND HYBRID VEHICLES",
-      "code": "URA753L",
-      "type": "Lecture",
-      "room": "F207",
+      "subject": "UME809P",
+      "code": "UME809P",
+      "type": "Practical",
+      "room": "MT (H104)",
       "options": []
     },
     {
       "day": "Monday",
       "start_time": "10:30",
       "end_time": "11:20",
-      "subject": "Welding For Industry & Engineers",
-      "code": "UME742L",
-      "type": "Lecture",
-      "room": "F206",
-      "options": [
-        {
-          "subject_code": "UME742L",
-          "subject_name": "Welding For Industry & Engineers",
-          "type": "Lecture",
-          "place": "F206",
-          "teacher": "RTK"
-        },
-        {
-          "subject_code": "UME741L",
-          "subject_name": "Metal Forming",
-          "type": "Lecture",
-          "place": "F207",
-          "teacher": "VG"
-        },
-        {
-          "subject_code": "UME744L",
-          "subject_name": "Hydrogen Fuel Cell Technology",
-          "type": "Lecture",
-          "place": "F109",
-          "teacher": "ASO"
-        }
-      ]
+      "subject": "UME809P",
+      "code": "UME809P",
+      "type": "Practical",
+      "room": "MT (H104)",
+      "options": []
     },
     {
-      "day": "Monday",
-      "start_time": "11:20",
-      "end_time": "12:10",
-      "subject": "Edge AI and Robotics: Reinforcement Learning & Conversational AI",
-      "code": "UCS760L",
-      "type": "Lecture",
-      "room": "F206",
-      "options": [
-        {
-          "subject_code": "UCS760L",
-          "subject_name": "Edge AI and Robotics: Reinforcement Learning & Conversational AI",
-          "type": "Lecture",
-          "place": "F206",
-          "teacher": "CSED"
-        },
-        {
-          "subject_code": "URA751L",
-          "subject_name": "CYBER PHYSICAL SYSTEM",
-          "type": "Lecture",
-          "place": "F207",
-          "teacher": "NF"
-        },
-        {
-          "subject_code": "UME751L",
-          "subject_name": "LEAN MANUFACTURING",
-          "type": "Lecture",
-          "place": "F312",
-          "teacher": "AMG"
-        }
-      ]
-    },
-    {
-      "day": "Monday",
+      "day": "Tuesday",
       "start_time": "12:10",
       "end_time": "13:00",
-      "subject": "Edge AI and Robotics: Reinforcement Learning & Conversational AI",
-      "code": "UCS760L",
+      "subject": "UME834L",
+      "code": "UME834L",
       "type": "Lecture",
-      "room": "F206",
-      "options": [
-        {
-          "subject_code": "UCS760L",
-          "subject_name": "Edge AI and Robotics: Reinforcement Learning & Conversational AI",
-          "type": "Lecture",
-          "place": "F206",
-          "teacher": "CSED"
-        },
-        {
-          "subject_code": "URA751L",
-          "subject_name": "CYBER PHYSICAL SYSTEM",
-          "type": "Lecture",
-          "place": "F207",
-          "teacher": "NF"
-        },
-        {
-          "subject_code": "UME751L",
-          "subject_name": "LEAN MANUFACTURING",
-          "type": "Lecture",
-          "place": "F312",
-          "teacher": "AMG"
-        },
-        {
-          "subject_code": "UME754L",
-          "subject_name": "Machining Science",
-          "type": "Lecture",
-          "place": "F102",
-          "teacher": "VKS"
-        },
-        {
-          "subject_code": "UME743L",
-          "subject_name": "Computational Fluid Dynamics",
-          "type": "Lecture",
-          "place": "F107",
-          "teacher": "RJS"
-        }
-      ]
+      "room": "F107",
+      "options": []
     },
     {
-      "day": "Monday",
+      "day": "Wednesday",
       "start_time": "13:50",
       "end_time": "14:40",
-      "subject": "NOISE, VIBRATION AND HARSHNESS",
-      "code": "UME752L",
-      "type": "Lecture",
-      "room": "F206",
-      "options": [
-        {
-          "subject_code": "UME752L",
-          "subject_name": "NOISE, VIBRATION AND HARSHNESS",
-          "type": "Lecture",
-          "place": "F206",
-          "teacher": "APH"
-        },
-        {
-          "subject_code": "URA413L",
-          "subject_name": "FINITE ELEMENT METHODS",
-          "type": "Lecture",
-          "place": "F207",
-          "teacher": "DKJ"
-        },
-        {
-          "subject_code": "URA741L",
-          "subject_name": "INDUSTRY",
-          "type": "Lecture",
-          "place": "F110",
-          "teacher": "PKW"
-        }
-      ]
-    },
-    {
-      "day": "Monday",
-      "start_time": "14:40",
-      "end_time": "15:30",
-      "subject": "ARTIFICIAL INTELLIGENCE IN PRODUCTION",
-      "code": "URA731L",
-      "type": "Lecture",
-      "room": "B303",
-      "options": []
-    },
-    {
-      "day": "Monday",
-      "start_time": "15:30",
-      "end_time": "16:20",
-      "subject": null,
-      "code": null,
-      "type": "Unknown",
-      "room": null,
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "09:40",
-      "end_time": "10:30",
-      "subject": "NOISE, VIBRATION AND HARSHNESS",
-      "code": "UME752L",
-      "type": "Lecture",
-      "room": "F206",
-      "options": [
-        {
-          "subject_code": "UME752L",
-          "subject_name": "NOISE, VIBRATION AND HARSHNESS",
-          "type": "Lecture",
-          "place": "F206",
-          "teacher": "APH"
-        },
-        {
-          "subject_code": "URA413L",
-          "subject_name": "FINITE ELEMENT METHODS",
-          "type": "Lecture",
-          "place": "F207",
-          "teacher": "DKJ"
-        }
-      ]
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "10:30",
-      "end_time": "11:20",
-      "subject": "ELECTRIC AND HYBRID VEHICLES",
-      "code": "URA753L",
-      "type": "Lecture",
-      "room": "F207",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "11:20",
-      "end_time": "12:10",
-      "subject": "Computer Aided Manufacturing",
-      "code": "UME730L",
-      "type": "Lecture",
-      "room": "F206/F207",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "12:10",
-      "end_time": "13:00",
-      "subject": "Computer Aided Manufacturing",
-      "code": "UME730L",
-      "type": "Lecture",
-      "room": "F206/F207",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "13:50",
-      "end_time": "14:40",
-      "subject": "Edge AI and Robotics: Reinforcement Learning & Conversational AI",
-      "code": "UCS760P",
-      "type": "Practical",
-      "room": "IA(H214)",
-      "options": [
-        {
-          "subject_code": "UCS760P",
-          "subject_name": "Edge AI and Robotics: Reinforcement Learning & Conversational AI",
-          "type": "Practical",
-          "place": "IA(H214)",
-          "teacher": "CSED"
-        },
-        {
-          "subject_code": "URA751P",
-          "subject_name": "CYBER PHYSICAL SYSTEM",
-          "type": "Practical",
-          "place": "MT(H104)",
-          "teacher": "MET"
-        },
-        {
-          "subject_code": "UME751P",
-          "subject_name": "LEAN MANUFACTURING",
-          "type": "Practical",
-          "place": "CAM(H107)",
-          "teacher": "CSED"
-        },
-        {
-          "subject_code": "UME754P",
-          "subject_name": "Machining Science",
-          "type": "Practical",
-          "place": null,
-          "teacher": "NF"
-        },
-        {
-          "subject_code": "UME743P",
-          "subject_name": "Computational Fluid Dynamics",
-          "type": "Practical",
-          "place": null,
-          "teacher": "AMG"
-        }
-      ]
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "14:40",
-      "end_time": "15:30",
-      "subject": "Edge AI and Robotics: Reinforcement Learning & Conversational AI",
-      "code": "UCS760P",
-      "type": "Practical",
-      "room": "IA(H214)",
-      "options": [
-        {
-          "subject_code": "UCS760P",
-          "subject_name": "Edge AI and Robotics: Reinforcement Learning & Conversational AI",
-          "type": "Practical",
-          "place": "IA(H214)",
-          "teacher": "CSED"
-        },
-        {
-          "subject_code": "URA751P",
-          "subject_name": "CYBER PHYSICAL SYSTEM",
-          "type": "Practical",
-          "place": "MT(H104)",
-          "teacher": "MET"
-        },
-        {
-          "subject_code": "UME751P",
-          "subject_name": "LEAN MANUFACTURING",
-          "type": "Practical",
-          "place": "CAM(H107)",
-          "teacher": "CSED"
-        },
-        {
-          "subject_code": "UME754P",
-          "subject_name": "Machining Science",
-          "type": "Practical",
-          "place": null,
-          "teacher": "NF"
-        },
-        {
-          "subject_code": "UME743P",
-          "subject_name": "Computational Fluid Dynamics",
-          "type": "Practical",
-          "place": null,
-          "teacher": "AMG"
-        }
-      ]
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "15:30",
-      "end_time": "16:20",
-      "subject": "Computer Aided Manufacturing",
-      "code": "UME730P",
-      "type": "Practical",
-      "room": "CAM(H107)",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "16:20",
-      "end_time": "17:10",
-      "subject": "Computer Aided Manufacturing",
-      "code": "UME730P",
-      "type": "Practical",
-      "room": "CAM(H107)",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "08:00",
-      "end_time": "08:50",
-      "subject": "Edge AI and Robotics: Data Centre Vision",
-      "code": "UCS668P",
-      "type": "Practical",
-      "room": null,
-      "options": [
-        {
-          "subject_code": "UCS668P",
-          "subject_name": "Edge AI and Robotics: Data Centre Vision",
-          "type": "Practical",
-          "place": null,
-          "teacher": "CSED"
-        },
-        {
-          "subject_code": "UME743P",
-          "subject_name": "Computational Fluid Dynamics",
-          "type": "Practical",
-          "place": null,
-          "teacher": "CSED"
-        }
-      ]
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "08:50",
-      "end_time": "09:40",
-      "subject": "Edge AI and Robotics: Data Centre Vision",
-      "code": "UCS668P",
-      "type": "Practical",
-      "room": null,
-      "options": [
-        {
-          "subject_code": "UCS668P",
-          "subject_name": "Edge AI and Robotics: Data Centre Vision",
-          "type": "Practical",
-          "place": null,
-          "teacher": "CSED"
-        },
-        {
-          "subject_code": "UME743P",
-          "subject_name": "Computational Fluid Dynamics",
-          "type": "Practical",
-          "place": null,
-          "teacher": "CSED"
-        }
-      ]
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "11:20",
-      "end_time": "12:10",
-      "subject": "Machining Science",
-      "code": "UME754L",
-      "type": "Lecture",
-      "room": "F206",
-      "options": [
-        {
-          "subject_code": "UME754L",
-          "subject_name": "Machining Science",
-          "type": "Lecture",
-          "place": "F206",
-          "teacher": "VKS"
-        },
-        {
-          "subject_code": "UME743L",
-          "subject_name": "Computational Fluid Dynamics",
-          "type": "Lecture",
-          "place": "F207",
-          "teacher": "RJS"
-        }
-      ]
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "12:10",
-      "end_time": "13:00",
-      "subject": "Metal Forming",
-      "code": "UME741L",
+      "subject": "UME809L",
+      "code": "UME809L",
       "type": "Lecture",
       "room": "F109",
-      "options": [
-        {
-          "subject_code": "UME741L",
-          "subject_name": "Metal Forming",
-          "type": "Lecture",
-          "place": "F109",
-          "teacher": "VG"
-        },
-        {
-          "subject_code": "UME744L",
-          "subject_name": "Hydrogen Fuel Cell Technology",
-          "type": "Lecture",
-          "place": "F110",
-          "teacher": "ASO"
-        }
-      ]
-    },
-    {
-      "day": "Thursday",
-      "start_time": "08:00",
-      "end_time": "08:50",
-      "subject": "INDUSTRY",
-      "code": "URA741P",
-      "type": "Practical",
-      "room": null,
       "options": []
     },
     {
-      "day": "Thursday",
-      "start_time": "08:50",
-      "end_time": "09:40",
-      "subject": "INDUSTRY",
-      "code": "URA741P",
-      "type": "Practical",
-      "room": null,
-      "options": []
-    },
-    {
-      "day": "Thursday",
-      "start_time": "11:20",
-      "end_time": "12:10",
-      "subject": "Edge AI and Robotics: Data Centre Vision",
-      "code": "UCS668L",
-      "type": "Lecture",
-      "room": null,
-      "options": []
-    },
-    {
-      "day": "Thursday",
-      "start_time": "12:10",
-      "end_time": "13:00",
-      "subject": "Edge AI and Robotics: Data Centre Vision",
-      "code": "UCS668L",
-      "type": "Lecture",
-      "room": "B303",
-      "options": [
-        {
-          "subject_code": "UCS668L",
-          "subject_name": "Edge AI and Robotics: Data Centre Vision",
-          "type": "Lecture",
-          "place": "B303",
-          "teacher": "CSED"
-        },
-        {
-          "subject_code": "URA731L",
-          "subject_name": "ARTIFICIAL INTELLIGENCE IN PRODUCTION",
-          "type": "Lecture",
-          "place": "F109",
-          "teacher": "CSED"
-        },
-        {
-          "subject_code": "UME742L",
-          "subject_name": "Welding For Industry & Engineers",
-          "type": "Lecture",
-          "place": "F110",
-          "teacher": "DMG"
-        },
-        {
-          "subject_code": "UME741L",
-          "subject_name": "Metal Forming",
-          "type": "Lecture",
-          "place": "F11",
-          "teacher": "RTK"
-        },
-        {
-          "subject_code": "UME744L",
-          "subject_name": "Hydrogen Fuel Cell Technology",
-          "type": "Lecture",
-          "place": null,
-          "teacher": "VG"
-        }
-      ]
-    },
-    {
-      "day": "Thursday",
-      "start_time": "13:50",
-      "end_time": "14:40",
-      "subject": "Edge AI and Robotics: Reinforcement Learning & Conversational AI",
-      "code": "UCS760P",
-      "type": "Practical",
-      "room": "IA(214)",
-      "options": [
-        {
-          "subject_code": "UCS760P",
-          "subject_name": "Edge AI and Robotics: Reinforcement Learning & Conversational AI",
-          "type": "Practical",
-          "place": "IA(214)",
-          "teacher": "CSED"
-        },
-        {
-          "subject_code": "URA751P",
-          "subject_name": "CYBER PHYSICAL SYSTEM",
-          "type": "Practical",
-          "place": "MT(H104)",
-          "teacher": "CSED"
-        },
-        {
-          "subject_code": "UME754P",
-          "subject_name": "Machining Science",
-          "type": "Practical",
-          "place": "CAM(H107)",
-          "teacher": "NF"
-        },
-        {
-          "subject_code": "UME743P",
-          "subject_name": "Computational Fluid Dynamics",
-          "type": "Practical",
-          "place": null,
-          "teacher": "VKS"
-        }
-      ]
-    },
-    {
-      "day": "Thursday",
+      "day": "Wednesday",
       "start_time": "14:40",
       "end_time": "15:30",
-      "subject": "Edge AI and Robotics: Reinforcement Learning & Conversational AI",
-      "code": "UCS760P",
-      "type": "Practical",
-      "room": "IA(214)",
-      "options": [
-        {
-          "subject_code": "UCS760P",
-          "subject_name": "Edge AI and Robotics: Reinforcement Learning & Conversational AI",
-          "type": "Practical",
-          "place": "IA(214)",
-          "teacher": "CSED"
-        },
-        {
-          "subject_code": "URA751P",
-          "subject_name": "CYBER PHYSICAL SYSTEM",
-          "type": "Practical",
-          "place": "MT(H104)",
-          "teacher": "CSED"
-        },
-        {
-          "subject_code": "UME754P",
-          "subject_name": "Machining Science",
-          "type": "Practical",
-          "place": "CAM(H107)",
-          "teacher": "NF"
-        },
-        {
-          "subject_code": "UME743P",
-          "subject_name": "Computational Fluid Dynamics",
-          "type": "Practical",
-          "place": null,
-          "teacher": "VKS"
-        }
-      ]
-    },
-    {
-      "day": "Friday",
-      "start_time": "08:00",
-      "end_time": "08:50",
-      "subject": "Edge AI and Robotics: Embedded Vision",
-      "code": "UCS671P",
-      "type": "Practical",
-      "room": "NS2(L103)",
+      "subject": "UME809T",
+      "code": "UME809T",
+      "type": "Tutorial",
+      "room": "F109",
       "options": []
     },
     {
-      "day": "Friday",
-      "start_time": "08:50",
-      "end_time": "09:40",
-      "subject": "Edge AI and Robotics: Embedded Vision",
-      "code": "UCS671P",
-      "type": "Practical",
-      "room": "NS2(L103)",
+      "day": "Wednesday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "UME834L",
+      "code": "UME834L",
+      "type": "Lecture",
+      "room": "F109",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "UME834T",
+      "code": "UME834T",
+      "type": "Tutorial",
+      "room": "F109",
       "options": []
     },
     {
       "day": "Friday",
       "start_time": "11:20",
       "end_time": "12:10",
-      "subject": "ELECTRIC AND HYBRID VEHICLES",
-      "code": "URA753L",
+      "subject": "UME809L",
+      "code": "UME809L",
       "type": "Lecture",
-      "room": "F206",
+      "room": "F109",
       "options": []
     },
     {
       "day": "Friday",
       "start_time": "12:10",
       "end_time": "13:00",
-      "subject": "NOISE, VIBRATION AND HARSHNESS",
-      "code": "UME752L",
+      "subject": "UME834L",
+      "code": "UME834L",
       "type": "Lecture",
-      "room": "F206",
-      "options": [
-        {
-          "subject_code": "UME752L",
-          "subject_name": "NOISE, VIBRATION AND HARSHNESS",
-          "type": "Lecture",
-          "place": "F206",
-          "teacher": "APH"
-        },
-        {
-          "subject_code": "URA413L",
-          "subject_name": "FINITE ELEMENT METHODS",
-          "type": "Lecture",
-          "place": "F207",
-          "teacher": "DKJ"
-        },
-        {
-          "subject_code": "URA741L",
-          "subject_name": "INDUSTRY",
-          "type": "Lecture",
-          "place": "F110",
-          "teacher": "PKW"
-        }
-      ]
-    },
-    {
-      "day": "Friday",
-      "start_time": "15:30",
-      "end_time": "16:20",
-      "subject": "Edge AI and Robotics: Data Centre Vision",
-      "code": "UCS668P",
-      "type": "Practical",
-      "room": "CAM(H107)",
-      "options": [
-        {
-          "subject_code": "UCS668P",
-          "subject_name": "Edge AI and Robotics: Data Centre Vision",
-          "type": "Practical",
-          "place": "CAM(H107)",
-          "teacher": "CSDE"
-        },
-        {
-          "subject_code": "UME730P",
-          "subject_name": "Computer Aided Manufacturing",
-          "type": "Practical",
-          "place": null,
-          "teacher": "CSED"
-        }
-      ]
-    },
-    {
-      "day": "Friday",
-      "start_time": "16:20",
-      "end_time": "17:10",
-      "subject": "Edge AI and Robotics: Data Centre Vision",
-      "code": "UCS668P",
-      "type": "Practical",
-      "room": "CAM(H107)",
-      "options": [
-        {
-          "subject_code": "UCS668P",
-          "subject_name": "Edge AI and Robotics: Data Centre Vision",
-          "type": "Practical",
-          "place": "CAM(H107)",
-          "teacher": "CSDE"
-        },
-        {
-          "subject_code": "UME730P",
-          "subject_name": "Computer Aided Manufacturing",
-          "type": "Practical",
-          "place": null,
-          "teacher": "CSED"
-        }
-      ]
+      "room": "F109",
+      "options": []
     }
   ]
 }

@@ -1,375 +1,450 @@
 {
   "batch": "3W14",
   "semester": {
-    "label": "ODD 26-27"
+    "label": "EVEN 26-27"
   },
   "classes": [
     {
       "day": "Monday",
+      "start_time": "08:00",
+      "end_time": "08:50",
+      "subject": "ROBOTIC-SYSTEMS SIMULATION",
+      "code": "URA601P",
+      "type": "Practical",
+      "room": "CAM(H107)",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "08:50",
+      "end_time": "09:40",
+      "subject": "ROBOTIC-SYSTEMS SIMULATION",
+      "code": "URA601P",
+      "type": "Practical",
+      "room": "CAM(H107)",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "AUTOMATIC CONTROL SYSTEMS",
+      "code": "UMT503L",
+      "type": "Lecture",
+      "room": "SNK",
+      "options": []
+    },
+    {
+      "day": "Monday",
       "start_time": "10:30",
       "end_time": "11:20",
-      "subject": "Robot Dynamics and Control",
-      "code": "UME725L",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005L",
       "type": "Lecture",
-      "room": "F108",
+      "room": "SPT",
       "options": []
     },
     {
       "day": "Monday",
       "start_time": "11:20",
       "end_time": "12:10",
-      "subject": "Machine Learning",
-      "code": "UML501L",
-      "type": "Lecture",
-      "room": "F107",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005P",
+      "type": "Practical",
+      "room": "F308",
+      "options": []
+    },
+    {
+      "day": "Monday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005P",
+      "type": "Practical",
+      "room": "F308",
       "options": []
     },
     {
       "day": "Monday",
       "start_time": "13:50",
       "end_time": "14:40",
-      "subject": "Industrial Automation",
-      "code": "UMT802L",
+      "subject": "AUTOMOTIVE MECHATRONICS SYSTEMS / CONVERSATIONAL AI: ACCELERATED DATA SCIENCE [ADVANCED] / INDUSTRIAL ROBOTICS / IOT ENABLED AUTOMATION AND MACHINE LEARNING",
+      "code": "URA743L/UCS622L/URA621L/URA624L",
       "type": "Lecture",
-      "room": "F107",
-      "options": []
+      "room": "DK/CSED/JPT/DND",
+      "options": [
+        {
+          "subject_code": "URA743L",
+          "subject_name": "AUTOMOTIVE MECHATRONICS SYSTEMS",
+          "type": "Lecture",
+          "place": "DK",
+          "teacher": null
+        },
+        {
+          "subject_code": "UCS622L",
+          "subject_name": "CONVERSATIONAL AI: ACCELERATED DATA SCIENCE [ADVANCED]",
+          "type": "Lecture",
+          "place": "CSED",
+          "teacher": null
+        },
+        {
+          "subject_code": "URA621L",
+          "subject_name": "INDUSTRIAL ROBOTICS",
+          "type": "Lecture",
+          "place": "JPT",
+          "teacher": null
+        },
+        {
+          "subject_code": "URA624L",
+          "subject_name": "IOT ENABLED AUTOMATION AND MACHINE LEARNING",
+          "type": "Lecture",
+          "place": "DND",
+          "teacher": null
+        }
+      ]
     },
     {
       "day": "Monday",
       "start_time": "14:40",
       "end_time": "15:30",
-      "subject": "URA521L",
-      "code": "URA521L",
+      "subject": "Computer Vision",
+      "code": "UCS532L",
       "type": "Lecture",
-      "room": "F107",
+      "room": "ABK",
       "options": []
     },
     {
-      "day": "Tuesday",
-      "start_time": "09:40",
-      "end_time": "10:30",
-      "subject": "Industrial Automation",
-      "code": "UMT802P",
-      "type": "Practical",
-      "room": "IA(H214)",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "10:30",
-      "end_time": "11:20",
-      "subject": "Industrial Automation",
-      "code": "UMT802P",
-      "type": "Practical",
-      "room": "IA(H214)",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "11:20",
-      "end_time": "12:10",
-      "subject": "Stress Analysis and Mechanical Design",
-      "code": "UMT403L",
-      "type": "Lecture",
-      "room": "F107",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "12:10",
-      "end_time": "13:00",
-      "subject": "Industrial Automation",
-      "code": "UMT802L",
-      "type": "Lecture",
-      "room": "F107",
-      "options": []
-    },
-    {
-      "day": "Tuesday",
-      "start_time": "14:40",
-      "end_time": "15:30",
-      "subject": "Robot Dynamics and Control",
-      "code": "UME725L",
-      "type": "Lecture",
-      "room": "F107",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "08:00",
-      "end_time": "08:50",
-      "subject": "URA521L",
-      "code": "URA521L",
-      "type": "Lecture",
-      "room": "F108",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "08:50",
-      "end_time": "09:40",
-      "subject": "UME501L",
-      "code": "UME501L",
-      "type": "Lecture",
-      "room": "F108",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "09:40",
-      "end_time": "10:30",
-      "subject": "Machine Learning",
-      "code": "UML501P",
-      "type": "Practical",
-      "room": "CAM(H107)",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "10:30",
-      "end_time": "11:20",
-      "subject": "Machine Learning",
-      "code": "UML501P",
-      "type": "Practical",
-      "room": "CAM(H107)",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "11:20",
-      "end_time": "12:10",
-      "subject": "Stress Analysis and Mechanical Design",
-      "code": "UMT403T",
-      "type": "Tutorial",
-      "room": "F309",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "12:10",
-      "end_time": "13:00",
-      "subject": "Introduction To Cyber Security / Campus 2 Corporate / Introductory Course In French / Graph Theory And Applications",
-      "code": "UCS002L/UTD004L/UHU016L/UMA069L",
-      "type": "Lecture",
-      "room": "LT101/LT102/B303/F201",
-      "options": [
-        {
-          "subject_code": "UCS002L",
-          "subject_name": "Introduction To Cyber Security",
-          "type": "Lecture",
-          "place": "LT101",
-          "teacher": null
-        },
-        {
-          "subject_code": "UTD004L",
-          "subject_name": "Campus 2 Corporate",
-          "type": "Lecture",
-          "place": "LT102",
-          "teacher": null
-        },
-        {
-          "subject_code": "UHU016L",
-          "subject_name": "Introductory Course In French",
-          "type": "Lecture",
-          "place": "B303",
-          "teacher": null
-        },
-        {
-          "subject_code": "UMA069L",
-          "subject_name": "Graph Theory And Applications",
-          "type": "Lecture",
-          "place": "F201",
-          "teacher": null
-        }
-      ]
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "13:00",
-      "end_time": "13:50",
-      "subject": "Introduction to Corporate Finance",
-      "code": "UHU018L",
-      "type": "Lecture",
-      "room": "LT101",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
-      "start_time": "14:40",
-      "end_time": "15:30",
-      "subject": "Industrial Automation",
-      "code": "UMT802L",
-      "type": "Lecture",
-      "room": "F108",
-      "options": []
-    },
-    {
-      "day": "Wednesday",
+      "day": "Monday",
       "start_time": "15:30",
       "end_time": "16:20",
-      "subject": "URA521P",
-      "code": "URA521P",
+      "subject": "Capstone Project",
+      "code": "",
       "type": "Practical",
-      "room": "F108",
+      "room": "",
       "options": []
     },
     {
-      "day": "Wednesday",
-      "start_time": "16:20",
-      "end_time": "17:10",
-      "subject": "URA521P",
-      "code": "URA521P",
-      "type": "Practical",
-      "room": "F108",
-      "options": []
-    },
-    {
-      "day": "Thursday",
-      "start_time": "08:00",
-      "end_time": "08:50",
-      "subject": "Introduction To Cyber Security / Campus 2 Corporate / Introductory Course In French / Graph Theory And Applications",
-      "code": "UCS002L/UTD004L/UHU016L/UMA069L",
-      "type": "Lecture",
-      "room": "LT101/LT102/B303/F201",
-      "options": [
-        {
-          "subject_code": "UCS002L",
-          "subject_name": "Introduction To Cyber Security",
-          "type": "Lecture",
-          "place": "LT101",
-          "teacher": null
-        },
-        {
-          "subject_code": "UTD004L",
-          "subject_name": "Campus 2 Corporate",
-          "type": "Lecture",
-          "place": "LT102",
-          "teacher": null
-        },
-        {
-          "subject_code": "UHU016L",
-          "subject_name": "Introductory Course In French",
-          "type": "Lecture",
-          "place": "B303",
-          "teacher": null
-        },
-        {
-          "subject_code": "UMA069L",
-          "subject_name": "Graph Theory And Applications",
-          "type": "Lecture",
-          "place": "F201",
-          "teacher": null
-        }
-      ]
-    },
-    {
-      "day": "Thursday",
-      "start_time": "08:50",
-      "end_time": "09:40",
-      "subject": "Introduction to Corporate Finance",
-      "code": "UHU018L",
-      "type": "Lecture",
-      "room": "LT101",
-      "options": []
-    },
-    {
-      "day": "Thursday",
-      "start_time": "09:40",
-      "end_time": "10:30",
-      "subject": "Robot Dynamics and Control",
-      "code": "UME725T",
-      "type": "Tutorial",
-      "room": "F316",
-      "options": []
-    },
-    {
-      "day": "Thursday",
-      "start_time": "11:20",
-      "end_time": "12:10",
-      "subject": "Stress Analysis and Mechanical Design",
-      "code": "UMT403L",
-      "type": "Lecture",
-      "room": "F107",
-      "options": []
-    },
-    {
-      "day": "Thursday",
-      "start_time": "12:10",
-      "end_time": "13:00",
-      "subject": "Machine Learning",
-      "code": "UML501L",
-      "type": "Lecture",
-      "room": "F107",
-      "options": []
-    },
-    {
-      "day": "Thursday",
+      "day": "Tuesday",
       "start_time": "13:50",
       "end_time": "14:40",
-      "subject": "Stress Analysis and Mechanical Design",
-      "code": "UMT403P",
+      "subject": "CONVERSATIONAL AI: ACCELERATED DATA SCIENCE [ADVANCED] / INDUSTRIAL ROBOTICS",
+      "code": "UCS622P/URA621P",
       "type": "Practical",
-      "room": "MOM(W123)",
+      "room": "L313/ROBOTICS(B202)",
+      "options": [
+        {
+          "subject_code": "UCS622P",
+          "subject_name": "CONVERSATIONAL AI: ACCELERATED DATA SCIENCE [ADVANCED]",
+          "type": "Practical",
+          "place": "L313",
+          "teacher": "NIS"
+        },
+        {
+          "subject_code": "URA621P",
+          "subject_name": "INDUSTRIAL ROBOTICS",
+          "type": "Practical",
+          "place": "ROBOTICS(B202)",
+          "teacher": "RTK"
+        }
+      ]
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "CONVERSATIONAL AI: ACCELERATED DATA SCIENCE [ADVANCED] / INDUSTRIAL ROBOTICS",
+      "code": "UCS622P/URA621P",
+      "type": "Practical",
+      "room": "L313/ROBOTICS(B202)",
+      "options": [
+        {
+          "subject_code": "UCS622P",
+          "subject_name": "CONVERSATIONAL AI: ACCELERATED DATA SCIENCE [ADVANCED]",
+          "type": "Practical",
+          "place": "L313",
+          "teacher": "NIS"
+        },
+        {
+          "subject_code": "URA621P",
+          "subject_name": "INDUSTRIAL ROBOTICS",
+          "type": "Practical",
+          "place": "ROBOTICS(B202)",
+          "teacher": "RTK"
+        }
+      ]
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "Capstone Project (Starts) / CAPSTONE PROJECT (STARTS)",
+      "code": "UME793L/UMT893L",
+      "type": "Lecture",
+      "room": "SSM",
+      "options": [
+        {
+          "subject_code": "UME793L",
+          "subject_name": "Capstone Project (Starts)",
+          "type": "Lecture",
+          "place": "SSM",
+          "teacher": null
+        },
+        {
+          "subject_code": "UMT893L",
+          "subject_name": "CAPSTONE PROJECT (STARTS)",
+          "type": "Lecture",
+          "place": "SSM",
+          "teacher": null
+        }
+      ]
+    },
+    {
+      "day": "Tuesday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "AUTOMOTIVE MECHATRONICS SYSTEMS / CONVERSATIONAL AI: ACCELERATED DATA SCIENCE [ADVANCED] / INDUSTRIAL ROBOTICS / IOT ENABLED AUTOMATION AND MACHINE LEARNING",
+      "code": "URA743L/UCS622L/URA621L/URA624L",
+      "type": "Lecture",
+      "room": "DK/CSED/JPT/DND",
+      "options": [
+        {
+          "subject_code": "URA743L",
+          "subject_name": "AUTOMOTIVE MECHATRONICS SYSTEMS",
+          "type": "Lecture",
+          "place": "DK",
+          "teacher": null
+        },
+        {
+          "subject_code": "UCS622L",
+          "subject_name": "CONVERSATIONAL AI: ACCELERATED DATA SCIENCE [ADVANCED]",
+          "type": "Lecture",
+          "place": "CSED",
+          "teacher": null
+        },
+        {
+          "subject_code": "URA621L",
+          "subject_name": "INDUSTRIAL ROBOTICS",
+          "type": "Lecture",
+          "place": "JPT",
+          "teacher": null
+        },
+        {
+          "subject_code": "URA624L",
+          "subject_name": "IOT ENABLED AUTOMATION AND MACHINE LEARNING",
+          "type": "Lecture",
+          "place": "DND",
+          "teacher": null
+        }
+      ]
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "08:00",
+      "end_time": "08:50",
+      "subject": "AUTOMATIC CONTROL SYSTEMS",
+      "code": "UMT503P",
+      "type": "Practical",
+      "room": "MTX(D202)",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "08:50",
+      "end_time": "09:40",
+      "subject": "AUTOMATIC CONTROL SYSTEMS",
+      "code": "UMT503P",
+      "type": "Practical",
+      "room": "MTX(D202)",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "MICROCONTROLLER AND EMBEDDED SYSTEMS",
+      "code": "UEC702P",
+      "type": "Practical",
+      "room": "C202",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "MICROCONTROLLER AND EMBEDDED SYSTEMS",
+      "code": "UEC702P",
+      "type": "Practical",
+      "room": "C202",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "Humanities for Engineers",
+      "code": "UHU005L",
+      "type": "Lecture",
+      "room": "ASPT",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "MICROCONTROLLER AND EMBEDDED SYSTEMS",
+      "code": "UEC702L",
+      "type": "Lecture",
+      "room": "ANS",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "IOT ENABLED AUTOMATION AND MACHINE LEARNING",
+      "code": "URA624P",
+      "type": "Practical",
+      "room": "IOT(B206B)",
+      "options": []
+    },
+    {
+      "day": "Wednesday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "IOT ENABLED AUTOMATION AND MACHINE LEARNING",
+      "code": "URA624P",
+      "type": "Practical",
+      "room": "IOT(B206B)",
       "options": []
     },
     {
       "day": "Thursday",
-      "start_time": "14:40",
-      "end_time": "15:30",
-      "subject": "Stress Analysis and Mechanical Design",
-      "code": "UMT403P",
+      "start_time": "08:00",
+      "end_time": "08:50",
+      "subject": "Computer Vision",
+      "code": "UCS532L",
+      "type": "Lecture",
+      "room": "ABK",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "08:50",
+      "end_time": "09:40",
+      "subject": "MICROCONTROLLER AND EMBEDDED SYSTEMS",
+      "code": "UEC702L",
+      "type": "Lecture",
+      "room": "ANS",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "subject": "ROBOTIC-SYSTEMS SIMULATION",
+      "code": "URA601L",
+      "type": "Lecture",
+      "room": "RAR",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "10:30",
+      "end_time": "11:20",
+      "subject": "AUTOMATIC CONTROL SYSTEMS",
+      "code": "UMT503L",
+      "type": "Lecture",
+      "room": "SNK",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "11:20",
+      "end_time": "12:10",
+      "subject": "Computer Vision",
+      "code": "UCS532P",
       "type": "Practical",
-      "room": "MOM(W123)",
+      "room": "L002",
+      "options": []
+    },
+    {
+      "day": "Thursday",
+      "start_time": "12:10",
+      "end_time": "13:00",
+      "subject": "Computer Vision",
+      "code": "UCS532P",
+      "type": "Practical",
+      "room": "L002",
       "options": []
     },
     {
       "day": "Thursday",
       "start_time": "15:30",
       "end_time": "16:20",
-      "subject": "Innovation and Entrepreneurship",
-      "code": "UTA025P",
+      "subject": "Capstone Project",
+      "code": "",
       "type": "Practical",
-      "room": "F309",
+      "room": "",
       "options": []
     },
     {
       "day": "Thursday",
       "start_time": "16:20",
       "end_time": "17:10",
-      "subject": "Innovation and Entrepreneurship",
-      "code": "UTA025P",
+      "subject": "Capstone Project",
+      "code": "",
       "type": "Practical",
-      "room": "F309",
-      "options": []
-    },
-    {
-      "day": "Friday",
-      "start_time": "08:50",
-      "end_time": "09:40",
-      "subject": "Robot Dynamics and Control",
-      "code": "UME725L",
-      "type": "Lecture",
-      "room": "F107",
-      "options": []
-    },
-    {
-      "day": "Friday",
-      "start_time": "09:40",
-      "end_time": "10:30",
-      "subject": "Innovation and Entrepreneurship",
-      "code": "UTA025L",
-      "type": "Lecture",
-      "room": "F107",
+      "room": "",
       "options": []
     },
     {
       "day": "Friday",
       "start_time": "10:30",
       "end_time": "11:20",
-      "subject": "Stress Analysis and Mechanical Design",
-      "code": "UMT403L",
+      "subject": "MICROCONTROLLER AND EMBEDDED SYSTEMS",
+      "code": "UEC702L",
       "type": "Lecture",
-      "room": "F107",
+      "room": "ANS",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "13:50",
+      "end_time": "14:40",
+      "subject": "ROBOTIC-SYSTEMS SIMULATION",
+      "code": "URA601P",
+      "type": "Practical",
+      "room": "CAM(H107)",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "14:40",
+      "end_time": "15:30",
+      "subject": "ROBOTIC-SYSTEMS SIMULATION",
+      "code": "URA601P",
+      "type": "Practical",
+      "room": "CAM(H107)",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "15:30",
+      "end_time": "16:20",
+      "subject": "AUTOMOTIVE MECHATRONICS SYSTEMS",
+      "code": "URA743L",
+      "type": "Lecture",
+      "room": "DK",
+      "options": []
+    },
+    {
+      "day": "Friday",
+      "start_time": "16:20",
+      "end_time": "17:10",
+      "subject": "AUTOMATIC CONTROL SYSTEMS",
+      "code": "UMT503L",
+      "type": "Lecture",
+      "room": "F207",
       "options": []
     }
   ]
